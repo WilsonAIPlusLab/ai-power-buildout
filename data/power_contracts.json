@@ -2466,7 +2466,7 @@
    "facts": [
     {
      "field": "applies_to",
-     "value": "Only the utility’s service territory is public; no supply contract or end date was found",
+     "value": "Service territory only, which is not a supply contract",
      "unit": null,
      "as_of": "2025-10-28",
      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925102858/tm2529509d1_ex99-3.htm",

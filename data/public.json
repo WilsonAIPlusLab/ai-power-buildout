@@ -70,9 +70,9 @@
    "epoch": "Meta Hyperion",
    "break": "Reduced property payments for 30 years, and no sales tax for 20 years.",
    "jobs": "500 (target)",
-   "leave": "If jobs fall more than half short for two years running, payments rise to the full amount. We found no repayment of past savings.",
+   "leave": "If jobs fall more than half short for two years running, payments rise to the full amount.",
    "first": "4 years (Meta's lease)",
-   "status": "Term sheet. We have not found the signed lease.",
+   "status": "Term sheet, not a signed lease.",
    "sources": [
     {
      "field": "pilot_term",
@@ -239,7 +239,7 @@
    "break": "No sales tax until the end of 2073. $611.5M saved so far.",
    "jobs": "1,079, counting contractors (target)",
    "leave": "Repayment for closing is capped at $10.5M, and applies only if less than $2B was invested. The state records $8.7B, so that clause appears to have lapsed.",
-   "first": "Not found",
+   "first": "–",
    "status": "",
    "sources": [
     {
@@ -358,7 +358,7 @@
    "campus": "Stargate Abilene, Texas",
    "epoch": "OpenAI Stargate Abilene",
    "break": "City and county property tax breaks to the end of 2036. A later record runs longer.",
-   "jobs": "Not found",
+   "jobs": "–",
    "leave": "Not known. The state form's answer on repayment is \"No Response\".",
    "first": "15 years (Oracle's lease, news report)",
    "status": "",
@@ -397,7 +397,7 @@
    "epoch": "Anthropic River Bend",
    "break": "Agreed payments of about $90M a year for 15 years.",
    "jobs": "75 direct (promised)",
-   "leave": "Not found.",
+   "leave": "–",
    "first": "15 years (Fluidstack's lease)",
    "status": "",
    "sources": [
@@ -436,7 +436,7 @@
    "break": "The village pays for works through a special tax district.",
    "jobs": "Not used as the test",
    "leave": "Microsoft guarantees $1.4B of extra property value by 2028. Foxconn made a similar promise on this land, fell short, and has paid nearly $30M since 2024.",
-   "first": "Not found",
+   "first": "–",
    "status": "",
    "sources": [
     {
@@ -571,7 +571,7 @@
    "term": "19 years",
    "minimum": "80% of contracted demand",
    "exit": "Up to 10 years of minimum charges, never less than 24 months.",
-   "after": "Not found",
+   "after": "–",
    "sources": [
     {
      "field": "esa_initial_term_years",
@@ -606,10 +606,10 @@
    "campus": "CoreWeave Dalton, Georgia",
    "epoch": "CoreWeave Dalton 1 & 2",
    "who": "Dalton Utilities",
-   "term": "Not found",
+   "term": "–",
    "minimum": "Must keep demand at 135 MW or lose its rate",
    "exit": "None beyond power already used.",
-   "after": "Not found",
+   "after": "–",
    "sources": [
     {
      "field": "minimum_charge",

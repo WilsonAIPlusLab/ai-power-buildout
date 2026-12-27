@@ -216,7 +216,7 @@
    },
    {
     "scope": "utility_tariff",
-    "text": "Tennessee Valley Authority charges new data centers above 5 MW about $1.5 million per MW up front, from October 2026. We found no minimum contract length.",
+    "text": "Tennessee Valley Authority charges new data centers above 5 MW about $1.5 million per MW up front, from October 2026.",
     "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
     "contract": "tva-capacity-commitment-charge"
    },
@@ -233,7 +233,7 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "Oracle will buy under We Energies' rules for very large customers. We found no signed agreement.",
+    "text": "Oracle plans to buy under We Energies' rules for very large customers.",
     "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000107/wec-20260930.htm",
     "contract": "we-energies-oracle-lighthouse"
    },
@@ -359,7 +359,7 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "The site is in Xcel Energy's service area. We found no supply contract.",
+    "text": "The site is in Xcel Energy's service area, which is not a supply contract.",
     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925102858/tm2529509d1_ex99-3.htm",
     "contract": "abernathy-sps"
    }
@@ -370,7 +370,7 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "Entergy Louisiana, 330 MW. One trade newsletter reports a 16-year contract. We found no filing that confirms it.",
+    "text": "Entergy Louisiana, 330 MW. A 16-year contract, reported by one trade newsletter only.",
     "url": "https://www.globaldatacenterhub.com/p/hut-8-prices-325b-investment-grade",
     "contract": "hut8-river-bend-entergy"
    }
@@ -547,7 +547,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "Alliant Energy (Interstate Power and Light)'s general rules for large customers may apply here; no contract length was found. This campus may have signed different terms.",
+    "text": "Alliant Energy (Interstate Power and Light)'s general rules for large customers may apply here. This campus may have signed different terms.",
     "url": "https://www.cleanenergydistricts.org/news-resource/iowa-electricity-affordability",
     "contract": "alliant-ipl-icr"
    }
@@ -558,7 +558,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "Alliant Energy (Interstate Power and Light)'s general rules for large customers may apply here; no contract length was found. This campus may have signed different terms.",
+    "text": "Alliant Energy (Interstate Power and Light)'s general rules for large customers may apply here. This campus may have signed different terms.",
     "url": "https://www.cleanenergydistricts.org/news-resource/iowa-electricity-affordability",
     "contract": "alliant-ipl-icr"
    }
