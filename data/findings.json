@@ -1,0 +1,490 @@
+[
+ {
+  "q": "Did the biggest buyer of Meta's Hyperion bonds sell half?",
+  "a": "We found no sign of it in its public funds. A news report said filings show PIMCO now holds about 50% less than the roughly $18 billion of Meta-related debt it backed. But its public funds held only $10.1 billion at the end of 2025, and $9.6 billion on the latest dates, a fall of about 4%. Our reading: much of the reported cut may be the gap between what PIMCO ordered and what its public funds ever held.",
+  "limit": "That reading is ours, and the report does not explain its sum. It also cites a person who says PIMCO sold about $3 billion of the bonds, which the public funds' small fall does not account for. The latest total mixes September 2026 for US funds with June 2026 for the Irish ones. The first count is about two months after the bonds were priced, so earlier sales by other PIMCO accounts would not show.",
+  "open": "Who holds the other $8 billion: buyers PIMCO sold to early on, or private client accounts that publish nothing?",
+  "sources": [
+   {
+    "entity": "PIMCO / Beignet and RD Michigan",
+    "field": "pimco_reported_cut",
+    "quote": "Pimco now holds about 50% less of the roughly $18 billion of Meta-related debt",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/pimco-cut-ai-debt-stakes-163237915.html",
+    "grade": "C",
+    "as_of": "2026-10-28"
+   },
+   {
+    "entity": "PIMCO / Beignet",
+    "field": "pimco_reported_sales",
+    "quote": "The firm sold about $3 billion of Beignet bonds within six to eight months",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/pimco-cut-ai-debt-stakes-163237915.html",
+    "grade": "C",
+    "as_of": "2026-10-28"
+   },
+   {
+    "entity": "PIMCO US registered funds + Irish GIS funds / Beignet",
+    "field": "pimco_public_funds_par",
+    "quote": "2,310,110 2,357,810",
+    "url": "https://www.hangseng.com/cms/ods/0c00001v2u/odir/0c00001v2uodir1429660e_20260630.pdf",
+    "grade": "B",
+    "as_of": "2026-09-30"
+   },
+   {
+    "entity": "PIMCO Income Fund / Beignet",
+    "field": "holding_par",
+    "quote": "990AAXQG4 4057960000.000000 PA USD",
+    "url": "https://www.sec.gov/Archives/edgar/data/810893/000109926325004485/primary_doc.xml",
+    "grade": "A",
+    "as_of": "2025-09-30"
+   }
+  ]
+ },
+ {
+  "q": "Did every buyer of the Stargate Michigan bonds pay the same price?",
+  "a": "No. On April 24, 2026, one insurer bought from PIMCO at 94.7 cents on the dollar. The same day, another bought from Bank of America at 98.75. The news had reported that PIMCO paid well below the official price for agreeing to buy early. These two insurer filings put a size on it: about four cents on the dollar.",
+  "limit": "This rests on two insurers' purchases. We do not know that all of PIMCO's bonds were bought at the lower price.",
+  "open": "How much were the first big buyers paid, through lower prices, to make these deals possible?",
+  "sources": [
+   {
+    "entity": "AuguStar Life / RD Michigan, vendor Pimco",
+    "field": "purchase_cost",
+    "quote": "RD MICHIGAN PROP OWNER I 144A 7.500% 03/30/45",
+    "url": "https://constellationinsurance.com/wp-content/uploads/2026/08/AuguStar-Life-Insurance-Company_Q22026.pdf",
+    "grade": "B",
+    "as_of": "2026-04-24"
+   },
+   {
+    "entity": "Pacific Life / RD Michigan, vendor Bank of America",
+    "field": "purchase_cost",
+    "quote": "49,375,000",
+    "url": "https://www.pacificlife.com/content/dam/paclife/crp/public/financials/statutory-statements/PLIC_Q2_2026_Statutory_Statement.pdf",
+    "grade": "B",
+    "as_of": "2026-04-24"
+   },
+   {
+    "entity": "PIMCO / RD Michigan",
+    "field": "anchor_discount_reported",
+    "quote": "joined as an anchor investor and paid well below the official price",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/pimco-cut-ai-debt-stakes-163237915.html",
+    "grade": "C",
+    "as_of": "2026-10-28"
+   }
+  ]
+ },
+ {
+  "q": "Has any tenant walked away yet?",
+  "a": "Not from a finished AI data center that was paying rent, as far as public records show. Private landlords rarely report, so that is weak comfort. The closest case is smaller. A customer left WhiteFiber, a company that rents out chips. New revenue started about two weeks later, but at about half the yearly amount. The exit fee was less than one year of the lost revenue.",
+  "limit": "One company, and chip rental rather than a building. The original contract is not public; the comparison rests on yearly revenue the company reported.",
+  "open": "When a tenant leaves, does the exit fee cover the fall in rent?",
+  "sources": [
+   {
+    "entity": "WhiteFiber / unnamed Initial Customer",
+    "field": "original_annual_revenue",
+    "quote": "GPUs was estimated to be worth more than $50 million of annualized revenue",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026056212/ea0288695-10q_whitefiber.htm",
+    "grade": "A",
+    "as_of": "2026-05-14"
+   },
+   {
+    "entity": "WhiteFiber / unnamed Initial Customer",
+    "field": "exit_fee_amended",
+    "quote": "the termination fee was amended to $15.7 million",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+    "grade": "A",
+    "as_of": "2026-09-30"
+   },
+   {
+    "entity": "WhiteFiber / unnamed Initial Customer",
+    "field": "relet_value",
+    "quote": "service order represents an aggregate revenue opportunity of approximately $50.2 million",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm",
+    "grade": "A",
+    "as_of": "2026-06-30"
+   },
+   {
+    "entity": "WhiteFiber / unnamed Initial Customer",
+    "field": "relet_start",
+    "quote": "under a two-year agreement with a one-year extension option with revenue starting in mid-April",
+    "url": "https://equibles.com/stocks/wyfi/calls/2025-q4",
+    "grade": "B",
+    "as_of": "2026-03-26"
+   }
+  ]
+ },
+ {
+  "q": "Can a tenant leave because the building is late?",
+  "a": "Sometimes, and the deadlines are short. CoreWeave can end leases with Core Scientific if a site is more than 120 days late. At Lake Mariner the limit is 180 days, and at Corsicana it is 270. Google stands behind the rent at Lake Mariner, but not if the tenant leaves because of late delivery. A Kentucky lease backed by Google has the same gap. So the lender has the least protection while the building is unfinished.",
+  "limit": "Only a few leases make these terms public, and some hide the number of days. We found no tenant that has used one of these exits.",
+  "open": "When a lease is amended just before its deadline, as at Barber Lake in September 2026, what does the landlord give up in return?",
+  "sources": [
+   {
+    "entity": "Core Scientific / CoreWeave (Denton, Dalton, Marble, Muskogee, Austin)",
+    "field": "late_delivery_exit",
+    "quote": "has not occurred within 120 days after the target commencement date, CoreWeave may terminate",
+    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000119312526165121/d149019dex992.htm",
+    "grade": "A",
+    "as_of": "2026-04-21"
+   },
+   {
+    "entity": "Lake Mariner / Fluidstack (CB-3, CB-4, CB-5)",
+    "field": "late_delivery_exit",
+    "quote": "delayed by greater than 180 days, or greater than 300 days in the case",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925099345/tm2528711d1_ex99-1.htm",
+    "grade": "A",
+    "as_of": "2025-10-14"
+   },
+   {
+    "entity": "Riot Corsicana / frontier lab",
+    "field": "late_delivery_exit",
+    "quote": "not delivered within 270 days after its target date",
+    "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
+    "grade": "A",
+    "as_of": "2026-11-04"
+   },
+   {
+    "entity": "Lake Mariner / Google",
+    "field": "backstop_gap",
+    "quote": "Such termination event would not trigger the Google Backstop",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925099345/tm2528711d1_ex99-1.htm",
+    "grade": "A",
+    "as_of": "2025-10-14"
+   },
+   {
+    "entity": "Justified, Hawesville KY / Anthropic (Google backstop)",
+    "field": "backstop_gap",
+    "quote": "would not be effective in the event of a lease termination for late delivery",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/tectonic-exx992riskfactors.htm",
+    "grade": "A",
+    "as_of": "2026-12-14"
+   },
+   {
+    "entity": "Barber Lake data halls",
+    "field": "revised_promise",
+    "quote": "from the fourth quarter of 2026 through the first quarter of 2027",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000043/barberlakeleaseamendmentpr.htm",
+    "grade": "A",
+    "as_of": "2026-09-25"
+   }
+  ]
+ },
+ {
+  "q": "What happened to lenders last time?",
+  "a": "In the older cases we found, lenders were protected by whoever stood behind the tenant, not by the building. Inktomi paid $114 million to end its headquarters lease. The building was then valued at $44.8 million. Williams paid $754 million on a fiber network lease weeks before its tenant went bankrupt. When the backer was itself bankrupt, claims were settled or released. The data centers of Exodus sold for $560 million in cash in 2002. The buyer's US business, which included them, sold two years later for $155 million plus some debts.",
+  "limit": "These cases were picked because records survive, so they are not a fair sample. Most were offices, fiber or power plants. The two Exodus sales did not cover exactly the same sites.",
+  "open": "Meta guarantees up to $41.5 billion across two ventures, if certain conditions are met. On each exit date, how far could a building's value fall before that guarantee, and not the building, repays the bonds?",
+  "sources": [
+   {
+    "entity": "Inktomi headquarters synthetic lease (Foster City)",
+    "field": "guarantee_paid",
+    "quote": "We paid $114 million to Deutsche Bank and its affiliates",
+    "url": "https://www.sec.gov/Archives/edgar/data/1024302/000089161802005695/f86734e10vk.htm",
+    "grade": "A",
+    "as_of": "2002-09-30"
+   },
+   {
+    "entity": "Inktomi headquarters synthetic lease (Foster City)",
+    "field": "asset_value_at_exit",
+    "quote": "we valued the Bayside corporate headquarters at $44.8 million",
+    "url": "https://www.sec.gov/Archives/edgar/data/1024302/000089161802005695/f86734e10vk.htm",
+    "grade": "A",
+    "as_of": "2002-09-30"
+   },
+   {
+    "entity": "Williams Companies (guarantor of the WCG fiber lease)",
+    "field": "guarantee_paid",
+    "quote": "We paid the $754 million on March 29, 2002",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000095013403004171/d03793e10vk.txt",
+    "grade": "A",
+    "as_of": "2002-03-29"
+   },
+   {
+    "entity": "Enron Omaha building synthetic lease",
+    "field": "rvg_released",
+    "quote": "equal to $20.4 million on June 30, 2002 unless ENE purchased the Omaha Property",
+    "url": "https://www.sec.gov/Archives/edgar/data/1024401/000095013404000283/h11780exv2w2.txt",
+    "grade": "A",
+    "as_of": "2002-06-30"
+   },
+   {
+    "entity": "Dynegy Holdings lease guaranty",
+    "field": "claim_allowed",
+    "quote": "Allowed Lease Guaranty Claims: $540 million",
+    "url": "https://www.sec.gov/Archives/edgar/data/1105055/000110465912048892/a12-16279_1ex99d2.htm",
+    "grade": "A",
+    "as_of": "2012-07-01"
+   },
+   {
+    "entity": "Exodus data center business",
+    "field": "asset_sale_price",
+    "quote": "purchase price for the assets was $560 million which was paid entirely in cash",
+    "url": "https://www.sec.gov/Archives/edgar/data/1013740/000095017202000895/wil279478.txt",
+    "grade": "A",
+    "as_of": "2002-02-01"
+   },
+   {
+    "entity": "Cable & Wireless America (incl. former Exodus)",
+    "field": "asset_resale_price",
+    "quote": "for $155 million in cash and assumed liabilities of approximately $12.5 million",
+    "url": "https://www.lightreading.com/business-management/savvis-acquires-c-w-us-assets",
+    "grade": "B",
+    "as_of": "2004-01-23"
+   },
+   {
+    "entity": "Meta: Louisiana (Hyperion) and Texas ventures",
+    "field": "rvg_exposure",
+    "quote": "Maximum residual value guarantees 41,493 28,091",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+    "grade": "A",
+    "as_of": "2026-09-30"
+   },
+   {
+    "entity": "Meta: Louisiana (Hyperion) and Texas ventures",
+    "field": "rvg_terms",
+    "quote": "if certain other conditions are met, our maximum RVG payment would equal any shortfall",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+    "grade": "A",
+    "as_of": "2026-09-30"
+   }
+  ]
+ },
+ {
+  "q": "Whose credit is really behind the rent?",
+  "a": "Sometimes a supplier's, and only for a while. Nvidia has agreed to guarantee up to $105 billion of lease and power payments for OpenAI. The guarantee ends once OpenAI earns a satisfactory credit rating. Google backs some of Anthropic's leases in a similar way. So a chip maker or cloud company can be the one that pays if the tenant cannot.",
+  "limit": "These are two suppliers and maximum amounts. Nvidia's covers one planned campus in Ohio, and each guarantee generally starts only when its lease does. The filings do not say how likely payment is.",
+  "open": "For each campus, who pays if the tenant cannot, and what event lets that guarantor go?",
+  "sources": [
+   {
+    "entity": "NVIDIA for OpenAI",
+    "field": "guarantee_for_openai_leases",
+    "quote": "capped at a total of $ 105 billion",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "grade": "A",
+    "as_of": "2026-10-25"
+   },
+   {
+    "entity": "NVIDIA for OpenAI",
+    "field": "guarantee_release",
+    "quote": "OpenAI achieving a satisfactory credit rating",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "grade": "A",
+    "as_of": "2026-10-25"
+   },
+   {
+    "entity": "Google for Anthropic",
+    "field": "google_backstop",
+    "quote": "Google will backstop certain obligations of Anthropic under the Anthropic HPC Leases",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+    "grade": "A",
+    "as_of": "2026-11-04"
+   }
+  ]
+ },
+ {
+  "q": "Do lenders trust the chip or the customer?",
+  "a": "At IREN, the customer. It spreads the cost of its AI chips over five years whoever rents them. Its loan backed by a Microsoft contract runs to the end of 2031. Its loans backed by customers with weaker credit must be repaid in 30 and 36 months.",
+  "limit": "Three loans from one company. Their interest rates and guarantees differ too.",
+  "open": "How much are the chips still worth on the books on the day each lender is repaid?",
+  "sources": [
+   {
+    "entity": "IREN",
+    "field": "useful_life",
+    "quote": "Mining hardware 4 HPC hardware 5",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+    "grade": "A",
+    "as_of": "2026-06-30"
+   },
+   {
+    "entity": "IREN GPU Financing 1.0 (Microsoft contract, Childress)",
+    "field": "gpu_loan_repayment",
+    "quote": "borrowings under the DDTL and the Notes is December 31, 2031",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126023427/ef20075181_8k.htm",
+    "grade": "A",
+    "as_of": "2026-05-29"
+   },
+   {
+    "entity": "IREN GPU Financing 2.0 (Mackenzie, B.C.)",
+    "field": "gpu_loan_repayment",
+    "quote": "amortizes in accordance with the applicable amortization schedules over 30 months",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+    "grade": "A",
+    "as_of": "2026-09-30"
+   },
+   {
+    "entity": "IREN GPU Financing 3.0 (Prince George, B.C.)",
+    "field": "gpu_loan_repayment",
+    "quote": "repayable in 36 equal monthly installments from September 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+    "grade": "A",
+    "as_of": "2026-09-30"
+   },
+   {
+    "entity": "IREN",
+    "field": "tenant_credit_on_short_loans",
+    "quote": "New $2.8bn GPU financings supporting non-investment grade customer deployments",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000051/irenreportsfy26results.htm",
+    "grade": "A",
+    "as_of": "2026-06-30"
+   }
+  ]
+ },
+ {
+  "q": "Who pays for the power plants if Meta leaves Hyperion on schedule?",
+  "a": "Nobody has decided. Entergy is building seven gas plants for the campus expansion, at about $12.9 billion. Meta's contract ends in 2048. Entergy's own witness estimated that $3.85 billion would still be unpaid then, or about $976 million in today's money. The exit payment covers leaving early, not simply letting the contract end. The settlement leaves open whether Entergy may keep collecting the cost from other customers.",
+  "limit": "State regulatory staff also modeled a $479.9 million net benefit to customers in a case where Meta leaves. That case already assumes customers take on the unpaid cost.",
+  "open": "At each campus, how much dedicated power plant is unpaid when the contract can end on schedule?",
+  "sources": [
+   {
+    "entity": "Hyperion expansion (Evest LLC) / Entergy Louisiana",
+    "field": "plant_cost",
+    "quote": "5,278 MW at a total cost of approximately $12.9 billion",
+    "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000325/etr-20260930.htm",
+    "grade": "A",
+    "as_of": "2026-09-30"
+   },
+   {
+    "entity": "Hyperion expansion (Evest LLC) / Entergy Louisiana",
+    "field": "contract_period",
+    "quote": "(September 2028 through August 2048)",
+    "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=wr5Yxiulva8%3D",
+    "grade": "A",
+    "as_of": "2026-03-27"
+   },
+   {
+    "entity": "Hyperion expansion (Evest LLC) / Entergy Louisiana",
+    "field": "unpaid_at_contract_end",
+    "quote": "estimated to be approximately $3.85 Billion ($976 million on a NPV basis)",
+    "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=wr5Yxiulva8%3D",
+    "grade": "A",
+    "as_of": "2026-03-27"
+   },
+   {
+    "entity": "Hyperion expansion (Evest LLC) / Entergy Louisiana",
+    "field": "nonrenewal_is_not_termination",
+    "quote": "the ESA simply is not renewed at the end of its stated term",
+    "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=kt5JixLAYFY%3D",
+    "grade": "A",
+    "as_of": "2026-03-27"
+   },
+   {
+    "entity": "Hyperion expansion (Evest LLC) / Entergy Louisiana",
+    "field": "settlement_nonrenewal_treatment",
+    "quote": "The settlement does not presume that recovery will be allowed",
+    "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=hCRlbfVTXns%3D",
+    "grade": "A",
+    "as_of": "2026-11-12"
+   },
+   {
+    "entity": "Hyperion expansion (Evest LLC) / Entergy Louisiana",
+    "field": "counter_evidence_net_benefit",
+    "quote": "$479.9 million in the corresponding case that assumes the Customer leaves at",
+    "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=hCRlbfVTXns%3D",
+    "grade": "A",
+    "as_of": "2026-11-12"
+   }
+  ]
+ },
+ {
+  "q": "What can the public get back?",
+  "a": "Often little. In El Paso, Meta's tax deal lasts 35 years, but Meta may end it at any time for any reason, and its first lease there is four years. Missing the job target shrinks later tax breaks and does not require repaying past ones. In New Mexico, the repayment owed if the campus closes falls to zero from year six of a 30-year deal.",
+  "limit": "Several signed agreements, including Hyperion's and Abilene's, have not been found. Michigan law is stronger: it can require repayment of all exempted sales tax for ten years.",
+  "open": "If the tenant left in a given year, how much could each government still recover?",
+  "sources": [
+   {
+    "entity": "Meta El Paso (Wurldwide LLC)",
+    "field": "abatement_term",
+    "quote": "will expire thirty-five (35) years from the Effective Date",
+    "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/Data-Centers/Ex-Wurldwide-312-Agreement-Seafox.pdf",
+    "grade": "A",
+    "as_of": "2023-12-05"
+   },
+   {
+    "entity": "Meta El Paso (Wurldwide LLC)",
+    "field": "exit_right",
+    "quote": "The Company may at any time and for any reason terminate this Agreement",
+    "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/Data-Centers/Ex-Wurldwide-312-Agreement-Seafox.pdf",
+    "grade": "A",
+    "as_of": "2023-12-05"
+   },
+   {
+    "entity": "Meta El Paso (Wurldwide LLC)",
+    "field": "clawback",
+    "quote": "Company will not be required to repay any Abatement",
+    "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/Data-Centers/Ex-Wurldwide-312-Agreement-Seafox.pdf",
+    "grade": "A",
+    "as_of": "2023-12-05"
+   },
+   {
+    "entity": "Meta El Paso (Wurldwide LLC)",
+    "field": "lease_initial_term",
+    "quote": "four-year initial term",
+    "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-New-Strategic-Venture-with-BlackRock-to-Develop-Data-Center-in-El-Paso/default.aspx",
+    "grade": "B",
+    "as_of": "2026-07-28"
+   },
+   {
+    "entity": "Project Jupiter, New Mexico (Green Chile Ventures / Oracle)",
+    "field": "clawback_schedule",
+    "quote": "Percentage of Abated Tax to be Repaid 100% 70% 40% 0%",
+    "url": "https://haussamen.com/wp-content/uploads/2025/10/Form_of_Lease_Agreement_Project_Jupiter_Series_2025C_10-9-25.pdf",
+    "grade": "A",
+    "as_of": "2025-10-09"
+   },
+   {
+    "entity": "Project Jupiter, New Mexico (Green Chile Ventures / Oracle)",
+    "field": "irb_term",
+    "quote": "the date of termination of the Business Lease, or October 1, 2055",
+    "url": "https://haussamen.com/wp-content/uploads/2025/10/Form_of_Lease_Agreement_Project_Jupiter_Series_2025C_10-9-25.pdf",
+    "grade": "A",
+    "as_of": "2025-10-09"
+   },
+   {
+    "entity": "The Barn, Saline Township (Oracle / OpenAI / Related Digital)",
+    "field": "sales_tax_clawback",
+    "quote": "If revocation occurs not more than 10 years after issuance of the certificate",
+    "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-205-54ee",
+    "grade": "A",
+    "as_of": "2026-12-26"
+   }
+  ]
+ },
+ {
+  "q": "Which signed deals can still be cancelled?",
+  "a": "Some of the largest. Anthropic reports $900.9 billion of obligations, mostly for computing, and says about $186.2 billion of that can be ended or depends on conditions not yet met. Its computing deals with SpaceX can be ended by either side on 90 days' notice once a fixed period is over. CoreWeave can drop a Core Scientific site that has not been delivered and is more than 120 days late.",
+  "limit": "A right to cancel is not a plan to. This page was built with Claude, which is made by Anthropic, so check these sources yourself.",
+  "open": "How much announced capacity rests on contracts that are signed but can still be cancelled?",
+  "sources": [
+   {
+    "entity": "Anthropic / SpaceX compute",
+    "field": "cancellation_notice",
+    "quote": "each agreement may be cancelled by either party upon 90 days' advance",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "grade": "A",
+    "as_of": "2026-11-19"
+   },
+   {
+    "entity": "Anthropic",
+    "field": "total_compute_obligations",
+    "quote": "are approximately $900.9 billion , substantially all of which is related to compute",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "grade": "A",
+    "as_of": "2026-09-30"
+   },
+   {
+    "entity": "Anthropic",
+    "field": "terminable_or_contingent_part",
+    "quote": "Approximately $186.2 billion of the aggregate total of our contractual obligations relates to arrangements",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "grade": "A",
+    "as_of": "2026-09-30"
+   },
+   {
+    "entity": "Core Scientific / CoreWeave licences (sites not yet commenced)",
+    "field": "late_delivery_exit",
+    "quote": "if the commencement date has not occurred within 120 days after the target",
+    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000119312526165121/d149019dex992.htm",
+    "grade": "A",
+    "as_of": "2026-04-21"
+   }
+  ]
+ }
+]

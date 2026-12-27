@@ -1,0 +1,315 @@
+{
+ "rows": [
+  {
+   "issue": "Beignet",
+   "campus": "Meta Hyperion",
+   "epoch": [
+    "Meta Hyperion"
+   ],
+   "as_of": "2026-06-30",
+   "size": 27293.849,
+   "parts": {
+    "pimco": 9597.1,
+    "funds": 3141.9,
+    "other": 695.1
+   },
+   "named": 13434.1,
+   "share": 49.2,
+   "funds": 357,
+   "price": 102.2,
+   "full": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826128075/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "issue": "RD Michigan",
+   "campus": "Stargate Michigan",
+   "epoch": [
+    "OpenAI Stargate Michigan"
+   ],
+   "as_of": "2026-06-30",
+   "size": 14000.0,
+   "parts": {
+    "pimco": 5769.3,
+    "funds": 1867.5,
+    "other": 153.1
+   },
+   "named": 7789.9,
+   "share": 55.6,
+   "funds": 347,
+   "price": 99.8,
+   "full": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826128075/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "issue": "Sopaipilla",
+   "campus": "Meta El Paso",
+   "epoch": [],
+   "as_of": "2026-09-30",
+   "size": 12547.0,
+   "parts": {
+    "pimco": 0.0,
+    "funds": 1960.2,
+    "other": 928.6
+   },
+   "named": 2888.8,
+   "share": 23.0,
+   "funds": 429,
+   "price": 100.7,
+   "full": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1738078/000207169126029077/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "issue": "Hut 8 DC",
+   "campus": "River Bend",
+   "epoch": [
+    "Anthropic River Bend"
+   ],
+   "as_of": "2026-09-30",
+   "size": 3250.0,
+   "parts": {
+    "pimco": 5.0,
+    "funds": 1029.2,
+    "other": 0.0
+   },
+   "named": 1034.2,
+   "share": 31.8,
+   "funds": 271,
+   "price": 95.4,
+   "full": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/60365/000141036826122243/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "issue": "WULF Compute",
+   "campus": "Lake Mariner",
+   "epoch": [
+    "Anthropic Lake Mariner",
+    "Core42 Lake Mariner"
+   ],
+   "as_of": "2026-09-30",
+   "size": 3200.0,
+   "parts": {
+    "pimco": 16.0,
+    "funds": 1343.5,
+    "other": 0.0
+   },
+   "named": 1359.5,
+   "share": 42.5,
+   "funds": 396,
+   "price": 103.4,
+   "full": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000500/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "issue": "Cipher Compute",
+   "campus": "Barber Lake",
+   "epoch": [
+    "Anthropic Barber Lake"
+   ],
+   "as_of": "2026-09-30",
+   "size": 1733.0,
+   "parts": {
+    "pimco": 8.0,
+    "funds": 802.8,
+    "other": 0.0
+   },
+   "named": 810.8,
+   "share": 46.8,
+   "funds": 361,
+   "price": 101.4,
+   "full": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1139819/000141036826099989/primary_doc.xml",
+   "grade": "A"
+  }
+ ],
+ "top": [
+  {
+   "who": "PIMCO Income Fund",
+   "campus": "Meta Hyperion",
+   "issue": "Beignet",
+   "usd": 4119990000,
+   "market": false,
+   "as_of": "2026-09-30",
+   "quote": "076912AA2 4119990000.00000000 PA USD",
+   "url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826126168/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "who": "PIMCO GIS Income Fund (Irish UCITS)",
+   "campus": "Meta Hyperion",
+   "issue": "Beignet",
+   "usd": 2310110000,
+   "market": false,
+   "as_of": "2026-06-30",
+   "quote": "6.581% due 30/05/2049 2,310,110 2,357,810",
+   "url": "https://www.hangseng.com/cms/ods/0c00001v2u/odir/0c00001v2uodir1429660e_20260630.pdf",
+   "grade": "B"
+  },
+  {
+   "who": "PIMCO Income Fund",
+   "campus": "Stargate Michigan",
+   "issue": "RD Michigan",
+   "usd": 1864698000,
+   "market": false,
+   "as_of": "2026-09-30",
+   "quote": "74941YAA0 1864698000.00000000 PA USD",
+   "url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826126168/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "who": "PIMCO GIS Income Fund (Irish UCITS)",
+   "campus": "Stargate Michigan",
+   "issue": "RD Michigan",
+   "usd": 1399279000,
+   "market": false,
+   "as_of": "2026-06-30",
+   "quote": "1,399,279 1,395,423 1.12",
+   "url": "https://www.hangseng.com/cms/ods/0c00001v2u/odir/0c00001v2uodir1429660e_20260630.pdf",
+   "grade": "B"
+  },
+  {
+   "who": "Athene Annuity and Life (bought)",
+   "campus": "Meta El Paso",
+   "issue": "Sopaipilla",
+   "usd": 795000000,
+   "market": false,
+   "as_of": "2026-08-10",
+   "quote": "795,000,000",
+   "url": "https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2370/22578/pdf/3Q_2026_AAIA_Statement_-_FINAL.pdf",
+   "grade": "B"
+  },
+  {
+   "who": "PIMCO Total Return Fund",
+   "campus": "Meta Hyperion",
+   "issue": "Beignet",
+   "usd": 471206000,
+   "market": false,
+   "as_of": "2026-09-30",
+   "quote": "076912AA2 471206000.00000000 PA USD",
+   "url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826126284/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "who": "PIMCO Total Return Fund",
+   "campus": "Stargate Michigan",
+   "issue": "RD Michigan",
+   "usd": 289720000,
+   "market": false,
+   "as_of": "2026-09-30",
+   "quote": "74941YAA0 289720000.00000000 PA USD",
+   "url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826126284/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "who": "PIMCO Long Duration Credit Bond Portfolio",
+   "campus": "Meta Hyperion",
+   "issue": "Beignet",
+   "usd": 282070000,
+   "market": false,
+   "as_of": "2026-09-30",
+   "quote": "076912AA2 282070000.00000000 PA USD",
+   "url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826126101/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "who": "Bridge Builder Core Plus Bond Fund",
+   "campus": "Meta Hyperion",
+   "issue": "Beignet",
+   "usd": 279609000,
+   "market": false,
+   "as_of": "2026-09-30",
+   "quote": "076912AA2 279609000.00000000 PA USD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1567101/000100371526004355/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "who": "Norway Government Pension Fund Global",
+   "campus": "Meta Hyperion",
+   "issue": "Beignet",
+   "usd": 266440614,
+   "market": true,
+   "as_of": "2026-06-30",
+   "quote": "\"n\":\"Beignet Investor LLC\",\"a\":{\"e\":266440614",
+   "url": "https://www.nbim.no/api/investments/v2/2026-06-30.json",
+   "grade": "A"
+  },
+  {
+   "who": "New York Life Insurance Co",
+   "campus": "Meta Hyperion",
+   "issue": "Beignet",
+   "usd": 230160000,
+   "market": false,
+   "as_of": "2025-12-31",
+   "quote": "226,160,000",
+   "url": "https://www.newyorklife.com/assets/docs/pdfs/financial-info/2025/NYLIC-4th-Qtr-2025-Statement.pdf",
+   "grade": "B"
+  },
+  {
+   "who": "PIMCO Low Duration Income Fund",
+   "campus": "Meta Hyperion",
+   "issue": "Beignet",
+   "usd": 223920000,
+   "market": false,
+   "as_of": "2026-09-30",
+   "quote": "076912AA2 223920000.00000000 PA USD",
+   "url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826126266/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "who": "PIMCO Long Duration Credit Bond Portfolio",
+   "campus": "Stargate Michigan",
+   "issue": "RD Michigan",
+   "usd": 203093000,
+   "market": false,
+   "as_of": "2026-09-30",
+   "quote": "74941YAA0 203093000.00000000 PA USD",
+   "url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826126101/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "who": "PIMCO Low Duration Income Fund",
+   "campus": "Stargate Michigan",
+   "issue": "RD Michigan",
+   "usd": 186163000,
+   "market": false,
+   "as_of": "2026-09-30",
+   "quote": "74941YAA0 186163000.00000000 PA USD",
+   "url": "https://www.sec.gov/Archives/edgar/data/810893/000141036826126266/primary_doc.xml",
+   "grade": "A"
+  },
+  {
+   "who": "American General Life (Corebridge)",
+   "campus": "Meta Hyperion",
+   "issue": "Beignet",
+   "usd": 175000000,
+   "market": false,
+   "as_of": "2025-12-31",
+   "quote": "175,000,000",
+   "url": "https://s201.q4cdn.com/405089319/files/doc_downloads/2026/03/60488-AGL-2025-Annual-Statement.pdf",
+   "grade": "B"
+  }
+ ],
+ "price": [
+  [
+   "2025-12-31",
+   105.9
+  ],
+  [
+   "2026-03-31",
+   103.1
+  ],
+  [
+   "2026-06-30",
+   102.2
+  ],
+  [
+   "2026-09-30",
+   92.8
+  ]
+ ],
+ "all_three": 104
+}

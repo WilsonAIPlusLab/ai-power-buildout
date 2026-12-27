@@ -1,0 +1,16 @@
+﻿holder,campus,bond,amount_usd,market_value,date,grade,source
+PIMCO Income Fund,Meta Hyperion,Beignet,4119990000,False,2026-09-30,A,https://www.sec.gov/Archives/edgar/data/810893/000141036826126168/primary_doc.xml
+PIMCO GIS Income Fund (Irish UCITS),Meta Hyperion,Beignet,2310110000,False,2026-06-30,B,https://www.hangseng.com/cms/ods/0c00001v2u/odir/0c00001v2uodir1429660e_20260630.pdf
+PIMCO Income Fund,Stargate Michigan,RD Michigan,1864698000,False,2026-09-30,A,https://www.sec.gov/Archives/edgar/data/810893/000141036826126168/primary_doc.xml
+PIMCO GIS Income Fund (Irish UCITS),Stargate Michigan,RD Michigan,1399279000,False,2026-06-30,B,https://www.hangseng.com/cms/ods/0c00001v2u/odir/0c00001v2uodir1429660e_20260630.pdf
+Athene Annuity and Life (bought),Meta El Paso,Sopaipilla,795000000,False,2026-08-10,B,https://d1io3yog0oux5.cloudfront.net/_c49efb043a679571dfd78c779548b970/athene/db/2370/22578/pdf/3Q_2026_AAIA_Statement_-_FINAL.pdf
+PIMCO Total Return Fund,Meta Hyperion,Beignet,471206000,False,2026-09-30,A,https://www.sec.gov/Archives/edgar/data/810893/000141036826126284/primary_doc.xml
+PIMCO Total Return Fund,Stargate Michigan,RD Michigan,289720000,False,2026-09-30,A,https://www.sec.gov/Archives/edgar/data/810893/000141036826126284/primary_doc.xml
+PIMCO Long Duration Credit Bond Portfolio,Meta Hyperion,Beignet,282070000,False,2026-09-30,A,https://www.sec.gov/Archives/edgar/data/810893/000141036826126101/primary_doc.xml
+Bridge Builder Core Plus Bond Fund,Meta Hyperion,Beignet,279609000,False,2026-09-30,A,https://www.sec.gov/Archives/edgar/data/1567101/000100371526004355/primary_doc.xml
+Norway Government Pension Fund Global,Meta Hyperion,Beignet,266440614,True,2026-06-30,A,https://www.nbim.no/api/investments/v2/2026-06-30.json
+New York Life Insurance Co,Meta Hyperion,Beignet,230160000,False,2025-12-31,B,https://www.newyorklife.com/assets/docs/pdfs/financial-info/2025/NYLIC-4th-Qtr-2025-Statement.pdf
+PIMCO Low Duration Income Fund,Meta Hyperion,Beignet,223920000,False,2026-09-30,A,https://www.sec.gov/Archives/edgar/data/810893/000141036826126266/primary_doc.xml
+PIMCO Long Duration Credit Bond Portfolio,Stargate Michigan,RD Michigan,203093000,False,2026-09-30,A,https://www.sec.gov/Archives/edgar/data/810893/000141036826126101/primary_doc.xml
+PIMCO Low Duration Income Fund,Stargate Michigan,RD Michigan,186163000,False,2026-09-30,A,https://www.sec.gov/Archives/edgar/data/810893/000141036826126266/primary_doc.xml
+American General Life (Corebridge),Meta Hyperion,Beignet,175000000,False,2025-12-31,B,https://s201.q4cdn.com/405089319/files/doc_downloads/2026/03/60488-AGL-2025-Annual-Statement.pdf

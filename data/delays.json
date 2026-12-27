@@ -1,0 +1,940 @@
+{
+ "rows": [
+  {
+   "site": "Abilene (first power)",
+   "epoch": "OpenAI Stargate Abilene",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "date": "2025-09-26",
+   "days": 0,
+   "open": true,
+   "leased": true,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2025",
+    "as_of": "2024-07-18",
+    "quote": "The data center is expected to be energized in 2025",
+    "url": "https://lancium.com/2024/07/18/crusoe-lancium-clean-campus/",
+    "grade": "B"
+   },
+   "outcome": {
+    "value": "2025-09-26",
+    "as_of": "2026-12-15",
+    "quote": "OpenAI Stargate Abilene,2025-09-26",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": "We use the first promise, from July 2024. A later one, from October 2024, said the first half of 2025. Against that, it was about three months late."
+  },
+  {
+   "site": "Core Scientific / CoreWeave first 200 MW",
+   "epoch": "CoreWeave Denton TX",
+   "from": "2025-01-01",
+   "to": "2025-06-30",
+   "date": "2026-03-02",
+   "days": 245,
+   "open": true,
+   "leased": true,
+   "dated_by": "company",
+   "promise": {
+    "value": "1H 2025",
+    "as_of": "2024-06-04",
+    "quote": "operational status in the first half of 2025",
+    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828024026483/corzcoreweavehpc.htm",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "200MW 1H25, 270MW 2H25, 382MW 1H26, 500MW 2H26",
+    "as_of": "2024-11-06",
+    "quote": "1H 2025 2H 2025 1H 2026 2H 2026 200MW 270MW 382MW 500MW",
+    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828024045714/corescientificq32024earn.htm",
+    "grade": "A"
+   },
+   "exact": false,
+   "note": "Only 185 MW of the promised 200 MW was being billed by this date, so the real delay is longer."
+  },
+  {
+   "site": "Ellendale / Polaris Forge 1 (first building)",
+   "epoch": "CoreWeave Ellendale ND",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "date": "2025-11-30",
+   "days": 0,
+   "open": true,
+   "leased": true,
+   "dated_by": "company",
+   "promise": {
+    "value": "2025",
+    "as_of": "2024-08-30",
+    "quote": "becomes operational, which is expected in calendar year 2025",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487924000216/apld-20240531.htm",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2025-11",
+    "as_of": "2026-01-08",
+    "quote": "completed and became operational in November 2025",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000006/apld-20251130.htm",
+    "grade": "A"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Lake Mariner CB-1 (Core42)",
+   "epoch": "Core42 Lake Mariner",
+   "from": "2025-01-01",
+   "to": "2025-03-31",
+   "date": "2025-08-31",
+   "days": 153,
+   "open": true,
+   "leased": true,
+   "dated_by": "company",
+   "promise": {
+    "value": "Q1 2025",
+    "as_of": "2024-11-12",
+    "quote": "CB-1 is scheduled to be operational by the first quarter of 2025",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330124000147/wulf-20240930.htm",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2025-08",
+    "as_of": "2025-11-10",
+    "quote": "CB-1 generating revenue (August 2025)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330125000096/wulfq32025investorupdate.htm",
+    "grade": "A"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Lake Mariner Fluidstack phases",
+   "epoch": "Anthropic Lake Mariner",
+   "from": "2026-01-01",
+   "to": "2026-06-30",
+   "date": "2026-07-10",
+   "days": 10,
+   "open": true,
+   "leased": true,
+   "dated_by": "company",
+   "promise": {
+    "value": "1H 2026 (first 40 MW); year-end 2026 (200+ MW)",
+    "as_of": "2025-08-14",
+    "quote": "first half of 2026, with the full 200+ MW deployed by year-end 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925078084/tm2523008d2_ex99-1.htm",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2026-07 (early)",
+    "as_of": "2026-08-05",
+    "quote": "completed delivery of CB-3 in early July",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000162/a_wulfearningsreleaseq22026.htm",
+    "grade": "A"
+   },
+   "exact": true,
+   "note": "The company said early July. July 10 is used, so the real delay may be shorter."
+  },
+  {
+   "site": "Barber Lake phase I",
+   "epoch": "Anthropic Barber Lake",
+   "from": "2026-09-01",
+   "to": "2026-09-30",
+   "date": "2026-12-30",
+   "days": 91,
+   "open": false,
+   "leased": true,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "by September 2026",
+    "as_of": "2025-09-25",
+    "quote": "deliver the Facility to Fluidstack by September 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010325012168/dp234624_8k.htm",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2026-12-30",
+    "as_of": "2026-12-15",
+    "quote": "Anthropic Barber Lake,2026-12-30",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Black Pearl (Amazon)",
+   "epoch": null,
+   "from": "2026-10-01",
+   "to": "2026-10-31",
+   "date": "2026-08-31",
+   "days": -31,
+   "open": true,
+   "leased": true,
+   "dated_by": "company",
+   "promise": {
+    "value": "2026-10-01",
+    "as_of": "2026-02-03",
+    "quote": "initial rent targeted to begin October 1, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010326001480/dp240991_ex9901.htm",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2026-08",
+    "as_of": "2026-10-13",
+    "quote": "August 2026 to July 2041 through the end of the Black Pearl base",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819989/000119312526419743/d134900dex991.htm",
+    "grade": "A"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Helios phase I",
+   "epoch": "Coreweave Helios",
+   "from": "2026-01-01",
+   "to": "2026-06-30",
+   "date": "2026-06-30",
+   "days": 0,
+   "open": true,
+   "leased": true,
+   "dated_by": "company",
+   "promise": {
+    "value": "1H 2026",
+    "as_of": "2025-05-13",
+    "quote": "expected to be delivered by the end of the first half of 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939225000005/glxy-20250331.htm",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "1H 2026",
+    "as_of": "2026-08-10",
+    "quote": "ended June 30, 2026, attributable to the commencement of the CoreWeave Phase I lease",
+    "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000091/glxy-20260630.htm",
+    "grade": "A"
+   },
+   "exact": false,
+   "note": ""
+  },
+  {
+   "site": "River Bend first hall",
+   "epoch": "Anthropic River Bend",
+   "from": "2027-04-01",
+   "to": "2027-06-30",
+   "date": "2027-06-30",
+   "days": 0,
+   "open": false,
+   "leased": true,
+   "dated_by": "company",
+   "promise": {
+    "value": "Q2 2027",
+    "as_of": "2025-12-17",
+    "quote": "Initial data hall at River Bend scheduled for completion and commissioning in Q2 2027",
+    "url": "https://canada.hut8.com/resources/press-releases/hut-8-signs-15-year-245-mw-ai-data-center-lease-at-river-bend-campus-with-total-contract-value-of-usd7-0-billion",
+    "grade": "B"
+   },
+   "outcome": {
+    "value": "Q2 2027",
+    "as_of": "2026-11-04",
+    "quote": "initial data hall delivery targeted for Q2 2027 at River Bend",
+    "url": "https://www.prnewswire.com/news-releases/hut-8-reports-third-quarter-2026-results-302928583.html",
+    "grade": "B"
+   },
+   "exact": false,
+   "note": ""
+  },
+  {
+   "site": "Abernathy",
+   "epoch": "Anthropic Abernathy",
+   "from": "2026-07-01",
+   "to": "2026-12-31",
+   "date": "2026-12-31",
+   "days": 0,
+   "open": false,
+   "leased": true,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2H 2026",
+    "as_of": "2025-10-28",
+    "quote": "expected to be delivered in the second half of 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925102858/tm2529509d1_ex99-1.htm",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2026-12-31",
+    "as_of": "2026-12-15",
+    "quote": "Anthropic Abernathy,2026-12-31",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Shackelford / Frontier first building",
+   "epoch": "OpenAI Stargate Shackelford",
+   "from": "2026-07-01",
+   "to": "2026-12-31",
+   "date": "2027-08-15",
+   "days": 227,
+   "open": false,
+   "leased": true,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2H 2026",
+    "as_of": "2025-08-20",
+    "quote": "first building slated for completion in the second half of 2026",
+    "url": "https://pgjonline.com/news/2025/august/vantage-data-centers-to-build-25-billion-ai-campus-in-texas",
+    "grade": "C"
+   },
+   "outcome": {
+    "value": "2027-08-15",
+    "as_of": "2026-12-15",
+    "quote": "OpenAI Stargate Shackelford,2027-08-15",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": "Oracle said in December 2026 that delivery begins in January."
+  },
+  {
+   "site": "Project Jupiter",
+   "epoch": "OpenAI Stargate New Mexico",
+   "from": "2026-10-01",
+   "to": "2026-12-31",
+   "date": "2028-12-31",
+   "days": 731,
+   "open": false,
+   "leased": true,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "end of 2026",
+    "as_of": "2025-09-23",
+    "quote": "estimated to be operational by the end of 2026",
+    "url": "https://www.abqjournal.com/business/doa-na-countys-project-jupiter-joins-500-billion-stargate-initiative-led-by-openai-oracle/493927",
+    "grade": "C"
+   },
+   "outcome": {
+    "value": "2028-12-31",
+    "as_of": "2026-12-15",
+    "quote": "OpenAI Stargate New Mexico,2028-12-31",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Vineland first capacity",
+   "epoch": "Microsoft-Nebius New Jersey",
+   "from": "2025-07-01",
+   "to": "2025-12-31",
+   "date": "2025-11-30",
+   "days": 0,
+   "open": true,
+   "leased": true,
+   "dated_by": "company",
+   "promise": {
+    "value": "2H 2025",
+    "as_of": "2025-04-30",
+    "quote": "initial capacity expected to be available in the second half of 2025",
+    "url": "https://www.sec.gov/Archives/edgar/data/1513845/000155837025005991/nbis-20241231x20f.htm",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2025-11 and 2026-02",
+    "as_of": "2026-04-30",
+    "quote": "first tranche delivered in November 2025, and the second in February 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+    "grade": "A"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Abilene expansion for Microsoft",
+   "epoch": "Crusoe Abilene Expansion",
+   "from": "2027-05-01",
+   "to": "2027-08-31",
+   "date": "2027-09-17",
+   "days": 17,
+   "open": false,
+   "leased": true,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "mid-2027",
+    "as_of": "2026-03-27",
+    "quote": "first building expected to be energized in mid-2027",
+    "url": "https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+    "grade": "B"
+   },
+   "outcome": {
+    "value": "2027-09-17",
+    "as_of": "2026-12-15",
+    "quote": "Crusoe Abilene Expansion,2027-09-17",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "IREN Childress Horizon 1",
+   "epoch": null,
+   "from": "2025-07-01",
+   "to": "2025-12-31",
+   "date": "2026-08-13",
+   "days": 225,
+   "open": true,
+   "leased": true,
+   "dated_by": "company",
+   "promise": {
+    "value": "2H 2025",
+    "as_of": "2025-05-06",
+    "quote": "Horizon 1 AI Data Center on track for H2 2025 delivery",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000037/aprilmonthlyupdatevf.htm",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2026-08-13",
+    "as_of": "2026-08-13",
+    "quote": "NEW YORK, August 13, 2026 (GLOBE NEWSWIRE) – IREN Limited",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126032638/ef20080141_ex99-1.htm",
+    "grade": "A"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Muskogee",
+   "epoch": "CoreWeave Muskogee OK",
+   "from": "2026-01-01",
+   "to": "2026-12-31",
+   "date": "2026-11-05",
+   "days": 0,
+   "open": true,
+   "leased": true,
+   "dated_by": "company",
+   "promise": {
+    "value": "2026",
+    "as_of": "2024-11-25",
+    "quote": "The site is expected to be operational in 2026",
+    "url": "https://www.okcommerce.gov/core-scientific-and-port-muskogee-break-ground-on-100-mw-hpc-data-center/",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "by 2026-11-05",
+    "as_of": "2026-11-05",
+    "quote": "~70 MW ~70Muskogee, OK",
+    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/q3fy26earningsdeckvfinal.htm",
+    "grade": "A"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Bulk N01 Vennesla",
+   "epoch": "CoreWeave Norway",
+   "from": "2025-06-01",
+   "to": "2025-08-31",
+   "date": "2025-07-27",
+   "days": 0,
+   "open": true,
+   "leased": true,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "summer 2025",
+    "as_of": "2025-03-14",
+    "quote": "expected to be operational by Summer 2025",
+    "url": "https://www.datacenter-forum.com/bulk-data-centers/coreweave-and-bulk-infrastructure-partner-to-launch-one-of-europes-largest-ai-deployments-in-norway",
+    "grade": "C"
+   },
+   "outcome": {
+    "value": "2025-07-27",
+    "as_of": "2026-12-15",
+    "quote": "CoreWeave Norway,2025-07-27",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Sines first deployment",
+   "epoch": "Start Campus Sines Data Campus",
+   "from": "2026-01-01",
+   "to": "2026-03-31",
+   "date": "2026-04-03",
+   "days": 3,
+   "open": true,
+   "leased": true,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "Q1 2026",
+    "as_of": "2025-10-15",
+    "quote": "set to be live by Q1 2026",
+    "url": "https://suboptic.org/news/start-campus-selected-by-nscale-for-the-european-union-s-first-and-largest-deployment-of-nvidia-blackwell-ultra-ai-infrastructure-in-support-of-microsoft",
+    "grade": "B"
+   },
+   "outcome": {
+    "value": "2026-04-03",
+    "as_of": "2026-12-15",
+    "quote": "Start Campus Sines Data Campus,2026-04-03",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Narvik",
+   "epoch": "Microsoft Narvik Norway",
+   "from": "2026-01-01",
+   "to": "2026-12-31",
+   "date": "2026-12-31",
+   "days": 0,
+   "open": false,
+   "leased": true,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2026",
+    "as_of": "2025-09-17",
+    "quote": "begin to deliver services in stages, commencing in 2026",
+    "url": "https://news.microsoft.com/source/emea/features/the-port-town-in-norway-emerging-as-an-ai-hub/",
+    "grade": "B"
+   },
+   "outcome": {
+    "value": "2026-12-31",
+    "as_of": "2026-12-15",
+    "quote": "Microsoft Narvik Norway,2026-12-31",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Borlange (Mistral)",
+   "epoch": "EcoDataCenter 2",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "date": "2027-06-30",
+   "days": 0,
+   "open": false,
+   "leased": true,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2027",
+    "as_of": "2026-02-11",
+    "quote": "Scheduled to open in 2027",
+    "url": "https://www.mynewsdesk.com/se/ecodatacenter/pressreleases/mistral-ai-and-ecodatacenter-partner-to-build-ai-focused-data-center-in-sweden-3431886",
+    "grade": "B"
+   },
+   "outcome": {
+    "value": "2027-06-30",
+    "as_of": "2026-12-15",
+    "quote": "EcoDataCenter 2,2027-06-30",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "QTS Cedar Rapids first building",
+   "epoch": "QTS Cedar Rapids",
+   "from": "2026-01-01",
+   "to": "2026-12-31",
+   "date": "2026-12-31",
+   "days": 0,
+   "open": false,
+   "leased": true,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2026",
+    "as_of": "2025-08-13",
+    "quote": "the initial building due for completion in 2026",
+    "url": "https://www.constructionbriefing.com/news/construction-starts-on-us10bn-iowa-data-centre-campus/8083316.article",
+    "grade": "C"
+   },
+   "outcome": {
+    "value": "2026-12-31",
+    "as_of": "2026-12-15",
+    "quote": "QTS Cedar Rapids,2026-12-31",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Meta Jeffersonville",
+   "epoch": "Meta Jeffersonville",
+   "from": "2026-01-01",
+   "to": "2026-12-31",
+   "date": "2026-06-04",
+   "days": 0,
+   "open": true,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2026",
+    "as_of": "2024-01-25",
+    "quote": "expects the data center to be operational in 2026",
+    "url": "https://www.iedc.in.gov/events/news/details/2024/01/25/gov.-holcomb-announces-meta-to-build-an-800m-data-center-campus-in-indiana",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2026-06-04",
+    "as_of": "2026-12-15",
+    "quote": "Meta Jeffersonville,2026-06-04",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Meta Rosemount",
+   "epoch": "Meta Rosemount",
+   "from": "2026-01-01",
+   "to": "2026-12-31",
+   "date": "2026-06-19",
+   "days": 0,
+   "open": true,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2026",
+    "as_of": "2024-03-14",
+    "quote": "Meta to open data center in Rosemount in 2026",
+    "url": "https://www.mprnews.org/story/2024/03/14/meta-to-open-data-center-in-rosemount-in-2026",
+    "grade": "C"
+   },
+   "outcome": {
+    "value": "2026-06-19",
+    "as_of": "2026-12-15",
+    "quote": "Meta Rosemount,2026-06-19",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Meta Montgomery",
+   "epoch": "Meta Montgomery",
+   "from": "2026-10-01",
+   "to": "2026-12-31",
+   "date": "2026-06-18",
+   "days": -105,
+   "open": true,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "end of 2026",
+    "as_of": "2024-05-02",
+    "quote": "expected to go online at the end of 2026",
+    "url": "https://www.madeinalabama.com/2024/05/meta-plans-to-build-800-million-next-generation-data-center-in-montgomery/",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2026-06-18",
+    "as_of": "2026-12-15",
+    "quote": "Meta Montgomery,2026-06-18",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Meta Aiken",
+   "epoch": "Meta Aiken",
+   "from": "2027-03-01",
+   "to": "2027-05-31",
+   "date": "2026-08-07",
+   "days": -206,
+   "open": true,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "spring 2027",
+    "as_of": "2024-08-29",
+    "quote": "expected to be operational in spring 2027",
+    "url": "https://governor.sc.gov/news/2024-08/meta-selects-aiken-county-first-south-carolina-data-center",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2026-08-07",
+    "as_of": "2026-12-15",
+    "quote": "Meta Aiken,2026-08-07",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Meta Cheyenne",
+   "epoch": "Meta Cheyenne",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "date": "2026-07-25",
+   "days": -160,
+   "open": true,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2027",
+    "as_of": "2024-07-02",
+    "quote": "expected to go online in 2027",
+    "url": "https://cheyenneleads.org/?p=5957",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2026-07-25",
+    "as_of": "2026-12-15",
+    "quote": "Meta Cheyenne,2026-07-25",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Meta Bowling Green",
+   "epoch": "Meta Bowling Green",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "date": "2027-02-01",
+   "days": 0,
+   "open": false,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2027",
+    "as_of": "2025-04-10",
+    "quote": "expected to be fully operational sometime in 2027",
+    "url": "https://toledofreepress.com/meta-building-data-center-in-wood-county",
+    "grade": "C"
+   },
+   "outcome": {
+    "value": "2027-02-01",
+    "as_of": "2026-12-15",
+    "quote": "Meta Bowling Green,2027-02-01",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Meta Kuna",
+   "epoch": "Meta Kuna",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "date": "2026-06-01",
+   "days": 152,
+   "open": true,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2025",
+    "as_of": "2024-10-25",
+    "quote": "Slated to be completed in 2025",
+    "url": "https://www.idahobusinessreview.com/2024/10/25/metas-mega-data-center-in-kuna-on-track-to-be-completed-by-2025/",
+    "grade": "C"
+   },
+   "outcome": {
+    "value": "2026-06-01",
+    "as_of": "2026-12-15",
+    "quote": "Meta Kuna,2026-06-01",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": "A trade report of September 4, 2026 said it had gone live."
+  },
+  {
+   "site": "Meta Prometheus",
+   "epoch": "Meta Prometheus",
+   "from": "2026-01-01",
+   "to": "2026-12-31",
+   "date": "2026-11-30",
+   "days": 0,
+   "open": true,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2026 (1 GW)",
+    "as_of": "2025-07-14",
+    "quote": "bring a 1 GW super cluster, called Prometheus, online in 2026",
+    "url": "https://techcrunch.com/2025/07/14/mark-zuckerberg-says-meta-is-building-a-5gw-ai-data-center",
+    "grade": "C"
+   },
+   "outcome": {
+    "value": "2026-11-30",
+    "as_of": "2026-12-15",
+    "quote": "Meta Prometheus,2026-11-30",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Fairwater Wisconsin phase 1",
+   "epoch": "Microsoft Fairwater Wisconsin",
+   "from": "2026-01-01",
+   "to": "2026-04-30",
+   "date": "2026-04-16",
+   "days": 0,
+   "open": true,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "early 2026",
+    "as_of": "2025-09-18",
+    "quote": "bring this AI datacenter online in early 2026",
+    "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
+    "grade": "B"
+   },
+   "outcome": {
+    "value": "2026-04-16",
+    "as_of": "2026-12-15",
+    "quote": "Microsoft Fairwater Wisconsin,2026-04-16",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Google Mesa",
+   "epoch": "Google Mesa",
+   "from": "2025-06-01",
+   "to": "2025-08-31",
+   "date": "2025-07-01",
+   "days": 0,
+   "open": true,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "summer 2025",
+    "as_of": "2023-09-07",
+    "quote": "first phase, which is expected to be finished in summer 2025",
+    "url": "https://kjzz.org/content/1856930/google-breaks-ground-600-million-mesa-data-center",
+    "grade": "C"
+   },
+   "outcome": {
+    "value": "2025-07-01",
+    "as_of": "2026-12-15",
+    "quote": "Google Mesa,2025-07-01",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Google Cedar Rapids",
+   "epoch": "Google Cedar Rapids",
+   "from": "2026-01-01",
+   "to": "2026-12-31",
+   "date": "2026-12-31",
+   "days": 0,
+   "open": false,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "2026",
+    "as_of": "2025-03-03",
+    "quote": "approved at the end of January 2025 and expected to be operational in 2026",
+    "url": "https://datacenterfrontier.com/site-selection/article/55268088/voices-of-the-industry",
+    "grade": "C"
+   },
+   "outcome": {
+    "value": "2026-12-31",
+    "as_of": "2026-12-15",
+    "quote": "Google Cedar Rapids,2026-12-31",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  },
+  {
+   "site": "Amazon Madison Mega Site",
+   "epoch": "Amazon Madison Mega Site",
+   "from": "2025-04-01",
+   "to": "2025-09-30",
+   "date": "2025-06-23",
+   "days": 0,
+   "open": true,
+   "leased": false,
+   "dated_by": "epoch",
+   "promise": {
+    "value": "Q2-Q3 2025",
+    "as_of": "2024-05-22",
+    "quote": "operational as early as the second or third quarter of 2025",
+    "url": "https://guest.house.gov/media/in-the-news/amazon-breaks-ground-site-here-0",
+    "grade": "A"
+   },
+   "outcome": {
+    "value": "2025-06-23",
+    "as_of": "2026-12-15",
+    "quote": "Amazon Madison Mega Site,2025-06-23",
+    "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "grade": "B"
+   },
+   "exact": true,
+   "note": ""
+  }
+ ],
+ "held": [
+  [
+   "Lordstown",
+   "promise failed its check"
+  ],
+  [
+   "Lancaster first 100 MW",
+   "promise failed its check"
+  ],
+  [
+   "Colossus 2 at 1.5 GW",
+   "promise failed its check"
+  ],
+  [
+   "Stargate UAE first 200 MW",
+   "no passed claim for the opening date"
+  ]
+ ],
+ "count": {
+  "opened": {
+   "n": 22,
+   "late": 6,
+   "on_time": 12,
+   "early": 4
+  },
+  "pending": {
+   "n": 11,
+   "late": 4,
+   "on_time": 7,
+   "early": 0
+  },
+  "leased": {
+   "n": 21,
+   "late": 9,
+   "on_time": 11,
+   "early": 1
+  },
+  "owned": {
+   "n": 12,
+   "late": 1,
+   "on_time": 8,
+   "early": 3
+  },
+  "epoch_dated": 23
+ }
+}

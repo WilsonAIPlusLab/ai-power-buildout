@@ -1,0 +1,638 @@
+[
+ {
+  "q": "2022-06-30",
+  "total": 67033000000,
+  "by": {
+   "Microsoft": {
+    "usd": 16000000000,
+    "as_of": "2022-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+    "quote": "not yet commenced of $7.2 billion and $8.8 billion"
+   },
+   "Meta": {
+    "usd": 10210000000,
+    "as_of": "2022-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680122000082/meta-20220630.htm",
+    "quote": "lease obligations of approximately $8.58 billion and $1.63 billion"
+   },
+   "Oracle": {
+    "usd": 4100000000,
+    "as_of": "2022-05-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022023675/orcl-10k_20220531.htm",
+    "quote": "we have $4.1 billion of additional operating lease commitments"
+   },
+   "Amazon": {
+    "usd": 31823000000,
+    "as_of": "2022-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000019/amzn-20220630.htm",
+    "quote": "Leases not yet commenced 545 1,711 2,324 2,350 2,381 22,512 31,823"
+   },
+   "Alphabet": {
+    "usd": 4900000000,
+    "as_of": "2022-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000071/goog-20220630.htm",
+    "quote": "not yet commenced with future lease payments of $4.9 billion"
+   }
+  }
+ },
+ {
+  "q": "2022-09-30",
+  "total": null,
+  "by": {
+   "Microsoft": {
+    "usd": 17000000000,
+    "as_of": "2022-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022035087/msft-10q_20220930.htm",
+    "quote": "not yet commenced of $6.5 billion and $10.5 billion"
+   },
+   "Meta": {
+    "usd": 10160000000,
+    "as_of": "2022-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680122000108/meta-20220930.htm",
+    "quote": "lease obligations of approximately $8.62 billion and $1.54 billion"
+   },
+   "Amazon": {
+    "usd": 27709000000,
+    "as_of": "2022-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000023/amzn-20220930.htm",
+    "quote": "Leases not yet commenced 213 1,562 2,158 2,126 2,153 19,497 27,709"
+   },
+   "Alphabet": {
+    "usd": 4100000000,
+    "as_of": "2022-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000090/goog-20220930.htm",
+    "quote": "not yet commenced with future lease payments of $4.1 billion"
+   }
+  }
+ },
+ {
+  "q": "2022-12-31",
+  "total": 73649000000,
+  "by": {
+   "Microsoft": {
+    "usd": 26000000000,
+    "as_of": "2022-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459023000733/msft-10q_20221231.htm",
+    "quote": "not yet commenced of $6.3 billion and $19.7 billion"
+   },
+   "Meta": {
+    "usd": 9790000000,
+    "as_of": "2022-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000013/meta-20221231.htm",
+    "quote": "lease obligations of approximately $8.36 billion and $1.43 billion"
+   },
+   "Oracle": {
+    "usd": 7100000000,
+    "as_of": "2022-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022039278/orcl-10q_20221130.htm",
+    "quote": "increased to $7.1 billion as of"
+   },
+   "Amazon": {
+    "usd": 27029000000,
+    "as_of": "2022-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+    "quote": "Leases not yet commenced 1,252 2,043 2,185 2,160 2,152 17,237 27,029"
+   },
+   "Alphabet": {
+    "usd": 3730000000,
+    "as_of": "2022-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+    "quote": "lease payments of $630 million and $3.1 billion"
+   }
+  }
+ },
+ {
+  "q": "2023-03-31",
+  "total": 76259000000,
+  "by": {
+   "Microsoft": {
+    "usd": 26900000000,
+    "as_of": "2023-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023014423/msft-20230331.htm",
+    "quote": "not yet commenced of $5.0 billion and $21.9 billion"
+   },
+   "Meta": {
+    "usd": 11590000000,
+    "as_of": "2023-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000067/meta-20230331.htm",
+    "quote": "lease obligations of approximately $10.26 billion and $1.33 billion"
+   },
+   "Oracle": {
+    "usd": 8400000000,
+    "as_of": "2023-02-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459023003413/orcl-10q_20230228.htm",
+    "quote": "increased to $8.4 billion as of"
+   },
+   "Amazon": {
+    "usd": 26369000000,
+    "as_of": "2023-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000008/amzn-20230331.htm",
+    "quote": "Leases not yet commenced 1,025 2,048 2,048 2,019 2,056 17,173 26,369"
+   },
+   "Alphabet": {
+    "usd": 3000000000,
+    "as_of": "2023-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000045/goog-20230331.htm",
+    "quote": "not yet commenced with future lease payments of $3.0 billion"
+   }
+  }
+ },
+ {
+  "q": "2023-06-30",
+  "total": 88959000000,
+  "by": {
+   "Microsoft": {
+    "usd": 42100000000,
+    "as_of": "2023-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+    "quote": "not yet commenced of $7.7 billion and $34.4 billion"
+   },
+   "Meta": {
+    "usd": 10870000000,
+    "as_of": "2023-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000093/meta-20230630.htm",
+    "quote": "lease obligations of approximately $9.62 billion and $1.25 billion"
+   },
+   "Oracle": {
+    "usd": 9100000000,
+    "as_of": "2023-05-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017023028914/orcl-20230531.htm",
+    "quote": "we have $9.1 billion of additional operating lease commitments"
+   },
+   "Amazon": {
+    "usd": 23989000000,
+    "as_of": "2023-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000012/amzn-20230630.htm",
+    "quote": "Leases not yet commenced 558 2,009 1,887 1,897 1,926 15,712 23,989"
+   },
+   "Alphabet": {
+    "usd": 2900000000,
+    "as_of": "2023-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000070/goog-20230630.htm",
+    "quote": "not yet commenced with future lease payments of $2.9 billion"
+   }
+  }
+ },
+ {
+  "q": "2023-09-30",
+  "total": null,
+  "by": {
+   "Microsoft": {
+    "usd": 82600000000,
+    "as_of": "2023-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023054855/msft-20230930.htm",
+    "quote": "not yet commenced of $7.5 billion and $75.1 billion"
+   },
+   "Meta": {
+    "usd": 8740000000,
+    "as_of": "2023-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000103/meta-20230930.htm",
+    "quote": "lease obligations of approximately $7.51 billion and $1.23 billion"
+   },
+   "Amazon": {
+    "usd": 25910000000,
+    "as_of": "2023-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000018/amzn-20230930.htm",
+    "quote": "Leases not yet commenced 284 1,963 1,750 1,888 1,956 18,069 25,910"
+   },
+   "Alphabet": {
+    "usd": 3500000000,
+    "as_of": "2023-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000094/goog-20230930.htm",
+    "quote": "not yet commenced with future lease payments of $3.5 billion"
+   }
+  }
+ },
+ {
+  "q": "2023-12-31",
+  "total": 153778000000,
+  "by": {
+   "Microsoft": {
+    "usd": 92600000000,
+    "as_of": "2023-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024008814/msft-20231231.htm",
+    "quote": "not yet commenced of $7.5 billion and $85.1 billion"
+   },
+   "Meta": {
+    "usd": 8440000000,
+    "as_of": "2023-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/meta-20231231.htm",
+    "quote": "lease obligations of approximately $7.07 billion and $1.37 billion"
+   },
+   "Oracle": {
+    "usd": 10600000000,
+    "as_of": "2023-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017023069682/orcl-20231130.htm",
+    "quote": "operating lease commitments to $10.6 billion"
+   },
+   "Amazon": {
+    "usd": 38181000000,
+    "as_of": "2023-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+    "quote": "Leases not yet commenced 2,034 2,620 2,836 2,852 2,979 24,860 38,181"
+   },
+   "Alphabet": {
+    "usd": 3957000000,
+    "as_of": "2023-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm",
+    "quote": "lease payments of $657 million and $3.3 billion"
+   }
+  }
+ },
+ {
+  "q": "2024-03-31",
+  "total": 161592000000,
+  "by": {
+   "Microsoft": {
+    "usd": 96200000000,
+    "as_of": "2024-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024048288/msft-20240331.htm",
+    "quote": "not yet commenced of $8.4 billion and $87.8 billion"
+   },
+   "Meta": {
+    "usd": 6170000000,
+    "as_of": "2024-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000049/meta-20240331.htm",
+    "quote": "lease obligations of approximately $6.17 billion"
+   },
+   "Oracle": {
+    "usd": 18800000000,
+    "as_of": "2024-02-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024029904/orcl-20240229.htm",
+    "quote": "operating lease commitments to $18.8 billion"
+   },
+   "Amazon": {
+    "usd": 36822000000,
+    "as_of": "2024-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000083/amzn-20240331.htm",
+    "quote": "Leases not yet commenced 1,692 2,579 2,712 2,759 2,893 24,187 36,822"
+   },
+   "Alphabet": {
+    "usd": 3600000000,
+    "as_of": "2024-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000053/goog-20240331.htm",
+    "quote": "not yet commenced with future lease payments of $3.6 billion"
+   }
+  }
+ },
+ {
+  "q": "2024-06-30",
+  "total": 191147000000,
+  "by": {
+   "Microsoft": {
+    "usd": 117000000000,
+    "as_of": "2024-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+    "quote": "not yet commenced of $8.6 billion and $108.4 billion"
+   },
+   "Meta": {
+    "usd": 6200000000,
+    "as_of": "2024-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000069/meta-20240630.htm",
+    "quote": "lease obligations of approximately $6.20 billion"
+   },
+   "Oracle": {
+    "usd": 22900000000,
+    "as_of": "2024-05-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024075605/orcl-20240531.htm",
+    "quote": "we have $22.9 billion of additional operating lease commitments"
+   },
+   "Amazon": {
+    "usd": 39847000000,
+    "as_of": "2024-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000130/amzn-20240630.htm",
+    "quote": "Leases not yet commenced 1,110 2,852 2,900 2,984 3,062 26,939 39,847"
+   },
+   "Alphabet": {
+    "usd": 5200000000,
+    "as_of": "2024-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000079/goog-20240630.htm",
+    "quote": "not yet commenced with future lease payments of $5.2 billion"
+   }
+  }
+ },
+ {
+  "q": "2024-09-30",
+  "total": 227225000000,
+  "by": {
+   "Microsoft": {
+    "usd": 116100000000,
+    "as_of": "2024-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024118967/msft-20240930.htm",
+    "quote": "not yet commenced of $7.4 billion and $108.7 billion"
+   },
+   "Meta": {
+    "usd": 18490000000,
+    "as_of": "2024-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000081/meta-20240930.htm",
+    "quote": "lease obligations of approximately $18.49 billion"
+   },
+   "Oracle": {
+    "usd": 36200000000,
+    "as_of": "2024-08-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024104905/orcl-20240831.htm",
+    "quote": "operating lease commitments to $36.2 billion"
+   },
+   "Amazon": {
+    "usd": 50335000000,
+    "as_of": "2024-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+    "quote": "Leases not yet commenced 621 2,919 3,262 3,779 3,627 36,127 50,335"
+   },
+   "Alphabet": {
+    "usd": 6100000000,
+    "as_of": "2024-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000118/goog-20240930.htm",
+    "quote": "not yet commenced with future lease payments of $6.1 billion"
+   }
+  }
+ },
+ {
+  "q": "2024-12-31",
+  "total": 245120000000,
+  "by": {
+   "Microsoft": {
+    "usd": 105400000000,
+    "as_of": "2024-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025010491/msft-20241231.htm",
+    "quote": "not yet commenced of $6.0 billion and $99.4 billion"
+   },
+   "Meta": {
+    "usd": 34120000000,
+    "as_of": "2024-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm",
+    "quote": "total lease obligations of approximately $34.12 billion"
+   },
+   "Oracle": {
+    "usd": 36700000000,
+    "as_of": "2024-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024134973/orcl-20241130.htm",
+    "quote": "operating lease commitments to $36.7 billion"
+   },
+   "Amazon": {
+    "usd": 61627000000,
+    "as_of": "2024-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+    "quote": "Leases not yet commenced 2,695 3,691 5,011 4,253 4,286 41,691 61,627"
+   },
+   "Alphabet": {
+    "usd": 7273000000,
+    "as_of": "2024-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+    "quote": "lease payments of $773 million and $6.5 billion"
+   }
+  }
+ },
+ {
+  "q": "2025-03-31",
+  "total": 267371000000,
+  "by": {
+   "Microsoft": {
+    "usd": 99200000000,
+    "as_of": "2025-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025061046/msft-20250331.htm",
+    "quote": "not yet commenced of $4.4 billion and $94.8 billion"
+   },
+   "Meta": {
+    "usd": 35270000000,
+    "as_of": "2025-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000054/meta-20250331.htm",
+    "quote": "lease obligations were approximately $35.27 billion"
+   },
+   "Oracle": {
+    "usd": 48400000000,
+    "as_of": "2025-02-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025037143/orcl-20250228.htm",
+    "quote": "we had $48.4 billion of additional lease commitments"
+   },
+   "Amazon": {
+    "usd": 67201000000,
+    "as_of": "2025-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000036/amzn-20250331.htm",
+    "quote": "Leases not yet commenced 2,116 4,017 5,142 4,591 4,628 46,707 67,201"
+   },
+   "Alphabet": {
+    "usd": 17300000000,
+    "as_of": "2025-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000043/goog-20250331.htm",
+    "quote": "not yet commenced with future lease payments of $17.3 billion"
+   }
+  }
+ },
+ {
+  "q": "2025-06-30",
+  "total": 281444000000,
+  "by": {
+   "Microsoft": {
+    "usd": 92700000000,
+    "as_of": "2025-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+    "quote": "not yet commenced of $92.7 billion"
+   },
+   "Meta": {
+    "usd": 52560000000,
+    "as_of": "2025-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025036791/meta-20250630.htm",
+    "quote": "lease obligations were approximately $52.56 billion"
+   },
+   "Oracle": {
+    "usd": 43400000000,
+    "as_of": "2025-05-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm",
+    "quote": "we have $43.4 billion of additional lease commitments"
+   },
+   "Amazon": {
+    "usd": 68884000000,
+    "as_of": "2025-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000086/amzn-20250630.htm",
+    "quote": "Leases not yet commenced 1,558 4,310 5,047 4,776 4,646 48,547 68,884"
+   },
+   "Alphabet": {
+    "usd": 23900000000,
+    "as_of": "2025-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000062/goog-20250630.htm",
+    "quote": "not yet commenced with future lease payments of $23.9 billion"
+   }
+  }
+ },
+ {
+  "q": "2025-09-30",
+  "total": 381761000000,
+  "by": {
+   "Microsoft": {
+    "usd": 106200000000,
+    "as_of": "2025-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/msft-20250930.htm",
+    "quote": "not yet commenced of $106.2 billion"
+   },
+   "Meta": {
+    "usd": 58140000000,
+    "as_of": "2025-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/meta-20250930.htm",
+    "quote": "lease obligations were approximately $58.14 billion"
+   },
+   "Oracle": {
+    "usd": 99800000000,
+    "as_of": "2025-08-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525200095/orcl-20250831.htm",
+    "quote": "we had $99.8 billion of additional lease commitments"
+   },
+   "Amazon": {
+    "usd": 75021000000,
+    "as_of": "2025-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/amzn-20250930.htm",
+    "quote": "Leases not yet commenced 996 4,856 5,868 5,089 4,995 53,217 75,021"
+   },
+   "Alphabet": {
+    "usd": 42600000000,
+    "as_of": "2025-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000091/goog-20250930.htm",
+    "quote": "not yet commenced with future lease payments of $42.6 billion"
+   }
+  }
+ },
+ {
+  "q": "2025-12-31",
+  "total": 661743000000,
+  "by": {
+   "Microsoft": {
+    "usd": 155100000000,
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027207/msft-20251231.htm",
+    "quote": "not yet commenced of $155.1 billion"
+   },
+   "Meta": {
+    "usd": 103770000000,
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+    "quote": "total lease obligations of approximately $103.77 billion"
+   },
+   "Oracle": {
+    "usd": 248000000000,
+    "as_of": "2025-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525315925/orcl-20251130.htm",
+    "quote": "we had $248 billion of additional lease commitments"
+   },
+   "Amazon": {
+    "usd": 96373000000,
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+    "quote": "Leases not yet commenced 5,808 9,103 6,420 6,571 6,738 61,733 96,373"
+   },
+   "Alphabet": {
+    "usd": 58500000000,
+    "as_of": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+    "quote": "lease payments of $5.8 billion and $52.7 billion"
+   }
+  }
+ },
+ {
+  "q": "2026-03-31",
+  "total": 822427000000,
+  "by": {
+   "Microsoft": {
+    "usd": 196600000000,
+    "as_of": "2026-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm",
+    "quote": "not yet commenced of $196.6 billion"
+   },
+   "Meta": {
+    "usd": 182880000000,
+    "as_of": "2026-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm",
+    "quote": "lease obligations were approximately $182.88 billion"
+   },
+   "Oracle": {
+    "usd": 261000000000,
+    "as_of": "2026-02-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526101045/orcl-20260228.htm",
+    "quote": "we had $261 billion of additional lease commitments"
+   },
+   "Amazon": {
+    "usd": 106347000000,
+    "as_of": "2026-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm",
+    "quote": "Leases not yet commenced 5,135 9,617 7,215 7,296 7,292 69,792 106,347"
+   },
+   "Alphabet": {
+    "usd": 75600000000,
+    "as_of": "2026-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+    "quote": "not yet commenced with future lease payments of $75.6 billion"
+   }
+  }
+ },
+ {
+  "q": "2026-06-30",
+  "total": 1090504000000,
+  "by": {
+   "Microsoft": {
+    "usd": 329100000000,
+    "as_of": "2026-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+    "quote": "not yet commenced of $329.1 billion"
+   },
+   "Meta": {
+    "usd": 278990000000,
+    "as_of": "2026-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm",
+    "quote": "lease obligations were approximately $278.99 billion"
+   },
+   "Oracle": {
+    "usd": 260000000000,
+    "as_of": "2026-05-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+    "quote": "we had $260 billion of additional lease commitments"
+   },
+   "Amazon": {
+    "usd": 137214000000,
+    "as_of": "2026-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
+    "quote": "Leases not yet commenced 4,018 11,732 9,278 9,483 9,227 93,476 137,214"
+   },
+   "Alphabet": {
+    "usd": 85200000000,
+    "as_of": "2026-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+    "quote": "not yet commenced with future lease payments of $85.2 billion"
+   }
+  }
+ },
+ {
+  "q": "2026-09-30",
+  "total": 1303752000000,
+  "by": {
+   "Microsoft": {
+    "usd": 364600000000,
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+    "quote": "not yet commenced of $364.6 billion"
+   },
+   "Meta": {
+    "usd": 355730000000,
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+    "quote": "lease obligations were approximately $355.73 billion"
+   },
+   "Oracle": {
+    "usd": 288000000000,
+    "as_of": "2026-08-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+    "quote": "we had $288 billion of additional lease commitments"
+   },
+   "Amazon": {
+    "usd": 164922000000,
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+    "quote": "Leases not yet commenced 2,590 12,448 11,477 12,193 11,385 114,829 164,922"
+   },
+   "Alphabet": {
+    "usd": 130500000000,
+    "as_of": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+    "quote": "not yet commenced with future lease payments of $130.5 billion"
+   }
+  }
+ }
+]

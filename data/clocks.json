@@ -1,0 +1,1102 @@
+{
+ "checked": "2026-12-26",
+ "rows": [
+  {
+   "id": "meta-hyperion",
+   "campus": "Meta Hyperion",
+   "epoch": "Meta Hyperion",
+   "tenant": "Meta",
+   "owner": "Beignet Investor LLC (Blue Owl funds, 80%); venture 20% owned by Meta",
+   "backstop": "Meta residual value guarantee",
+   "start": 2029.5,
+   "exit": 2033.4583333333333,
+   "exit_last": 2033.4583333333333,
+   "exit_text": "2033-06",
+   "exit_grade": "C",
+   "approx": false,
+   "debts": [
+    {
+     "name": "Senior secured notes 2049",
+     "due": 2049.4112903225805,
+     "due_text": "2049-05-30",
+     "usd": 27293849000.0,
+     "left": null,
+     "coupon": 6.581,
+     "amort": "Fully amortizing",
+     "grade": "A"
+    }
+   ],
+   "mw": 2000,
+   "gap": 16.0,
+   "grade": "C",
+   "kind": "outlasts"
+  },
+  {
+   "id": "meta-el-paso",
+   "campus": "Meta El Paso",
+   "epoch": null,
+   "tenant": "Meta",
+   "owner": "Sopaipilla Investor, LLC (BlackRock funds, 80%); venture 20% owned by Meta",
+   "backstop": "Meta residual value guarantee",
+   "start": 2028.5,
+   "exit": 2032.9166666666667,
+   "exit_last": 2032.9166666666667,
+   "exit_text": "2032-12-01",
+   "exit_grade": "C",
+   "approx": false,
+   "debts": [
+    {
+     "name": "Senior secured notes 2048",
+     "due": 2048.9112903225805,
+     "due_text": "2048-11-30",
+     "usd": 12547000000,
+     "left": null,
+     "coupon": 7.534,
+     "amort": "Amortizing",
+     "grade": "A"
+    }
+   ],
+   "mw": 960,
+   "gap": 16.0,
+   "grade": "C",
+   "kind": "outlasts"
+  },
+  {
+   "id": "hut8-river-bend-fluidstack",
+   "campus": "River Bend",
+   "epoch": "Anthropic River Bend",
+   "tenant": "Fluidstack USA IV Inc.",
+   "owner": "Hut 8 DC LLC",
+   "backstop": "Google LLC",
+   "start": 2027.25,
+   "exit": 2042.25,
+   "exit_last": 2042.25,
+   "exit_text": "2042-04-01",
+   "exit_grade": "B",
+   "approx": false,
+   "debts": [
+    {
+     "name": "Hut 8 DC 6.192% Senior Secured Notes due 2042",
+     "due": 2042.8709677419354,
+     "due_text": "2042-11-15",
+     "usd": 3250000000,
+     "left": null,
+     "coupon": 6.192,
+     "amort": "Fully amortizing, semi-annual from 15 May 2028",
+     "grade": "A"
+    }
+   ],
+   "mw": 245,
+   "gap": 0.6,
+   "grade": "B",
+   "kind": "matched"
+  },
+  {
+   "id": "iren-childress-microsoft",
+   "campus": "Childress, TX (Horizon 1-4)",
+   "epoch": null,
+   "tenant": "Microsoft",
+   "owner": "IE US Hardware 3 LLC (IREN)",
+   "backstop": "IREN Limited limited guarantee until each tranche is accepted",
+   "start": 2026.625,
+   "exit": 2031.625,
+   "exit_last": 2031.625,
+   "exit_text": "2031-08",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [
+    {
+     "name": "DDTL",
+     "due": 2031.997311827957,
+     "due_text": "2031-12-31",
+     "usd": 1545000000.0,
+     "left": null,
+     "coupon": 2.25,
+     "amort": null,
+     "grade": "A"
+    },
+    {
+     "name": "USPP notes",
+     "due": 2031.997311827957,
+     "due_text": "2031-12-31",
+     "usd": 2100000000.0,
+     "left": null,
+     "coupon": 5.96,
+     "amort": null,
+     "grade": "A"
+    }
+   ],
+   "mw": 200,
+   "late": 0,
+   "gap": 0.4,
+   "grade": "A",
+   "kind": "matched"
+  },
+  {
+   "id": "stargate-michigan",
+   "campus": "Stargate Michigan (The Barn, Saline Township)",
+   "epoch": "OpenAI Stargate Michigan",
+   "tenant": "Oracle America Cloud Services LLC",
+   "owner": "RD Michigan Property Owner I LLC (Related Digital and Blackstone)",
+   "backstop": "Oracle Corporation lease guarantee",
+   "start": 2027.5416666666667,
+   "exit": 2045.0416666666667,
+   "exit_last": 2045.0416666666667,
+   "exit_text": "2045-01",
+   "exit_grade": "C",
+   "approx": false,
+   "debts": [
+    {
+     "name": "Senior secured notes 2045",
+     "due": 2045.244623655914,
+     "due_text": "2045-03-30",
+     "usd": 14000000000.0,
+     "left": null,
+     "coupon": 7.5,
+     "amort": "6 years interest-only, then 13 years of amortization",
+     "grade": "A"
+    }
+   ],
+   "mw": 974,
+   "gap": 0.2,
+   "grade": "C",
+   "kind": "matched"
+  },
+  {
+   "id": "corz-austin",
+   "campus": "Austin, TX",
+   "epoch": null,
+   "tenant": "CoreWeave",
+   "owner": "Core Scientific Austin / Core Scientific Finance I LLC (Core Scientific)",
+   "backstop": "None external; notes cross-secured by six CoreWeave sites",
+   "start": 2024.2083333333333,
+   "exit": 2031.2083333333333,
+   "exit_last": 2031.2083333333333,
+   "exit_text": "2031-03",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [
+    {
+     "name": "7.750% notes 2031",
+     "due": 2031.3709677419354,
+     "due_text": "2031-05-15",
+     "usd": 3300000000.0,
+     "left": 2665000000.0,
+     "coupon": 7.75,
+     "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
+     "grade": "A"
+    }
+   ],
+   "mw": 16.5,
+   "gap": 0.2,
+   "grade": "A",
+   "kind": "matched"
+  },
+  {
+   "id": "terawulf-lake-mariner-core42",
+   "campus": "Lake Mariner",
+   "epoch": "Core42 Lake Mariner",
+   "tenant": "Core42",
+   "owner": "La Lupa Data LLC (TeraWulf) / WULF Compute LLC",
+   "backstop": null,
+   "start": 2025.5,
+   "exit": 2035.5,
+   "exit_last": 2035.5,
+   "exit_text": "2035-07-01",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [
+    {
+     "name": "WULF Compute 7.750% Senior Secured Notes due 2030",
+     "due": 2030.7876344086021,
+     "due_text": "2030-10-15",
+     "usd": 3200000000,
+     "left": 2375758000,
+     "coupon": 7.75,
+     "amort": "Partially amortizing: semi-annual principal payments on 15 April and 15 October after initial phase completion, with most principal falling due in 2030.",
+     "grade": "A"
+    }
+   ],
+   "mw": 60,
+   "gap": -4.7,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "cipher-barber-lake-fluidstack",
+   "campus": "Barber Lake",
+   "epoch": "Anthropic Barber Lake",
+   "tenant": "Fluidstack USA II Inc.",
+   "owner": "Cipher Barber Lake LLC / Cipher Compute LLC",
+   "backstop": "Google LLC",
+   "start": 2026.75,
+   "exit": 2036.75,
+   "exit_last": 2036.75,
+   "exit_text": "2036-10-01",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [
+    {
+     "name": "Cipher Compute 7.125% Notes due 2030, both",
+     "due": 2030.8709677419354,
+     "due_text": "2030-11-15",
+     "usd": 1733000000,
+     "left": 1058000000,
+     "coupon": 7.125,
+     "amort": "Partially amortizing: semi-annual on 15 May and 15 November after completion of the facility",
+     "grade": "A"
+    }
+   ],
+   "mw": 207,
+   "late": 180,
+   "gap": -5.9,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "terawulf-lake-mariner-fluidstack",
+   "campus": "Lake Mariner",
+   "epoch": "Anthropic Lake Mariner",
+   "tenant": "Fluidstack USA I Inc.",
+   "owner": "Akela Data LLC (TeraWulf) / WULF Compute LLC",
+   "backstop": "Google LLC",
+   "start": 2026.75,
+   "exit": 2036.75,
+   "exit_last": 2036.75,
+   "exit_text": "2036-10-01",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [
+    {
+     "name": "WULF Compute 7.750% Senior Secured Notes due 2030",
+     "due": 2030.7876344086021,
+     "due_text": "2030-10-15",
+     "usd": 3200000000,
+     "left": 2375758000,
+     "coupon": 7.75,
+     "amort": "Partially amortizing: semi-annual principal payments on 15 April and 15 October after initial phase completion, with most principal falling due in 2030.",
+     "grade": "A"
+    }
+   ],
+   "mw": 378,
+   "late": 180,
+   "gap": -6.0,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "corz-denton",
+   "campus": "Denton, TX",
+   "epoch": "CoreWeave Denton TX",
+   "tenant": "CoreWeave",
+   "owner": "Core Scientific Denton / Core Scientific Finance I LLC (Core Scientific)",
+   "backstop": "None external; notes cross-secured by six CoreWeave sites",
+   "start": 2025.5,
+   "exit": 2037.5,
+   "exit_last": 2037.5,
+   "exit_text": "2037",
+   "exit_grade": "A",
+   "approx": true,
+   "debts": [
+    {
+     "name": "7.750% notes 2031",
+     "due": 2031.3709677419354,
+     "due_text": "2031-05-15",
+     "usd": 3300000000.0,
+     "left": 2665000000.0,
+     "coupon": 7.75,
+     "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
+     "grade": "A"
+    }
+   ],
+   "mw": 262,
+   "gap": -6.1,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "corz-marble",
+   "campus": "Marble, NC",
+   "epoch": "CoreWeave Marble NC",
+   "tenant": "CoreWeave",
+   "owner": "Core Scientific Marble / Core Scientific Finance I LLC (Core Scientific)",
+   "backstop": "None external; notes cross-secured by six CoreWeave sites",
+   "start": 2025.5,
+   "exit": 2037.5,
+   "exit_last": 2037.5,
+   "exit_text": "2037",
+   "exit_grade": "A",
+   "approx": true,
+   "debts": [
+    {
+     "name": "7.750% notes 2031",
+     "due": 2031.3709677419354,
+     "due_text": "2031-05-15",
+     "usd": 3300000000.0,
+     "left": 2665000000.0,
+     "coupon": 7.75,
+     "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
+     "grade": "A"
+    }
+   ],
+   "mw": 65,
+   "gap": -6.1,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "corz-dalton1",
+   "campus": "Dalton 1, GA",
+   "epoch": "CoreWeave Dalton 1 & 2",
+   "tenant": "CoreWeave",
+   "owner": "Core Scientific Dalton / Core Scientific Finance I LLC (Core Scientific)",
+   "backstop": "None external; notes cross-secured by six CoreWeave sites",
+   "start": 2026.5,
+   "exit": 2038.5,
+   "exit_last": 2038.5,
+   "exit_text": "2038",
+   "exit_grade": "A",
+   "approx": true,
+   "debts": [
+    {
+     "name": "7.750% notes 2031",
+     "due": 2031.3709677419354,
+     "due_text": "2031-05-15",
+     "usd": 3300000000.0,
+     "left": 2665000000.0,
+     "coupon": 7.75,
+     "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
+     "grade": "A"
+    }
+   ],
+   "mw": 30,
+   "late": 120,
+   "gap": -7.1,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "corz-dalton4",
+   "campus": "Dalton 4, GA",
+   "epoch": "CoreWeave Dalton 1 & 2",
+   "tenant": "CoreWeave",
+   "owner": "Core Scientific Dalton / Core Scientific Finance I LLC (Core Scientific)",
+   "backstop": "None external; notes cross-secured by six CoreWeave sites",
+   "start": 2026.5,
+   "exit": 2038.5,
+   "exit_last": 2038.5,
+   "exit_text": "2038",
+   "exit_grade": "A",
+   "approx": true,
+   "debts": [
+    {
+     "name": "7.750% notes 2031",
+     "due": 2031.3709677419354,
+     "due_text": "2031-05-15",
+     "usd": 3300000000.0,
+     "left": 2665000000.0,
+     "coupon": 7.75,
+     "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
+     "grade": "A"
+    }
+   ],
+   "mw": 145,
+   "late": 120,
+   "gap": -7.1,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "corz-muskogee",
+   "campus": "Muskogee, OK",
+   "epoch": "CoreWeave Muskogee OK",
+   "tenant": "CoreWeave",
+   "owner": "Core Scientific Muskogee / Core Scientific Finance I LLC (Core Scientific)",
+   "backstop": "None external; notes cross-secured by six CoreWeave sites",
+   "start": 2026.5,
+   "exit": 2038.5,
+   "exit_last": 2038.5,
+   "exit_text": "2038",
+   "exit_grade": "A",
+   "approx": true,
+   "debts": [
+    {
+     "name": "7.750% notes 2031",
+     "due": 2031.3709677419354,
+     "due_text": "2031-05-15",
+     "usd": 3300000000.0,
+     "left": 2665000000.0,
+     "coupon": 7.75,
+     "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
+     "grade": "A"
+    }
+   ],
+   "mw": 70,
+   "gap": -7.1,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "qts-fayetteville",
+   "campus": "QTS Fayetteville DC1-2",
+   "epoch": "Microsoft Fairwater Atlanta",
+   "tenant": "Microsoft",
+   "owner": "QTS Fayetteville I DC1-2 LLC and affiliate (Blackstone)",
+   "backstop": null,
+   "start": null,
+   "exit": 2045.7916666666667,
+   "exit_last": 2045.7916666666667,
+   "exit_text": "2045-10",
+   "exit_grade": "C",
+   "approx": false,
+   "debts": [
+    {
+     "name": "Senior secured notes 2036",
+     "due": 2036.2876344086021,
+     "due_text": "2036-04-15",
+     "usd": 4600000000.0,
+     "left": null,
+     "coupon": 5.7,
+     "amort": "Bullet",
+     "grade": "A"
+    }
+   ],
+   "mw": null,
+   "gap": -9.5,
+   "grade": "C",
+   "kind": "refinance"
+  },
+  {
+   "id": "apld-pf1-eln02",
+   "campus": "Polaris Forge 1, building ELN-02 (Ellendale, ND)",
+   "epoch": "CoreWeave Ellendale ND",
+   "tenant": "CoreWeave, Inc. (two halls) and CoreWeave Compute Acquisition Co. VIII, LLC (two halls)",
+   "owner": "APLD ELN-02 LLC / APLD ComputeCo LLC (Applied Digital)",
+   "backstop": "CoreWeave, Inc. springing guaranty plus $50m letter of credit",
+   "start": 2025.7916666666667,
+   "exit": 2040.7916666666667,
+   "exit_last": 2040.7916666666667,
+   "exit_text": "2040-10",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [
+    {
+     "name": "9.250% notes 2030",
+     "due": 2030.9543010752689,
+     "due_text": "2030-12-15",
+     "usd": 2350000000.0,
+     "left": 1803625000.0,
+     "coupon": 9.25,
+     "amort": "7.75% of original principal a year, from the fourth payment date (15 December 2027)",
+     "grade": "A"
+    }
+   ],
+   "mw": 100,
+   "gap": -9.8,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "cipher-black-pearl-aws",
+   "campus": "Black Pearl",
+   "epoch": null,
+   "tenant": "Amazon Web Services",
+   "owner": "Cipher Black Pearl LLC / Black Pearl Compute LLC",
+   "backstop": null,
+   "start": 2026.5833333333333,
+   "exit": 2041.5833333333333,
+   "exit_last": 2041.5833333333333,
+   "exit_text": "2041-08-01",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [
+    {
+     "name": "Black Pearl Compute 6.125% Notes due 2031",
+     "due": 2031.1209677419354,
+     "due_text": "2031-02-15",
+     "usd": 2000000000,
+     "left": 1463000000,
+     "coupon": 6.125,
+     "amort": "Partially amortizing: initially 7.00% a year of issue-date principal, semi-annual, after all phases complete",
+     "grade": "A"
+    }
+   ],
+   "mw": 216,
+   "late": 120,
+   "gap": -10.5,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "apld-pf1-eln03",
+   "campus": "Polaris Forge 1, building ELN-03 (Ellendale, ND)",
+   "epoch": "CoreWeave Ellendale ND",
+   "tenant": "CoreWeave Compute Acquisition Co. VIII, LLC",
+   "owner": "APLD ELN-03 LLC / APLD ComputeCo LLC (Applied Digital)",
+   "backstop": "CoreWeave, Inc. springing guaranty",
+   "start": 2026.5,
+   "exit": 2041.5416666666667,
+   "exit_last": 2041.5416666666667,
+   "exit_text": "2041-07",
+   "exit_grade": "B",
+   "approx": false,
+   "debts": [
+    {
+     "name": "9.250% notes 2030",
+     "due": 2030.9543010752689,
+     "due_text": "2030-12-15",
+     "usd": 2350000000.0,
+     "left": 1803625000.0,
+     "coupon": 9.25,
+     "amort": "7.75% of original principal a year, from the fourth payment date (15 December 2027)",
+     "grade": "A"
+    }
+   ],
+   "mw": 150,
+   "gap": -10.6,
+   "grade": "B",
+   "kind": "refinance"
+  },
+  {
+   "id": "apld-pf2-oracle",
+   "campus": "Polaris Forge 2 (Harwood, ND)",
+   "epoch": null,
+   "tenant": "Oracle",
+   "owner": "APLD FAR-01 LLC and APLD FAR-02 LLC / APLD ComputeCo 2 LLC (Applied Digital)",
+   "backstop": null,
+   "start": 2026.875,
+   "exit": 2041.875,
+   "exit_last": 2041.875,
+   "exit_text": "2041-11",
+   "exit_grade": "B",
+   "approx": false,
+   "debts": [
+    {
+     "name": "6.750% notes 2031",
+     "due": 2031.2043010752689,
+     "due_text": "2031-03-15",
+     "usd": 2150000000.0,
+     "left": null,
+     "coupon": 6.75,
+     "amort": "4.25% of original principal a year, stepping up 0.375 points annually, only after the last hall commences",
+     "grade": "A"
+    }
+   ],
+   "mw": 200,
+   "gap": -10.7,
+   "grade": "B",
+   "kind": "refinance"
+  },
+  {
+   "id": "galaxy-helios-phase2",
+   "campus": "Helios Phase II (Dickens County, TX)",
+   "epoch": "Coreweave Helios",
+   "tenant": "CoreWeave, Inc.",
+   "owner": "Galaxy Helios Data Centers II LLC (Galaxy Digital)",
+   "backstop": "None disclosed for rent; uncapped completion guarantee from Galaxy Digital Holdings LP",
+   "start": 2027.2916666666667,
+   "exit": 2042.2916666666667,
+   "exit_last": 2042.2916666666667,
+   "exit_text": "2042-04",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [
+    {
+     "name": "9.875% notes 2031",
+     "due": 2031.5833333333333,
+     "due_text": "2031-08-01",
+     "usd": 3507000000.0,
+     "left": 3145000000.0,
+     "coupon": 9.875,
+     "amort": "4% of original principal a year, first due on the first payment date over ten months after rent starts",
+     "grade": "A"
+    }
+   ],
+   "mw": 260,
+   "late": 0,
+   "gap": -10.7,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "terawulf-abernathy-fluidstack",
+   "campus": "Abernathy",
+   "epoch": "Anthropic Abernathy",
+   "tenant": "Fluidstack USA III Inc.",
+   "owner": "FS CS I LLC joint venture / Flash Compute LLC",
+   "backstop": "Google LLC",
+   "start": 2026.75,
+   "exit": 2041.75,
+   "exit_last": 2041.75,
+   "exit_text": "2041-10-01",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [
+    {
+     "name": "Flash Compute 7.250% Senior Secured Notes due 2030",
+     "due": 2030.997311827957,
+     "due_text": "2030-12-31",
+     "usd": 1300000000,
+     "left": 1014000000,
+     "coupon": 7.25,
+     "amort": "Partially amortizing: semi-annual on 30 June and 31 December, starting after campus completion",
+     "grade": "A"
+    }
+   ],
+   "mw": 168,
+   "late": 0,
+   "gap": -10.8,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "apld-pf1-eln04",
+   "campus": "Polaris Forge 1, building ELN-04 (Ellendale, ND)",
+   "epoch": "CoreWeave Ellendale ND",
+   "tenant": "CoreWeave, Inc.",
+   "owner": "APLD ELN-02 C LLC / APLD ComputeCo 3 LLC (Applied Digital)",
+   "backstop": null,
+   "start": 2027.5,
+   "exit": 2042.5,
+   "exit_last": 2042.5,
+   "exit_text": "2042",
+   "exit_grade": "A",
+   "approx": true,
+   "debts": [
+    {
+     "name": "7.000% notes 2031",
+     "due": 2031.4543010752689,
+     "due_text": "2031-06-15",
+     "usd": 1590000000.0,
+     "left": null,
+     "coupon": 7.0,
+     "amort": "2.70% of original principal a year, stepping up 0.50 points annually, only after the last hall commences",
+     "grade": "A"
+    }
+   ],
+   "mw": 150,
+   "late": 0,
+   "gap": -11.0,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "stargate-abilene",
+   "campus": "Stargate Abilene",
+   "epoch": "OpenAI Stargate Abilene",
+   "tenant": "Oracle",
+   "owner": "Joint venture of Crusoe, Blue Owl and Primary Digital Infrastructure",
+   "backstop": null,
+   "start": 2025.2123655913979,
+   "exit": 2040.2123655913979,
+   "exit_last": 2040.2123655913979,
+   "exit_text": "2040-03-18",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [
+    {
+     "name": "Phase 1 construction loan",
+     "due": 2028.021505376344,
+     "due_text": "2028-01-09",
+     "usd": 2288000000.0,
+     "left": 2288000000.0,
+     "coupon": "SOFR + 2.5",
+     "amort": "Interest only",
+     "grade": "A"
+    }
+   ],
+   "mw": 824,
+   "gap": -12.2,
+   "grade": "A",
+   "kind": "refinance"
+  },
+  {
+   "id": "galaxy-helios-phase1",
+   "campus": "Helios Phase I (Dickens County, TX)",
+   "epoch": "Coreweave Helios",
+   "tenant": "CoreWeave, Inc.",
+   "owner": "Galaxy Helios I LLC (Galaxy Digital)",
+   "backstop": "None disclosed for rent; Galaxy Digital Holdings LP gives completion and carve-out guarantees",
+   "start": 2026.2916666666667,
+   "exit": 2041.2916666666667,
+   "exit_last": 2041.2916666666667,
+   "exit_text": "2041-04",
+   "exit_grade": "B",
+   "approx": false,
+   "debts": [
+    {
+     "name": "Deutsche Bank term loan",
+     "due": 2028.6209677419354,
+     "due_text": "2028-08-15",
+     "usd": 1400000000.0,
+     "left": null,
+     "coupon": 4.75,
+     "amort": "Prepayments on each interest date once stabilized; the amount is redacted",
+     "grade": "A"
+    }
+   ],
+   "mw": 133,
+   "gap": -12.7,
+   "grade": "B",
+   "kind": "refinance"
+  },
+  {
+   "id": "stargate-new-mexico",
+   "campus": "Stargate New Mexico (Project Jupiter)",
+   "epoch": "OpenAI Stargate New Mexico",
+   "tenant": "Oracle",
+   "owner": "STACK Infrastructure (Blue Owl); BorderPlex Digital Assets co-developer",
+   "backstop": null,
+   "start": 2028.5,
+   "exit": 2046.5,
+   "exit_last": 2046.5,
+   "exit_text": "2046",
+   "exit_grade": "C",
+   "approx": true,
+   "debts": [
+    {
+     "name": "Construction loan",
+     "due": 2029.8548387096773,
+     "due_text": "2029-11-09",
+     "usd": 18000000000.0,
+     "left": null,
+     "coupon": "SOFR + 2.5",
+     "amort": null,
+     "grade": "A"
+    }
+   ],
+   "mw": 1000,
+   "note": "Oracle has sent a notice that could delay rent by up to three years. The full term would still be owed.",
+   "gap": -16.6,
+   "grade": "C",
+   "kind": "refinance"
+  },
+  {
+   "id": "colossus-1-anthropic",
+   "campus": "Colossus 1",
+   "epoch": "Colossus 1",
+   "tenant": "Anthropic",
+   "owner": "SpaceXAI (SpaceX)",
+   "backstop": null,
+   "start": 2026.375,
+   "exit": 2027.3333333333333,
+   "exit_last": 2027.3333333333333,
+   "exit_text": "2027-05-01",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [],
+   "mw": null
+  },
+  {
+   "id": "colossus-2-anthropic",
+   "campus": "Colossus 2",
+   "epoch": "Colossus 2",
+   "tenant": "Anthropic",
+   "owner": "SpaceXAI (SpaceX)",
+   "backstop": null,
+   "start": 2026.375,
+   "exit": 2027.3333333333333,
+   "exit_last": 2027.3333333333333,
+   "exit_text": "2027-05-01",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [],
+   "mw": null
+  },
+  {
+   "id": "cipher-barber-lake-ai-lab-follow-on",
+   "campus": "Barber Lake",
+   "epoch": "Anthropic Barber Lake",
+   "tenant": "Undisclosed leading AI lab (binding commitment)",
+   "owner": "Cipher Barber Lake LLC",
+   "backstop": null,
+   "start": 2036.75,
+   "exit": 2046.75,
+   "exit_last": 2046.75,
+   "exit_text": "2046-10-01",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [],
+   "mw": null
+  },
+  {
+   "id": "nebius-vineland-microsoft",
+   "campus": "Vineland, NJ",
+   "epoch": "Microsoft-Nebius New Jersey",
+   "tenant": "Microsoft",
+   "owner": "Nebius, Inc. (Nebius Group N.V.)",
+   "backstop": null,
+   "start": 2025.875,
+   "exit": 2030.875,
+   "exit_last": 2030.875,
+   "exit_text": "2030-11",
+   "exit_grade": "A",
+   "approx": false,
+   "debts": [],
+   "mw": null,
+   "late": 0
+  }
+ ],
+ "debt_by_kind": {
+  "outlasts": 39840849000.0,
+  "refinance": 47418000000.0,
+  "matched": 17250000000.0,
+  "no lease end": 38000000000.0
+ },
+ "bonds": [
+  {
+   "usd": 2288000000.0,
+   "left": 2288000000.0,
+   "due": 2028.021505376344,
+   "due_text": "2028-01-09",
+   "kind": "refinance",
+   "owner": "Joint venture of Crusoe, Blue Owl and Primary Digital Infrastructure",
+   "name": "Phase 1 construction loan",
+   "grade": "A",
+   "ids": [
+    "stargate-abilene"
+   ]
+  },
+  {
+   "usd": 1400000000.0,
+   "left": null,
+   "due": 2028.6209677419354,
+   "due_text": "2028-08-15",
+   "kind": "refinance",
+   "owner": "Galaxy Helios I LLC (Galaxy Digital)",
+   "name": "Deutsche Bank term loan",
+   "grade": "A",
+   "ids": [
+    "galaxy-helios-phase1"
+   ]
+  },
+  {
+   "usd": 23250000000.0,
+   "left": null,
+   "due": 2029.5,
+   "due_text": "2029",
+   "kind": "no lease end",
+   "owner": "Vantage Data Centers",
+   "name": "Construction loan",
+   "grade": "C",
+   "ids": [
+    "stargate-shackelford"
+   ]
+  },
+  {
+   "usd": 18000000000.0,
+   "left": null,
+   "due": 2029.8548387096773,
+   "due_text": "2029-11-09",
+   "kind": "refinance",
+   "owner": "STACK Infrastructure (Blue Owl); BorderPlex Digital Assets co-developer",
+   "name": "Construction loan",
+   "grade": "A",
+   "ids": [
+    "stargate-new-mexico"
+   ]
+  },
+  {
+   "usd": 14750000000.0,
+   "left": null,
+   "due": 2030.534946236559,
+   "due_text": "2030-07-14",
+   "kind": "no lease end",
+   "owner": "VDC Wisco Realty Investments 1, LLC (Vantage Data Centers)",
+   "name": "Construction loan",
+   "grade": "A",
+   "ids": [
+    "stargate-wisconsin"
+   ]
+  },
+  {
+   "usd": 3200000000,
+   "left": 2375758000,
+   "due": 2030.7876344086021,
+   "due_text": "2030-10-15",
+   "kind": "refinance",
+   "owner": "Akela Data LLC (TeraWulf) / WULF Compute LLC",
+   "name": "WULF Compute 7.750% Senior Secured Notes due 2030",
+   "grade": "A",
+   "ids": [
+    "terawulf-lake-mariner-fluidstack",
+    "terawulf-lake-mariner-core42"
+   ]
+  },
+  {
+   "usd": 1733000000,
+   "left": 1058000000,
+   "due": 2030.8709677419354,
+   "due_text": "2030-11-15",
+   "kind": "refinance",
+   "owner": "Cipher Barber Lake LLC / Cipher Compute LLC",
+   "name": "Cipher Compute 7.125% Notes due 2030, both",
+   "grade": "A",
+   "ids": [
+    "cipher-barber-lake-fluidstack"
+   ]
+  },
+  {
+   "usd": 2350000000.0,
+   "left": 1803625000.0,
+   "due": 2030.9543010752689,
+   "due_text": "2030-12-15",
+   "kind": "refinance",
+   "owner": "APLD ELN-03 LLC / APLD ComputeCo LLC (Applied Digital)",
+   "name": "9.250% notes 2030",
+   "grade": "A",
+   "ids": [
+    "apld-pf1-eln03",
+    "apld-pf1-eln02"
+   ]
+  },
+  {
+   "usd": 1300000000,
+   "left": 1014000000,
+   "due": 2030.997311827957,
+   "due_text": "2030-12-31",
+   "kind": "refinance",
+   "owner": "FS CS I LLC joint venture / Flash Compute LLC",
+   "name": "Flash Compute 7.250% Senior Secured Notes due 2030",
+   "grade": "A",
+   "ids": [
+    "terawulf-abernathy-fluidstack"
+   ]
+  },
+  {
+   "usd": 2000000000,
+   "left": 1463000000,
+   "due": 2031.1209677419354,
+   "due_text": "2031-02-15",
+   "kind": "refinance",
+   "owner": "Cipher Black Pearl LLC / Black Pearl Compute LLC",
+   "name": "Black Pearl Compute 6.125% Notes due 2031",
+   "grade": "A",
+   "ids": [
+    "cipher-black-pearl-aws"
+   ]
+  },
+  {
+   "usd": 2150000000.0,
+   "left": null,
+   "due": 2031.2043010752689,
+   "due_text": "2031-03-15",
+   "kind": "refinance",
+   "owner": "APLD FAR-01 LLC and APLD FAR-02 LLC / APLD ComputeCo 2 LLC (Applied Digital)",
+   "name": "6.750% notes 2031",
+   "grade": "A",
+   "ids": [
+    "apld-pf2-oracle"
+   ]
+  },
+  {
+   "usd": 3300000000.0,
+   "left": 2665000000.0,
+   "due": 2031.3709677419354,
+   "due_text": "2031-05-15",
+   "kind": "refinance",
+   "owner": "Core Scientific Denton / Core Scientific Finance I LLC (Core Scientific)",
+   "name": "7.750% notes 2031",
+   "grade": "A",
+   "ids": [
+    "corz-denton",
+    "corz-dalton4",
+    "corz-muskogee",
+    "corz-marble",
+    "corz-dalton1",
+    "corz-austin"
+   ]
+  },
+  {
+   "usd": 1590000000.0,
+   "left": null,
+   "due": 2031.4543010752689,
+   "due_text": "2031-06-15",
+   "kind": "refinance",
+   "owner": "APLD ELN-02 C LLC / APLD ComputeCo 3 LLC (Applied Digital)",
+   "name": "7.000% notes 2031",
+   "grade": "A",
+   "ids": [
+    "apld-pf1-eln04"
+   ]
+  },
+  {
+   "usd": 3507000000.0,
+   "left": 3145000000.0,
+   "due": 2031.5833333333333,
+   "due_text": "2031-08-01",
+   "kind": "refinance",
+   "owner": "Galaxy Helios Data Centers II LLC (Galaxy Digital)",
+   "name": "9.875% notes 2031",
+   "grade": "A",
+   "ids": [
+    "galaxy-helios-phase2"
+   ]
+  },
+  {
+   "usd": 4600000000.0,
+   "left": null,
+   "due": 2036.2876344086021,
+   "due_text": "2036-04-15",
+   "kind": "refinance",
+   "owner": "QTS Fayetteville I DC1-2 LLC and affiliate (Blackstone)",
+   "name": "Senior secured notes 2036",
+   "grade": "A",
+   "ids": [
+    "qts-fayetteville"
+   ]
+  },
+  {
+   "usd": 3250000000,
+   "left": null,
+   "due": 2042.8709677419354,
+   "due_text": "2042-11-15",
+   "kind": "matched",
+   "owner": "Hut 8 DC LLC",
+   "name": "Hut 8 DC 6.192% Senior Secured Notes due 2042",
+   "grade": "A",
+   "ids": [
+    "hut8-river-bend-fluidstack"
+   ]
+  },
+  {
+   "usd": 14000000000.0,
+   "left": null,
+   "due": 2045.244623655914,
+   "due_text": "2045-03-30",
+   "kind": "matched",
+   "owner": "RD Michigan Property Owner I LLC (Related Digital and Blackstone)",
+   "name": "Senior secured notes 2045",
+   "grade": "A",
+   "ids": [
+    "stargate-michigan"
+   ]
+  },
+  {
+   "usd": 12547000000,
+   "left": null,
+   "due": 2048.9112903225805,
+   "due_text": "2048-11-30",
+   "kind": "outlasts",
+   "owner": "Sopaipilla Investor, LLC (BlackRock funds, 80%); venture 20% owned by Meta",
+   "name": "Senior secured notes 2048",
+   "grade": "A",
+   "ids": [
+    "meta-el-paso"
+   ]
+  },
+  {
+   "usd": 27293849000.0,
+   "left": null,
+   "due": 2049.4112903225805,
+   "due_text": "2049-05-30",
+   "kind": "outlasts",
+   "owner": "Beignet Investor LLC (Blue Owl funds, 80%); venture 20% owned by Meta",
+   "name": "Senior secured notes 2049",
+   "grade": "A",
+   "ids": [
+    "meta-hyperion"
+   ]
+  }
+ ]
+}

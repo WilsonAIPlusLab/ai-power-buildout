@@ -1,0 +1,14 @@
+/* The shared site menu. The HTML comes from scripts/site_menu.py. */
+.sitebar{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1240px;min-height:56px;margin:0 auto;padding:0 20px;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);position:relative;z-index:30}
+.sitebar a{color:inherit;text-decoration:none;white-space:nowrap}
+.sitehome{font-weight:700;font-size:16px;padding:10px 0}
+.sitenav{display:flex;gap:4px 20px}
+.sitenav a{padding:10px 0;border-bottom:2px solid transparent}
+.sitenav a:hover{text-decoration:underline;text-underline-offset:4px}
+.sitenav a[aria-current]{border-color:#f0a63c;font-weight:600}
+.sitebtn{font:inherit;min-height:44px;padding:8px 16px;border:1px solid var(--axis,currentColor);border-radius:7px;background:var(--surface,transparent);color:inherit;cursor:pointer}
+.sitebtn[hidden]{display:none}
+@media(min-width:1000px){.sitebtn{display:none}}
+@media(max-width:999px){.sitebar{flex-wrap:wrap}.sitenav{flex-direction:column;width:100%;gap:0;padding-bottom:8px}.sitenav.js{position:absolute;top:100%;left:0;right:0;padding:4px 20px 12px;background:var(--surface,var(--page));border-bottom:1px solid var(--axis,currentColor);box-shadow:0 14px 30px rgba(0,0,0,.35)}.sitenav.js:not(.open){display:none}.sitenav a{padding:11px 0;min-height:44px;border-bottom:1px solid var(--grid,transparent)}.sitenav a:last-child{border-bottom:0}.sitenav a[aria-current]{border-color:#f0a63c}}
+@media print{.sitebar{display:none}}
+.skip{position:absolute;left:-999px;top:4px;z-index:60;padding:10px 16px;background:#fff;color:#111;border-radius:7px;font:15px system-ui,sans-serif}.skip:focus{left:12px}

@@ -1,0 +1,50 @@
+[
+ {
+  "file": "leases_and_debt.csv",
+  "title": "Leases against debt",
+  "what": "When each tenant can first leave and when the debt is due.",
+  "rows": 25
+ },
+ {
+  "file": "loans_by_due_date.csv",
+  "title": "Loans by due date",
+  "what": "Campus loans and bonds at full size.",
+  "rows": 19
+ },
+ {
+  "file": "bond_owners.csv",
+  "title": "Largest named bond owners",
+  "what": "Dates differ by holder.",
+  "rows": 15
+ },
+ {
+  "file": "openings.csv",
+  "title": "Promised and actual openings",
+  "what": "First dated promise against the first capacity to open.",
+  "rows": 33
+ },
+ {
+  "file": "tax_deals.csv",
+  "title": "Tax deals",
+  "what": "Our plain-language summary, with sources.",
+  "rows": 9
+ },
+ {
+  "file": "power_terms.csv",
+  "title": "Power contract terms",
+  "what": "Contract length, minimum bill and exit fee, in our plain words.",
+  "rows": 7
+ },
+ {
+  "file": "dates_to_watch.csv",
+  "title": "Dates to watch",
+  "what": "Upcoming dates that will test the buildout.",
+  "rows": 12
+ },
+ {
+  "file": "all_claims.csv",
+  "title": "Every claim we checked",
+  "what": "Includes the ones that failed, marked as such.",
+  "rows": 1975
+ }
+]

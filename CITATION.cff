@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Lights on: US AI Data Center and Power Tracker"
+type: dataset
+authors:
+  - name: "AI+ Research Lab, University of Northern Iowa"
+    website: "https://business.uni.edu/ai-research-lab"
+url: "https://ai-power-buildout.netlify.app/"
+version: "2026-12-26"
+date-released: "2026-12-26"
+license: CC-BY-NC-4.0

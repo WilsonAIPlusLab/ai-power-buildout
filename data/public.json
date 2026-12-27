@@ -1,0 +1,1297 @@
+{
+ "tax": [
+  {
+   "campus": "Meta El Paso, Texas",
+   "epoch": null,
+   "break": "80% off city property tax, in stages, for up to 35 years. City and county estimate: up to $550M.",
+   "jobs": "50 full-time (contract minimum)",
+   "leave": "Meta may end the deal at any time. Missing the job target shrinks later tax breaks. Past savings are not repaid.",
+   "first": "4 years (Meta's lease)",
+   "status": "",
+   "sources": [
+    {
+     "field": "abatement_term",
+     "quote": "will expire thirty-five (35) years from the Effective Date",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/Data-Centers/Ex-Wurldwide-312-Agreement-Seafox.pdf",
+     "grade": "A",
+     "as_of": "2023-12-05",
+     "calculated": false,
+     "value": "35"
+    },
+    {
+     "field": "subsidy_value_max",
+     "quote": "around $110M and up to $550M over all phases",
+     "url": "https://www.elpasotexas.gov/data-centers",
+     "grade": "A",
+     "as_of": "2026-12-26",
+     "calculated": false,
+     "value": "550000000"
+    },
+    {
+     "field": "jobs_floor",
+     "quote": "at least fifty (50) Full-Time Jobs",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/Data-Centers/Ex-Wurldwide-312-Agreement-Seafox.pdf",
+     "grade": "A",
+     "as_of": "2023-12-05",
+     "calculated": false,
+     "value": "50"
+    },
+    {
+     "field": "exit_right",
+     "quote": "The Company may at any time and for any reason terminate this Agreement",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/Data-Centers/Ex-Wurldwide-312-Agreement-Seafox.pdf",
+     "grade": "A",
+     "as_of": "2023-12-05",
+     "calculated": false,
+     "value": "company may terminate at any time for any reason"
+    },
+    {
+     "field": "clawback",
+     "quote": "Company will not be required to repay any Abatement",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/Data-Centers/Ex-Wurldwide-312-Agreement-Seafox.pdf",
+     "grade": "A",
+     "as_of": "2023-12-05",
+     "calculated": false,
+     "value": "no repayment for missed jobs"
+    },
+    {
+     "field": "lease_initial_term",
+     "quote": "four-year initial term",
+     "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-New-Strategic-Venture-with-BlackRock-to-Develop-Data-Center-in-El-Paso/default.aspx",
+     "grade": "B",
+     "as_of": "2026-07-28",
+     "calculated": false,
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "campus": "Meta Hyperion, Louisiana",
+   "epoch": "Meta Hyperion",
+   "break": "Reduced property payments for 30 years, and no sales tax for 20 years.",
+   "jobs": "500 (target)",
+   "leave": "If jobs fall more than half short for two years running, payments rise to the full amount. We found no repayment of past savings.",
+   "first": "4 years (Meta's lease)",
+   "status": "Term sheet. We have not found the signed lease.",
+   "sources": [
+    {
+     "field": "pilot_term",
+     "quote": "Thirty (30) years from the date of issuance of a certificate of occupancy",
+     "url": "https://www.powermag.com/wp-content/uploads/2024/11/term-sheet-project-sucre-submitted-for-approval.pdf",
+     "grade": "A",
+     "as_of": "2024-11-01",
+     "calculated": false,
+     "value": "30"
+    },
+    {
+     "field": "sales_tax_exemption_term",
+     "quote": "an initial term of twenty years",
+     "url": "https://www.legis.la.gov/legis/Law.aspx?d=1186787",
+     "grade": "A",
+     "as_of": "2026-12-26",
+     "calculated": false,
+     "value": "20"
+    },
+    {
+     "field": "jobs_target",
+     "quote": "FTE Jobs (Targeted Employment) 300 450 475 500",
+     "url": "https://www.powermag.com/wp-content/uploads/2024/11/term-sheet-project-sucre-submitted-for-approval.pdf",
+     "grade": "A",
+     "as_of": "2024-11-01",
+     "calculated": false,
+     "value": "500"
+    },
+    {
+     "field": "clawback",
+     "quote": "shortfall is greater than 50%, the PILOT Percentages shall be 100%",
+     "url": "https://www.powermag.com/wp-content/uploads/2024/11/term-sheet-project-sucre-submitted-for-approval.pdf",
+     "grade": "A",
+     "as_of": "2024-11-01",
+     "calculated": false,
+     "value": "PILOT rises to 100% if jobs shortfall exceeds 50%"
+    },
+    {
+     "field": "lease_initial_term",
+     "quote": "four-year initial term with options to extend",
+     "url": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Announces-Joint-Venture-with-Funds-Managed-by-Blue-Owl-Capital-to-Develop-Hyperion-Data-Center/default.aspx",
+     "grade": "B",
+     "as_of": "2025-10-21",
+     "calculated": false,
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "campus": "Stargate New Mexico",
+   "epoch": "OpenAI Stargate New Mexico",
+   "break": "County bonds that lower property tax for up to 30 years. The project pays $360M over that time instead.",
+   "jobs": "775 long-term (required)",
+   "leave": "Repays 100% of the tax saved if it closes in years 0 to 3, 70% in year 4, 40% in year 5 and nothing from year 6.",
+   "first": "18 years (Oracle's lease, news report)",
+   "status": "",
+   "sources": [
+    {
+     "field": "irb_term",
+     "quote": "the date of termination of the Business Lease, or October 1, 2055",
+     "url": "https://haussamen.com/wp-content/uploads/2025/10/Form_of_Lease_Agreement_Project_Jupiter_Series_2025C_10-9-25.pdf",
+     "grade": "A",
+     "as_of": "2025-10-09",
+     "calculated": true,
+     "value": "30"
+    },
+    {
+     "field": "pilot_total",
+     "quote": "95% $360,000,000 $1,662,810",
+     "url": "https://www.nmlegis.gov/handouts/WNR%20102925%20Item%205%20EDD%20Data%20Center%20Economic%20Incentives.pdf",
+     "grade": "A",
+     "as_of": "2025-10-29",
+     "calculated": false,
+     "value": "360000000"
+    },
+    {
+     "field": "jobs_target",
+     "quote": "The IRB agreements require the creation of 775 long-term jobs.",
+     "url": "https://www.donaana.gov/Documents/Departments/Administration/Economic Development/Project Jupiter Compliance/Annual Report/Project Jupiter 2026 Annual Report.pdf",
+     "grade": "A",
+     "as_of": "2026-06-30",
+     "calculated": false,
+     "value": "775"
+    },
+    {
+     "field": "clawback_schedule",
+     "quote": "Percentage of Abated Tax to be Repaid 100% 70% 40% 0%",
+     "url": "https://haussamen.com/wp-content/uploads/2025/10/Form_of_Lease_Agreement_Project_Jupiter_Series_2025C_10-9-25.pdf",
+     "grade": "A",
+     "as_of": "2025-10-09",
+     "calculated": false,
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "campus": "Stargate Michigan",
+   "epoch": "OpenAI Stargate Michigan",
+   "break": "Half off property tax on $43.1B of property for up to 12 years.",
+   "jobs": "450 (promised)",
+   "leave": "State law can require repaying all the sales tax saved if the exemption is revoked within 10 years. Repayment of local tax is known only from news.",
+   "first": "19 years (Oracle's power contract)",
+   "status": "",
+   "sources": [
+    {
+     "field": "abatement_property_value",
+     "quote": "$43,097,900,000",
+     "url": "https://salinetownship.org/wp-content/uploads/2026/11/IFEC-Resolution.pdf",
+     "grade": "A",
+     "as_of": "2026-07-17",
+     "calculated": false,
+     "value": "43097900000"
+    },
+    {
+     "field": "abatement_term",
+     "quote": "for a term up to twelve (12) years",
+     "url": "https://salinetownship.org/wp-content/uploads/2026/09/SalineDataCenterConsentJudgmentFinalExecutionCopy492124804975v1.pdf",
+     "grade": "A",
+     "as_of": "2025-12-31",
+     "calculated": false,
+     "value": "12"
+    },
+    {
+     "field": "jobs_promised",
+     "quote": "creation of 450 new jobs",
+     "url": "https://salinetownship.org/wp-content/uploads/2026/11/IFEC-Resolution.pdf",
+     "grade": "A",
+     "as_of": "2026-07-17",
+     "calculated": false,
+     "value": "450"
+    },
+    {
+     "field": "sales_tax_clawback",
+     "quote": "If revocation occurs not more than 10 years after issuance of the certificate",
+     "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-205-54ee",
+     "grade": "A",
+     "as_of": "2026-12-26",
+     "calculated": false,
+     "value": "10"
+    },
+    {
+     "field": "clawback",
+     "quote": "doesn't operate for the full 12 years",
+     "url": "https://bridgemi.com/business-watch/massive-data-center-wins-local-tax-break-but-9-times-smaller-than-requested/",
+     "grade": "C",
+     "as_of": "2026-07-15",
+     "calculated": false,
+     "value": "repay if not completed or not operated 12 years"
+    },
+    {
+     "field": "esa_initial_term_years",
+     "quote": "A minimum contract duration of 19 years",
+     "url": "https://www.michigan.gov/mpsc/commission/news-releases/2025/12/18/mpsc-approves-dte-electric-energy-contracts-for-data-center",
+     "grade": "A",
+     "as_of": "2025-12-18",
+     "calculated": false,
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "campus": "Amazon New Carlisle, Indiana",
+   "epoch": "Anthropic-Amazon New Carlisle",
+   "break": "No sales tax until the end of 2073. $611.5M saved so far.",
+   "jobs": "1,079, counting contractors (target)",
+   "leave": "Repayment for closing is capped at $10.5M, and applies only if less than $2B was invested. The state records $8.7B, so that clause appears to have lapsed.",
+   "first": "Not found",
+   "status": "",
+   "sources": [
+    {
+     "field": "sales_tax_exemption_end",
+     "quote": "will mean December 31, 2073",
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/8c0f68149feaee11904d001dd8306d4e/pdf",
+     "grade": "A",
+     "as_of": "2024-11-08",
+     "calculated": false,
+     "value": "2073-12-31"
+    },
+    {
+     "field": "sales_tax_exempted_to_date",
+     "quote": "\"paidToDate\":611502328.0000",
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/8c0f68149feaee11904d001dd8306d4e",
+     "grade": "A",
+     "as_of": "2026-12-26",
+     "calculated": false,
+     "value": "611502328"
+    },
+    {
+     "field": "jobs_target",
+     "quote": "1,079 by December 31, 2037 (inclusive of direct hires, contractors",
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/b80e878e0557ee11be6e001dd804e792/pdf",
+     "grade": "A",
+     "as_of": "2025-11-06",
+     "calculated": false,
+     "value": "1079"
+    },
+    {
+     "field": "closure_clawback_cap",
+     "quote": "or (ii) $10.5 million",
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/8c0f68149feaee11904d001dd8306d4e/pdf",
+     "grade": "A",
+     "as_of": "2024-11-08",
+     "calculated": false,
+     "value": "10500000"
+    },
+    {
+     "field": "closure_clawback_trigger",
+     "quote": "has not made a Qualified Investment which equals or exceeds $2,000,000,000",
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/8c0f68149feaee11904d001dd8306d4e/pdf",
+     "grade": "A",
+     "as_of": "2024-11-08",
+     "calculated": false,
+     "value": "2000000000"
+    },
+    {
+     "field": "investment_to_date",
+     "quote": "\"actualInvestment\":8735747538.0000",
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/8c0f68149feaee11904d001dd8306d4e",
+     "grade": "A",
+     "as_of": "2026-12-26",
+     "calculated": true,
+     "value": "8735747538"
+    }
+   ]
+  },
+  {
+   "campus": "Stargate Milam, Texas",
+   "epoch": "OpenAI Stargate Milam",
+   "break": "Full county property tax break. The project pays about $135M over 10 years instead.",
+   "jobs": "400 full-time (contract minimum)",
+   "leave": "Can leave free until the end of 2029, apart from repaying tax already saved.",
+   "first": "15 years (OpenAI affiliate's lease)",
+   "status": "Draft agreement.",
+   "sources": [
+    {
+     "field": "pilot_rate",
+     "quote": "$750,000 per year of the Abatement Period",
+     "url": "https://cms2.revize.com/revize/milamcountytx/Public%20Notices/Abatements/25-11-17%20-%20Draft%20-%2047631971_6_Milam%20County%20_%20Orion%20312%20Agreement%20%20with%20fixed%20PILOT.pdf?t=202511211804440",
+     "grade": "A",
+     "as_of": "2025-11-13",
+     "calculated": false,
+     "value": "750000"
+    },
+    {
+     "field": "pilot_total",
+     "quote": "PILOT payments over 10- years totals $135M",
+     "url": "https://cms2.revize.com/revize/milamcountytx/Public%20Notices/Abatements/25-11-17%20-%20Draft%20-%2047631971_6_Milam%20County%20_%20Orion%20312%20Agreement%20%20with%20fixed%20PILOT.pdf?t=202511211804440",
+     "grade": "A",
+     "as_of": "2025-11-13",
+     "calculated": false,
+     "value": "135000000"
+    },
+    {
+     "field": "jobs_floor",
+     "quote": "at least 400 full-time equivalent employment opportunities",
+     "url": "https://cms2.revize.com/revize/milamcountytx/Public%20Notices/Abatements/25-11-17%20-%20Draft%20-%2047631971_6_Milam%20County%20_%20Orion%20312%20Agreement%20%20with%20fixed%20PILOT.pdf?t=202511211804440",
+     "grade": "A",
+     "as_of": "2025-11-13",
+     "calculated": false,
+     "value": "400"
+    },
+    {
+     "field": "exit_right",
+     "quote": "without liability, prior to December 31, 2029",
+     "url": "https://cms2.revize.com/revize/milamcountytx/Public%20Notices/Abatements/25-11-17%20-%20Draft%20-%2047631971_6_Milam%20County%20_%20Orion%20312%20Agreement%20%20with%20fixed%20PILOT.pdf?t=202511211804440",
+     "grade": "A",
+     "as_of": "2025-11-13",
+     "calculated": false,
+     "value": "2029-12-31"
+    },
+    {
+     "field": "lease_term",
+     "quote": "Each lease has an initial term of 15 years, with two 10-year extension options",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+     "grade": "A",
+     "as_of": "2026-12-01",
+     "calculated": false,
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "campus": "Stargate Abilene, Texas",
+   "epoch": "OpenAI Stargate Abilene",
+   "break": "City and county property tax breaks to the end of 2036. A later record runs longer.",
+   "jobs": "Not found",
+   "leave": "Not known. The state form's answer on repayment is \"No Response\".",
+   "first": "15 years (Oracle's lease, news report)",
+   "status": "",
+   "sources": [
+    {
+     "field": "abatement_expiry",
+     "quote": "Abatement Expiration Date: 2036-12-31",
+     "url": "https://comptroller.texas.gov/economy/development/search-tools/ch312/abatements-details.php?id=000017851",
+     "grade": "A",
+     "as_of": "2026-12-26",
+     "calculated": false,
+     "value": "2036-12-31"
+    },
+    {
+     "field": "clawback",
+     "quote": "Clawbacks: No Response",
+     "url": "https://comptroller.texas.gov/economy/development/search-tools/ch312/abatements-details.php?id=000017851",
+     "grade": "A",
+     "as_of": "2026-12-26",
+     "calculated": false,
+     "value": "not reported"
+    },
+    {
+     "field": "lease_term",
+     "quote": "signed a 15-year lease to occupy a significant portion of the Abilene campus",
+     "url": "https://finance.yahoo.com/news/openai-secures-11-6b-texas-211501983.html",
+     "grade": "C",
+     "as_of": "2025-05-30",
+     "calculated": false,
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "campus": "River Bend, Louisiana",
+   "epoch": "Anthropic River Bend",
+   "break": "Agreed payments of about $90M a year for 15 years.",
+   "jobs": "75 direct (promised)",
+   "leave": "Not found.",
+   "first": "15 years (Fluidstack's lease)",
+   "status": "",
+   "sources": [
+    {
+     "field": "pilot_term",
+     "quote": "$90 million a year for the next 15 years",
+     "url": "https://www.wafb.com/2026/05/07/west-felicianas-1948-jail-expected-be-replaced-with-funding-data-center-deal/?outputType=amp",
+     "grade": "C",
+     "as_of": "2026-05-07",
+     "calculated": false,
+     "value": "15"
+    },
+    {
+     "field": "jobs_promised",
+     "quote": "75 direct new jobs",
+     "url": "https://www.opportunitylouisiana.gov/news/hut-8-selects-southeast-louisiana-as-site-of-10-billion-artificial-intelligence-data-center",
+     "grade": "A",
+     "as_of": "2025-12-17",
+     "calculated": false,
+     "value": "75"
+    },
+    {
+     "field": "lease_term",
+     "quote": "15-year triple-net lease supporting 245 MW of IT capacity",
+     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926019392/hut-20251231x10k.htm",
+     "grade": "A",
+     "as_of": "2025-12-31",
+     "calculated": false,
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "campus": "Microsoft Mount Pleasant, Wisconsin",
+   "epoch": "Microsoft Fairwater Wisconsin",
+   "break": "The village pays for works through a special tax district.",
+   "jobs": "Not used as the test",
+   "leave": "Microsoft guarantees $1.4B of extra property value by 2028. Foxconn made a similar promise on this land, fell short, and has paid nearly $30M since 2024.",
+   "first": "Not found",
+   "status": "",
+   "sources": [
+    {
+     "field": "minimum_value_guarantee",
+     "quote": "Microsoft guarantees additional property valuation of $1.4 billion by 2028",
+     "url": "https://www.mtpleasantwi.gov/DocumentCenter/View/5642",
+     "grade": "A",
+     "as_of": "2026-11-01",
+     "calculated": false,
+     "value": "1400000000"
+    },
+    {
+     "field": "guarantee_paid",
+     "quote": "nearly $30 million in \"makeup payments\" since 2024",
+     "url": "https://www.wpr.org/economy/foxconn-paid-mount-pleasant-15m-2025-assessed-value-fell-short",
+     "grade": "C",
+     "as_of": "2026-01-05",
+     "calculated": false,
+     "value": "30000000"
+    }
+   ]
+  }
+ ],
+ "power": [
+  {
+   "campus": "Hyperion, first campus",
+   "epoch": "Meta Hyperion",
+   "who": "Entergy Louisiana",
+   "term": "15 years",
+   "minimum": "Yes, even with no use. Amount blacked out.",
+   "exit": "A fee for leaving early, backed by a Meta guarantee. Amounts blacked out.",
+   "after": "About half of the plant cost is still unpaid. Other customers may carry it.",
+   "sources": [
+    {
+     "field": "esa_initial_term_years",
+     "quote": "That service agreement is a 15-year service agreement.",
+     "url": "https://www.lpsc.louisiana.gov/docs/transcripts/February-25-2026-BE.pdf",
+     "grade": "A",
+     "as_of": "2026-02-25",
+     "calculated": false,
+     "value": "15"
+    },
+    {
+     "field": "minimum_charge",
+     "quote": "Even if the Customer uses no electricity, the ESA requires the Customer to pay a minimum monthly charge",
+     "url": "https://www.synapse-energy.com/sites/default/files/U-37425%20Direct%20Testimony%20Draft%20Glick_4.10.25%20Public%2024-147.pdf",
+     "grade": "C",
+     "as_of": "2025-04-10",
+     "calculated": false,
+     "value": "Payable even with zero usage; dollar amount redacted"
+    },
+    {
+     "field": "exit_fee",
+     "quote": "the Customer will pay the Company a termination fee that is equal to the remaining value of the ESA",
+     "url": "https://www.synapse-energy.com/sites/default/files/U-37425%20Direct%20Testimony%20Draft%20Glick_4.10.25%20Public%2024-147.pdf",
+     "grade": "C",
+     "as_of": "2025-04-10",
+     "calculated": false,
+     "value": "Remaining value of the ESA; formula redacted"
+    },
+    {
+     "field": "cost_after_contract",
+     "quote": "approximately 48% of the total 30-year revenue requirement for these CCCTs will remain to be paid by ELL's other customers.",
+     "url": "https://ieefa.org/sites/default/files/2025-04/U-37425%20--%20Kunkel%20Direct%20Testimony%20(as%20filed)%20PUBLIC%20VERSION_0.pdf",
+     "grade": "C",
+     "as_of": "2025-04-11",
+     "calculated": false,
+     "value": "About 48% of the 30-year revenue requirement falls to other customers after 2041"
+    }
+   ]
+  },
+  {
+   "campus": "Hyperion expansion",
+   "epoch": "Meta Hyperion",
+   "who": "Entergy Louisiana",
+   "term": "20 years",
+   "minimum": "Yes, even with no use. Amount blacked out.",
+   "exit": "Unpaid plant cost, less any sale value.",
+   "after": "Not decided. Three plants are paid off over 32 years, 12 longer than the contract.",
+   "sources": [
+    {
+     "field": "esa_initial_term_years",
+     "quote": "original term of twenty (20) years, with automatic renewal for subsequent terms of five (5) years",
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=tDDeNhUDZ+w%3D",
+     "grade": "A",
+     "as_of": "2026-03-25",
+     "calculated": false,
+     "value": "20"
+    },
+    {
+     "field": "minimum_charge",
+     "quote": "The Customer owes MMCs regardless of whether it uses the power.",
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=hCRlbfVTXns%3D",
+     "grade": "A",
+     "as_of": "2026-11-12",
+     "calculated": false,
+     "value": "Fixed monthly minimum, owed regardless of use; amounts redacted"
+    },
+    {
+     "field": "exit_fee",
+     "quote": "Customer owes Company the net book value of each Liquidated Generator;",
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=kt5JixLAYFY%3D",
+     "grade": "A",
+     "as_of": "2026-03-25",
+     "calculated": false,
+     "value": "Net book value of generators not kept, less sale proceeds, plus other unrecouped costs; amounts redacted"
+    },
+    {
+     "field": "generator_life_years",
+     "quote": "The Company is authorized to utilize a depreciable life of twenty (20) years for each of the Proposed Generators to be located in Richland Parish",
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=eyYNDWJ10XI%3D",
+     "grade": "A",
+     "as_of": "2026-09-25",
+     "calculated": false,
+     "value": "20"
+    },
+    {
+     "field": "cost_after_contract",
+     "quote": "obligating the Customer to pay for 90% of the original cost of those generators by the end of the Original Term of the ESA",
+     "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=hCRlbfVTXns%3D",
+     "grade": "A",
+     "as_of": "2026-11-12",
+     "calculated": false,
+     "value": "Richland Parish units about 90% paid off by the end of the term"
+    }
+   ]
+  },
+  {
+   "campus": "Stargate Michigan",
+   "epoch": "OpenAI Stargate Michigan",
+   "who": "DTE Electric",
+   "term": "19 years",
+   "minimum": "80% of contracted demand",
+   "exit": "Up to 10 years of minimum charges, never less than 24 months.",
+   "after": "Not found",
+   "sources": [
+    {
+     "field": "esa_initial_term_years",
+     "quote": "A minimum contract duration of 19 years",
+     "url": "https://www.michigan.gov/mpsc/commission/news-releases/2025/12/18/mpsc-approves-dte-electric-energy-contracts-for-data-center",
+     "grade": "A",
+     "as_of": "2025-12-18",
+     "calculated": false,
+     "value": "19"
+    },
+    {
+     "field": "minimum_charge_pct",
+     "quote": "A minimum billing demand of 80%",
+     "url": "https://www.michigan.gov/mpsc/commission/news-releases/2025/12/18/mpsc-approves-dte-electric-energy-contracts-for-data-center",
+     "grade": "A",
+     "as_of": "2025-12-18",
+     "calculated": false,
+     "value": "80"
+    },
+    {
+     "field": "exit_fee",
+     "quote": "A termination payment of up to 10 years’ worth of minimum billing demand",
+     "url": "https://www.michigan.gov/mpsc/commission/news-releases/2025/12/18/mpsc-approves-dte-electric-energy-contracts-for-data-center",
+     "grade": "A",
+     "as_of": "2025-12-18",
+     "calculated": false,
+     "value": "Minimum charges through year 10 after full load, never less than 24 months"
+    }
+   ]
+  },
+  {
+   "campus": "CoreWeave Dalton, Georgia",
+   "epoch": "CoreWeave Dalton 1 & 2",
+   "who": "Dalton Utilities",
+   "term": "Not found",
+   "minimum": "Must keep demand at 135 MW or lose its rate",
+   "exit": "None beyond power already used.",
+   "after": "Not found",
+   "sources": [
+    {
+     "field": "minimum_charge",
+     "quote": "is not less than one hundred thirty-five thousand kilowatts (135,000 KW)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000119312521243436/d172159dex108.htm",
+     "grade": "A",
+     "as_of": "2018-10-11",
+     "calculated": false,
+     "value": "Must keep peak demand at or above 135 MW, or the utility may switch it to a demand-based rate"
+    },
+    {
+     "field": "exit_fee",
+     "quote": "its sole liability to DU shall be for electric service provided to Customer on or before the effective date of termination",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000119312521243436/d172159dex108.htm",
+     "grade": "A",
+     "as_of": "2018-10-11",
+     "calculated": false,
+     "value": "None beyond paying for power already used"
+    }
+   ]
+  },
+  {
+   "campus": "Any large customer, Indiana",
+   "epoch": null,
+   "who": "Indiana Michigan Power",
+   "term": "12 years or more, after a build-up period",
+   "minimum": "80% of contracted demand",
+   "exit": "1 to 5 years of minimum charges, and only after year 5.",
+   "after": "General rule, not one campus",
+   "sources": [
+    {
+     "field": "esa_initial_term_years",
+     "quote": "Initial Contract Term of not less than 12 years, commencing after any Load Ramp Period ends",
+     "url": "https://www.in.gov/iurc/files/ord_46097_021925.pdf",
+     "grade": "A",
+     "as_of": "2025-02-19",
+     "calculated": false,
+     "value": "12"
+    },
+    {
+     "field": "minimum_charge_pct",
+     "quote": "80 percent of the Large Load Customer's contract capacity specified for the applicable time period of the Contract Term",
+     "url": "https://www.in.gov/iurc/files/ord_46097_021925.pdf",
+     "grade": "A",
+     "as_of": "2025-02-19",
+     "calculated": false,
+     "value": "80"
+    },
+    {
+     "field": "exit_fee",
+     "quote": "establishes that the Exit Fee Period shall not be less than one year and not exceed five years",
+     "url": "https://www.in.gov/iurc/files/ord_46097_021925.pdf",
+     "grade": "A",
+     "as_of": "2025-02-19",
+     "calculated": false,
+     "value": "Remaining minimum charges for 1 to 5 years; termination allowed only after contract year 5"
+    }
+   ]
+  },
+  {
+   "campus": "Data centers above 25 MW, Ohio",
+   "epoch": null,
+   "who": "AEP Ohio",
+   "term": "Up to 12 years, including build-up",
+   "minimum": "Up to 85% of contracted demand",
+   "exit": "36 months of minimum charges, and only after 5 years past build-up.",
+   "after": "General rule, not one campus",
+   "sources": [
+    {
+     "field": "esa_initial_term_years",
+     "quote": "The initial term of the contract will equal the load ramp period (no greater than four years) plus eight years",
+     "url": "https://www.aepohio.com/company/about/rates/data-center-tariff",
+     "grade": "B",
+     "as_of": "2026-12-26",
+     "calculated": false,
+     "value": "Load ramp (up to 4 years) plus 8 years, so up to 12 years"
+    },
+    {
+     "field": "minimum_charge_pct",
+     "quote": "the minimum demand cannot exceed 85% of the total contract capacity",
+     "url": "https://www.aepohio.com/company/about/rates/data-center-tariff",
+     "grade": "B",
+     "as_of": "2026-12-26",
+     "calculated": false,
+     "value": "85"
+    },
+    {
+     "field": "exit_fee",
+     "quote": "the customer chooses to pay an exit fee equal to minimum charges for 36 months after notice of termination",
+     "url": "https://www.aepohio.com/company/about/rates/data-center-tariff",
+     "grade": "B",
+     "as_of": "2026-12-26",
+     "calculated": false,
+     "value": "36"
+    }
+   ]
+  },
+  {
+   "campus": "Large customers, Virginia",
+   "epoch": null,
+   "who": "Dominion Energy",
+   "term": "14 years, including build-up",
+   "minimum": "85% for wires, 60% for generation",
+   "exit": "All minimum charges left in the contract.",
+   "after": "General rule, not one campus",
+   "sources": [
+    {
+     "field": "esa_initial_term_years",
+     "quote": "The contract term shall be 14 years",
+     "url": "https://npr.brightspotcdn.com/b6/ac/706130b64d2b8eee6a9832b97e48/20251125-virginiascc-dominionenergyruling.pdf",
+     "grade": "A",
+     "as_of": "2025-11-25",
+     "calculated": false,
+     "value": "14"
+    },
+    {
+     "field": "minimum_charge_pct_wires",
+     "quote": "minimum transmission charge of 85% contracted demand",
+     "url": "https://npr.brightspotcdn.com/b6/ac/706130b64d2b8eee6a9832b97e48/20251125-virginiascc-dominionenergyruling.pdf",
+     "grade": "A",
+     "as_of": "2025-11-25",
+     "calculated": false,
+     "value": "85"
+    },
+    {
+     "field": "minimum_charge_pct_generation",
+     "quote": "minimum generation charge of 60% contracted demand",
+     "url": "https://npr.brightspotcdn.com/b6/ac/706130b64d2b8eee6a9832b97e48/20251125-virginiascc-dominionenergyruling.pdf",
+     "grade": "A",
+     "as_of": "2025-11-25",
+     "calculated": false,
+     "value": "60"
+    },
+    {
+     "field": "exit_fee",
+     "quote": "required to pay an exit fee covering any outstanding minimum charges over the remaining contract duration",
+     "url": "https://npr.brightspotcdn.com/b6/ac/706130b64d2b8eee6a9832b97e48/20251125-virginiascc-dominionenergyruling.pdf",
+     "grade": "A",
+     "as_of": "2025-11-25",
+     "calculated": false,
+     "value": "All outstanding minimum charges over the remaining contract"
+    }
+   ]
+  }
+ ],
+ "ask": [
+  {
+   "q": "Will this raise my electricity bill?",
+   "a": "We cannot tell you by how much, and be careful with anyone who can. A Columbia University review found that prices rose faster than inflation in 2025 for a range of regional reasons, not demand growth alone. It also says demand growth is becoming an important driver. What we can show is who pays for new plants if the customer leaves.",
+   "ask": "How long is the power contract, and who pays for the plant after it ends?",
+   "link": [
+    "#power",
+    "Compare power contracts"
+   ],
+   "sources": [
+    {
+     "field": "price_drivers",
+     "quote": "due to a range of region-specific factors rather than load growth alone",
+     "url": "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+     "grade": "B",
+     "as_of": "2025",
+     "calculated": false,
+     "value": "Regional factors, not load growth alone"
+    },
+    {
+     "field": "load_growth_role",
+     "quote": "Electric load growth is becoming a particularly important driver of recent electricity price",
+     "url": "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+     "grade": "B",
+     "as_of": "2025",
+     "calculated": false,
+     "value": "Becoming an important driver"
+    }
+   ]
+  },
+  {
+   "q": "How many jobs will it bring?",
+   "a": "Check whether a number is a contract minimum, a target or a hope. In El Paso, the contract minimum is 50 full-time jobs. Washington State's reviewers called the tax savings there \"out of proportion\" to the jobs created.",
+   "ask": "How many permanent jobs does the contract require, and what happens if they do not appear?",
+   "link": [
+    "#tax",
+    "Compare tax deals"
+   ],
+   "sources": [
+    {
+     "field": "jobs_floor",
+     "quote": "at least fifty (50) Full-Time Jobs",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/Data-Centers/Ex-Wurldwide-312-Agreement-Seafox.pdf",
+     "grade": "A",
+     "as_of": "2023-12-05",
+     "calculated": false,
+     "value": "50"
+    },
+    {
+     "field": "tax_break_review",
+     "quote": "out of proportion to the number of jobs created at data centers to date",
+     "url": "https://leg.wa.gov/studies-audits-and-reports/performance-audits/published-audits/2026trdata/",
+     "grade": "A",
+     "as_of": "2026",
+     "calculated": false,
+     "value": "Savings out of proportion to jobs"
+    }
+   ]
+  },
+  {
+   "q": "Can we get the tax break back if they leave?",
+   "a": "Often not, or only in the first years. At Stargate New Mexico, repayment falls to nothing from year six of a deal lasting up to 30 years. Michigan law is stronger.",
+   "ask": "Does the tax break last longer than the tenant has promised to stay?",
+   "link": [
+    "#tax",
+    "Compare tax deals"
+   ],
+   "sources": [
+    {
+     "field": "clawback_schedule",
+     "quote": "Percentage of Abated Tax to be Repaid 100% 70% 40% 0%",
+     "url": "https://haussamen.com/wp-content/uploads/2025/10/Form_of_Lease_Agreement_Project_Jupiter_Series_2025C_10-9-25.pdf",
+     "grade": "A",
+     "as_of": "2025-10-09",
+     "calculated": false,
+     "value": "0"
+    },
+    {
+     "field": "sales_tax_clawback",
+     "quote": "If revocation occurs not more than 10 years after issuance of the certificate",
+     "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-205-54ee",
+     "grade": "A",
+     "as_of": "2026-12-26",
+     "calculated": false,
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "q": "Is the one near me real?",
+   "a": "Many are only announcements. Our county map shows which large projects have evidence behind them, such as a signed customer, power or construction. A blank county means nothing was found, not that nothing is planned.",
+   "ask": "Who is the customer, and have they signed?",
+   "link": [
+    "nation.html",
+    "Find your county"
+   ],
+   "sources": []
+  },
+  {
+   "q": "How much water and noise?",
+   "a": "We do not have reliable figures for each campus, so we do not give any. Water is one of the top reasons people give for opposing a local data center.",
+   "ask": "What is the daily water limit in the permit, and what is the noise limit at the property line?",
+   "link": null,
+   "sources": [
+    {
+     "field": "opponents_naming_water",
+     "quote": "including 18% each mentioning their use of water and energy",
+     "url": "https://news.gallup.com/poll/709772/americans-oppose-data-centers-area.aspx",
+     "grade": "B",
+     "as_of": "2026-05-13",
+     "calculated": false,
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "q": "Are my savings in this?",
+   "a": "Possibly, if you own a bond fund. Many ordinary US funds reported holding campus bonds. That does not mean a large share of your fund is in them. The fund's own holdings list will tell you.",
+   "ask": "Search your fund's holdings list for \"Beignet Investor\", the company that issued the Hyperion bonds.",
+   "link": [
+    "index.html#holdhead",
+    "See who owns the bonds"
+   ],
+   "sources": [
+    {
+     "field": "holding_par",
+     "quote": "990AAXQG4 4057960000.000000 PA USD",
+     "url": "https://www.sec.gov/Archives/edgar/data/810893/000109926325004485/primary_doc.xml",
+     "grade": "A",
+     "as_of": "2025-09-30",
+     "calculated": false,
+     "value": "4057960000"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "kind": "power",
+   "date": "2027-01-29",
+   "title": "Texas: last day to withdraw or shrink a project",
+   "why": "The state's grid operator is studying its first batch of very large power users. Big withdrawals would suggest that much of the demand was not firm.",
+   "sources": [
+    {
+     "field": "event_date",
+     "quote": "TSP/DSP Deadline: Jan. 29, 2027 5:00 p.m. CPT, no extensions",
+     "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+     "grade": "B",
+     "as_of": "2026-12-17",
+     "calculated": false,
+     "value": "2027-01-29"
+    }
+   ]
+  },
+  {
+   "kind": "loan",
+   "date": "2027-02-10",
+   "title": "Fermi must show committed money for its Texas campus",
+   "why": "Without it, Fermi defaults on a turbine loan. This tests whether a campus can still raise money before it opens.",
+   "sources": [
+    {
+     "field": "event_date",
+     "quote": "by February 10, 2027, a fully committed financing facility for the first phase",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+     "grade": "A",
+     "as_of": "2026-11-12",
+     "calculated": false,
+     "value": "2027-02-10"
+    }
+   ]
+  },
+  {
+   "kind": "power",
+   "date": "2027-03-31",
+   "title": "A North Dakota campus could lose its planned power",
+   "why": "The supplier for Applied Digital's Polaris Forge 3 may cancel if its new gas plant is not financed by then.",
+   "sources": [
+    {
+     "field": "event_date",
+     "quote": "if financial close for the facility has not occurred by March 31, 2027",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+     "grade": "A",
+     "as_of": "2026-10-07",
+     "calculated": false,
+     "value": "2027-03-31"
+    }
+   ]
+  },
+  {
+   "kind": "exit",
+   "date": "2027-05-01",
+   "title": "The first exit date in the Colossus contracts",
+   "why": "From about this date, Anthropic or SpaceX can end the first of two computing contracts. The filing does not say which contract covers which campus.",
+   "sources": [
+    {
+     "field": "first_exit",
+     "quote": "periods ending in January 2027 and March 2027 under the respective agreements",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+     "grade": "A",
+     "as_of": "2026-11-17",
+     "calculated": true,
+     "value": "2027-05-01"
+    }
+   ]
+  },
+  {
+   "kind": "opening",
+   "date": "2027-06-28",
+   "title": "First computers due at Riot's Corsicana campus, Texas",
+   "why": "The tenant is described only as a leading AI lab. It tests whether a Bitcoin miner turned landlord can deliver on time.",
+   "sources": [
+    {
+     "field": "event_date",
+     "quote": "with the first block targeted to commence on June 28, 2027",
+     "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
+     "grade": "A",
+     "as_of": "2026-11-04",
+     "calculated": false,
+     "value": "2027-06-28"
+    }
+   ]
+  },
+  {
+   "kind": "loan",
+   "date": "2027-10-18",
+   "title": "SB Energy's company loans fall due",
+   "why": "SB Energy is building the Stargate campus in Milam County, Texas. The loans are to the company, not on the campus.",
+   "sources": [
+    {
+     "field": "event_date",
+     "quote": "The Hickory Facilities mature on October 18, 2027",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+     "grade": "A",
+     "as_of": "2026-11-19",
+     "calculated": false,
+     "value": "2027-10-18"
+    }
+   ]
+  },
+  {
+   "kind": "loan",
+   "date": "2027-11-22",
+   "title": "Core Scientific must repay or replace $1.125 billion",
+   "why": "This is a 364-day loan and it is fully drawn. How it is replaced will show whether lenders still want this business.",
+   "sources": [
+    {
+     "field": "event_date",
+     "quote": "On November 23, 2026 (the “Closing Date”), Core Scientific, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "grade": "A",
+     "as_of": "2026-11-30",
+     "calculated": true,
+     "value": "2027-11-22"
+    }
+   ]
+  },
+  {
+   "kind": "power",
+   "date": "2027-12-07",
+   "title": "Texas: projects must commit to their power",
+   "why": "This is the clearest test of how much announced demand in Texas is real. It moves if the October 2027 study is late.",
+   "sources": [
+    {
+     "field": "event_date",
+     "quote": "Dec. 7, 2027 Large Load commitment deadline",
+     "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+     "grade": "B",
+     "as_of": "2026-12-17",
+     "calculated": false,
+     "value": "2027-12-07"
+    }
+   ]
+  },
+  {
+   "kind": "loan",
+   "date": "2028-01-09",
+   "title": "The first loan on Stargate Abilene, Texas, falls due",
+   "why": "Look for whether it is replaced with long-term money or simply extended.",
+   "sources": [
+    {
+     "field": "debt_maturity",
+     "quote": "will mature on January 9, 2028",
+     "url": "https://www.sec.gov/Archives/edgar/data/1944366/000194436626000020/exhibit993-2025abelinedc1l.htm",
+     "grade": "A",
+     "as_of": "2025-12-31",
+     "calculated": true,
+     "value": "2028-01-09"
+    }
+   ]
+  },
+  {
+   "kind": "exit",
+   "date": "2028-06-07",
+   "title": "Riot's Corsicana tenant may be able to cancel",
+   "why": "This applies only if the first phase is still not delivered. Riot gets 30 days to fix it, and some delays move the date.",
+   "sources": [
+    {
+     "field": "event_date",
+     "quote": "the full phase targeted to commence on September 11, 2027",
+     "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
+     "grade": "A",
+     "as_of": "2026-11-04",
+     "calculated": true,
+     "value": "2028-06-07"
+    }
+   ]
+  },
+  {
+   "kind": "loan",
+   "date": "2028-08-15",
+   "title": "The loan on the Helios campus, Texas, falls due",
+   "why": "CoreWeave's lease runs about 12 years longer, so the owner must borrow again against that lease.",
+   "sources": [
+    {
+     "field": "debt_maturity",
+     "quote": "Commitments under the Credit Agreement will mature on August 15, 2028",
+     "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000112/glxy-20260930.htm",
+     "grade": "A",
+     "as_of": "2026-09-30",
+     "calculated": false,
+     "value": "2028-08-15"
+    }
+   ]
+  },
+  {
+   "kind": "loan",
+   "date": "2029-11-09",
+   "title": "The $18 billion loan on Stargate New Mexico falls due",
+   "why": "Oracle has sent a notice that could delay its rent, so this is one to follow early.",
+   "sources": [
+    {
+     "field": "debt_maturity",
+     "quote": "Red Chiles A (6) (7) S+ 2.50% 6.40% 11/9/2029",
+     "url": "https://www.sec.gov/Archives/edgar/data/2028436/000141036826122787/NPORT_OHAK_13337000_0926.htm",
+     "grade": "A",
+     "as_of": "2026-09-30",
+     "calculated": false,
+     "value": "2029-11-09"
+    }
+   ]
+  }
+ ],
+ "payers": [
+  {
+   "name": "Oracle",
+   "usd": 74438000000.0,
+   "loans": [
+    {
+     "campus": "Stargate Shackelford",
+     "usd": 23250000000.0,
+     "due": "2029",
+     "grade": "C",
+     "id": "stargate-shackelford"
+    },
+    {
+     "campus": "Stargate New Mexico",
+     "usd": 18000000000.0,
+     "due": "2029-11-09",
+     "grade": "A",
+     "id": "stargate-new-mexico"
+    },
+    {
+     "campus": "Stargate Wisconsin",
+     "usd": 14750000000.0,
+     "due": "2030-07-14",
+     "grade": "A",
+     "id": "stargate-wisconsin"
+    },
+    {
+     "campus": "Stargate Michigan",
+     "usd": 14000000000.0,
+     "due": "2045-03-30",
+     "grade": "A",
+     "id": "stargate-michigan"
+    },
+    {
+     "campus": "Stargate Abilene",
+     "usd": 2288000000.0,
+     "due": "2028-01-09",
+     "grade": "A",
+     "id": "stargate-abilene"
+    },
+    {
+     "campus": "Polaris Forge 2",
+     "usd": 2150000000.0,
+     "due": "2031-03-15",
+     "grade": "A",
+     "id": "apld-pf2-oracle"
+    }
+   ]
+  },
+  {
+   "name": "Meta",
+   "usd": 39840849000.0,
+   "loans": [
+    {
+     "campus": "Meta Hyperion",
+     "usd": 27293849000.0,
+     "due": "2049-05-30",
+     "grade": "A",
+     "id": "meta-hyperion"
+    },
+    {
+     "campus": "Meta El Paso",
+     "usd": 12547000000,
+     "due": "2048-11-30",
+     "grade": "A",
+     "id": "meta-el-paso"
+    }
+   ]
+  },
+  {
+   "name": "CoreWeave",
+   "usd": 12147000000.0,
+   "loans": [
+    {
+     "campus": "Helios Phase II",
+     "usd": 3507000000.0,
+     "due": "2031-08-01",
+     "grade": "A",
+     "id": "galaxy-helios-phase2"
+    },
+    {
+     "campus": "Denton, TX",
+     "usd": 3300000000.0,
+     "due": "2031-05-15",
+     "grade": "A",
+     "id": "corz-denton"
+    },
+    {
+     "campus": "Polaris Forge 1, building ELN-03",
+     "usd": 2350000000.0,
+     "due": "2030-12-15",
+     "grade": "A",
+     "id": "apld-pf1-eln03"
+    },
+    {
+     "campus": "Polaris Forge 1, building ELN-04",
+     "usd": 1590000000.0,
+     "due": "2031-06-15",
+     "grade": "A",
+     "id": "apld-pf1-eln04"
+    },
+    {
+     "campus": "Helios Phase I",
+     "usd": 1400000000.0,
+     "due": "2028-08-15",
+     "grade": "A",
+     "id": "galaxy-helios-phase1"
+    }
+   ]
+  },
+  {
+   "name": "Google",
+   "usd": 9483000000,
+   "loans": [
+    {
+     "campus": "River Bend",
+     "usd": 3250000000,
+     "due": "2042-11-15",
+     "grade": "A",
+     "id": "hut8-river-bend-fluidstack"
+    },
+    {
+     "campus": "Lake Mariner",
+     "usd": 3200000000,
+     "due": "2030-10-15",
+     "grade": "A",
+     "id": "terawulf-lake-mariner-fluidstack"
+    },
+    {
+     "campus": "Barber Lake",
+     "usd": 1733000000,
+     "due": "2030-11-15",
+     "grade": "A",
+     "id": "cipher-barber-lake-fluidstack"
+    },
+    {
+     "campus": "Abernathy",
+     "usd": 1300000000,
+     "due": "2030-12-31",
+     "grade": "A",
+     "id": "terawulf-abernathy-fluidstack"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "usd": 4600000000.0,
+   "loans": [
+    {
+     "campus": "QTS Fayetteville DC1-2",
+     "usd": 4600000000.0,
+     "due": "2036-04-15",
+     "grade": "A",
+     "id": "qts-fayetteville"
+    }
+   ]
+  },
+  {
+   "name": "Amazon",
+   "usd": 2000000000,
+   "loans": [
+    {
+     "campus": "Black Pearl",
+     "usd": 2000000000,
+     "due": "2031-02-15",
+     "grade": "A",
+     "id": "cipher-black-pearl-aws"
+    }
+   ]
+  }
+ ],
+ "payers_total": 142508849000.0,
+ "glance": {
+  "dmw": 340051,
+  "big_checked": 844,
+  "big_mw": 340051,
+  "big_backed": 58230,
+  "asof": "2026-11"
+ },
+ "poll": {
+  "field": "bad_for_home_energy_costs",
+  "quote": "mostly bad for home energy costs, up from 38%",
+  "url": "https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/",
+  "grade": "B",
+  "as_of": "2026-08-09",
+  "calculated": false,
+  "value": "38"
+ },
+ "bis": {
+  "field": "hidden_guarantor",
+  "quote": "difficult for lenders to identify the ultimate guarantor behind a chain of contracts",
+  "url": "https://www.bis.org/speeches/20261201-build-financial-fragilities.pdf",
+  "grade": "B",
+  "as_of": "2026-12-01",
+  "calculated": false,
+  "value": "Lenders may not know who finally stands behind a deal"
+ }
+}

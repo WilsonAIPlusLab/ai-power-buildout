@@ -1,0 +1,4 @@
+# The files are ready to serve: nothing to build.
+[build]
+  publish = "."
+  command = ""

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ai-power-buildout.netlify.app/sitemap.xml
