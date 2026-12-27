@@ -2,3 +2,9 @@
 [build]
   publish = "."
   command = ""
+
+# Leave the pages and their links exactly as built.
+[build.processing]
+  skip_processing = true
+[build.processing.html]
+  pretty_urls = false
