@@ -2,52 +2,52 @@
  "Meta Hyperion": {
   "rows": [
    {
-    "label": "Power contract, first campus",
+    "label": "Power contract, first part of the site",
     "kind": "contract",
     "start": 2026.9166666666667,
     "end": 2041.9166666666667,
     "words": "Ends Nov 2041, start not confirmed",
-    "text": "Laidley LLC, 15 years. The December 2026 start was projected; no source confirms it has begun.",
+    "text": "15 years, signed by Laidley LLC. It was expected to start in December 2026. No source confirms it has started.",
     "grade": "C",
     "contract": "hyperion-laidley-esa"
    },
    {
-    "label": "Power contract, expansion",
+    "label": "Power contract, larger site",
     "kind": "contract",
     "start": 2028.6666666666667,
     "end": 2048.75,
     "words": "Ends about Sep 2048, estimated",
-    "text": "Evest LLC, 20 years. The contract start is not public, so this counts from the planned ramp.",
+    "text": "20 years, signed by Evest LLC. The start date is not public, so we count from the date power use is planned to start growing.",
     "grade": "A",
     "contract": "hyperion-evest-esa"
    },
    {
-    "label": "4 gas units, Richland Parish",
+    "label": "4 gas power units, Richland Parish",
     "kind": "plant",
     "start": 2030.1666666666667,
     "end": 2050.8333333333335,
     "words": "Paid off 2050",
-    "text": "3,016 MW. EIA's plant list has them starting March to October 2030. Cost spread over 20 years, per the September 2026 settlement.",
+    "text": "3,016 MW. EIA's plant list has them starting March to October 2030. Their cost is paid over 20 years, under a September 2026 agreement.",
     "grade": "A",
     "contract": "hyperion-evest-esa"
    },
    {
-    "label": "3 gas units, first campus",
+    "label": "3 gas power units, first part of the site",
     "kind": "plant",
     "start": 2028.9166666666667,
     "end": 2060.0,
     "words": "Paid off 2058 to 2059",
-    "text": "2,262 MW: Franklin Farms 1 and 2 (Dec 2028) and Waterford 5 (Dec 2029, per Entergy; EIA lists June 2029). Cost spread over 30 years, ending 2058 and 2059.",
+    "text": "2,262 MW: Franklin Farms 1 and 2 (Dec 2028) and Waterford 5 (Dec 2029, says Entergy, the power company; the US energy agency, EIA, lists June 2029). Customers pay for them over 30 years, until 2058 and 2059.",
     "grade": "C",
     "contract": "hyperion-laidley-esa"
    },
    {
-    "label": "3 gas units, Pointe Coupee",
+    "label": "3 gas power units, Pointe Coupee",
     "kind": "plant",
     "start": 2031.75,
     "end": 2064.0,
     "words": "Paid off 2063",
-    "text": "2,262 MW. EIA's plant list has them starting October to December 2031. Cost spread over 32 years, per the September 2026 settlement.",
+    "text": "2,262 MW. EIA's plant list has them starting October to December 2031. Their cost is paid over 32 years, under a September 2026 agreement.",
     "grade": "A",
     "contract": "hyperion-evest-esa"
    }
@@ -62,7 +62,7 @@
     "start": 2027.0,
     "end": 2045.1666666666667,
     "words": "Ends Feb 2045",
-    "text": "Runs to 28 February 2045. Shown from when power delivery is due to begin.",
+    "text": "Runs to 28 February 2045. The bar starts when the power is due to start.",
     "grade": "A",
     "contract": "dte-green-chile-ventures"
    }
@@ -77,7 +77,7 @@
     "start": 2024.3333333333333,
     "end": 2029.4166666666667,
     "words": "Ends about May 2029",
-    "text": "Held by the landlord, Applied Digital. 350 MW for five years. The state's approval points to May 2029; the contract's own wording allows up to September 2029. Extending it needs both sides and the state to agree.",
+    "text": "350 MW for five years. The landlord, Applied Digital, holds this contract. The state's approval points to an end in May 2029. The contract itself allows up to September 2029. To make it longer, both sides and the state must agree.",
     "grade": "A",
     "contract": "mdu-apld-eln02",
     "partial": false,
@@ -91,13 +91,13 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "Supply contract dated August 14, 2025. The supplier's name is blacked out and no end date is given.",
+    "text": "A power supply contract dated August 14, 2025. The supplier's name is blacked out and no end date is given.",
     "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939225000066/exhibit1023-sx1xcreditagre.htm",
     "contract": "galaxy-helios-supply"
    },
    {
     "scope": "own_contract",
-    "text": "Another 830 MW of grid connection is approved. A connection is not a power supply.",
+    "text": "Another 830 MW of grid connection is approved. A grid connection is not a contract to buy power.",
     "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000006/heliosercotapproval_1x15.htm",
     "contract": "galaxy-helios-interconnection"
    }
@@ -125,7 +125,7 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "VoltaGrid gas engines on site, permitted for 2,582 MW including spare units. No contract length is public.",
+    "text": "VoltaGrid gas engines on site. The permit allows 2,582 MW, including spare engines. No contract length is public.",
     "url": "https://arrington.house.gov/UploadedFiles/FINAL_Oracle_OAI_Data_Center_Fact_Sheet_092225b.pdf",
     "contract": "voltagrid-frontier"
    }
@@ -156,7 +156,7 @@
     "start": null,
     "end": 2036.9166666666667,
     "words": "Ends about Nov 2036, part of site",
-    "text": "Ten years for each of three phases, about 250 MW guaranteed in all. This is our estimate for the first phase; later phases end later. The start is not public, so the bar begins today.",
+    "text": "Ten years for each of three phases. About 250 MW is promised in total. The end date is our estimate for the first phase. Later phases end later. The start is not public, so the bar starts today.",
     "grade": "A",
     "contract": "nebius-bloom-vineland",
     "partial": true,
@@ -176,7 +176,7 @@
    },
    {
     "scope": "utility_tariff",
-    "text": "Georgia Power's general rules for large customers allow contracts of up to 15 years. This campus may have signed different terms.",
+    "text": "Georgia Power's general rules for large customers allow contracts of up to 15 years. This site may have signed a different contract.",
     "url": "https://psc.ga.gov/site/assets/files/8617/media_advisory_data_centers_rule_1-23-2025.pdf",
     "contract": "georgia-power-large-load"
    }
@@ -198,13 +198,13 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "Power equipment rental, Solaris joint venture: About 900 MW of gas generation, seven years per unit. No unit's rental had started by September 30, 2026, so the earliest end is Oct 2033. It rents equipment and does not buy electricity.",
+    "text": "Power equipment rental, Solaris joint venture: About 900 MW of gas power equipment, rented for seven years per unit. No rental had started by September 30, 2026, so the earliest possible end is Oct 2033. The contract rents equipment. It does not buy electricity.",
     "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
     "contract": "stateline-mzx-rental"
    },
    {
     "scope": "own_contract",
-    "text": "Temporary gas turbines must be removed by July 2027, under a deal with the state reported in the news.",
+    "text": "Temporary gas turbines must be removed by July 2027, under a deal with the state, according to news reports.",
     "url": "https://www.wlox.com/2026/07/31/spacexai-announces-removal-temporary-turbines-southaven-data-center/",
     "contract": "spacex-owned-turbines-southaven"
    },
@@ -216,7 +216,7 @@
    },
    {
     "scope": "utility_tariff",
-    "text": "Tennessee Valley Authority charges new data centers above 5 MW about $1.5 million per MW up front, from October 2026.",
+    "text": "Tennessee Valley Authority charges new data centers larger than 5 MW about $1.5 million per MW in advance, from October 2026.",
     "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
     "contract": "tva-capacity-commitment-charge"
    },
@@ -233,19 +233,19 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "Oracle plans to buy under We Energies' rules for very large customers.",
+    "text": "Oracle plans to buy power under We Energies' rules for very large customers.",
     "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000107/wec-20260930.htm",
     "contract": "we-energies-oracle-lighthouse"
    },
    {
     "scope": "own_contract",
-    "text": "Power contract, Point Beach nuclear plant, not yet approved: 125 to 250 MW, reported in the news. The end comes from the plant's existing sale contract. Regulators had not approved the deal in the sources we read.",
+    "text": "Power contract, Point Beach nuclear plant, not yet approved: 125 to 250 MW, according to news reports. The end date comes from the contract under which the plant sells its power now. State regulators had not approved the deal in the sources we read.",
     "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000117/a122026decemberupdatedfi.htm",
     "contract": "we-energies-oracle-point-beach"
    },
    {
     "scope": "utility_tariff",
-    "text": "We Energies (Wisconsin Electric)'s general rules for large customers set a first term of 15 years. This campus may have signed different terms.",
+    "text": "We Energies (Wisconsin Electric)'s general rules for large customers set a first contract of 15 years. This site may have signed a different contract.",
     "url": "https://www.wpr.org/wp-content/uploads/2026/06/2026CV256.pdf",
     "contract": "we-energies-vlc"
    }
@@ -259,7 +259,7 @@
     "start": 2021.6666666666667,
     "end": 2036.0,
     "words": "Ends about Dec 2035",
-    "text": "Held by the landlord, Core Scientific. 394 MW. The filing gives 14 years but no end date. We take it from the land lease, which ends with the power contract.",
+    "text": "394 MW. The landlord, Core Scientific, holds this contract. The filing says it lasts 14 years but gives no end date. We use the end date of the land lease, which ends when the power contract ends.",
     "grade": "A",
     "contract": "corz-denton-dme",
     "partial": false,
@@ -276,7 +276,7 @@
     "start": 2017.9166666666667,
     "end": 2029.6666666666667,
     "words": "Ends Aug 2029, part of site",
-    "text": "Held by the landlord, Core Scientific. 35 MW, the smaller share of this site. It renews unless either side gives three years' notice.",
+    "text": "35 MW, the smaller share of this site. The landlord, Core Scientific, holds this contract. It continues after the end date unless one side says no three years ahead.",
     "grade": "A",
     "contract": "corz-marble-murphy",
     "partial": true,
@@ -286,7 +286,7 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "Duke Energy, 82 MW, the larger share of this site, held by the landlord, Core Scientific. The contract we could read has passed its first term and now runs year to year.",
+    "text": "Duke Energy, 82 MW, the larger share of this site. The landlord, Core Scientific, holds this contract. In the contract we could read, the first period is over. It now continues one year at a time.",
     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000119312521243436/d172159dex107.htm",
     "contract": "corz-marble-duke"
    }
@@ -297,7 +297,7 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "Dalton Utilities, 270 MW, with no end date, held by the landlord, Core Scientific. Under the 2018 contract the customer can leave on 60 days' notice; later changes may differ.",
+    "text": "Dalton Utilities, 270 MW, with no end date. The landlord, Core Scientific, holds this contract. Under the 2018 contract, the customer can end it by giving 60 days' notice. Later changes to the contract may differ.",
     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000119312526165121/d149019dex992.htm",
     "contract": "corz-dalton-du"
    }
@@ -311,7 +311,7 @@
     "start": null,
     "end": 2029.4166666666667,
     "words": "Ends May 2029",
-    "text": "Held by the landlord, Core Scientific. 100 MW. After the first term, service continues at the utility's standard rates. The start is not public, so the bar begins today.",
+    "text": "100 MW. The landlord, Core Scientific, holds this contract. After the end date, the power company keeps supplying power at its standard prices. The start is not public, so the bar starts today.",
     "grade": "A",
     "contract": "corz-muskogee-oge",
     "partial": false,
@@ -328,7 +328,7 @@
     "start": null,
     "end": 2032.25,
     "words": "Ends about Mar 2032, part of site",
-    "text": "Held by the landlord, TeraWulf. 90 MW of a site planned at about 500 MW. It runs ten years from first delivery. We assume that was March 2022, because the date is not public. The start is not public, so the bar begins today.",
+    "text": "90 MW, for a site planned at about 500 MW. The landlord, TeraWulf, holds this contract. It lasts ten years from the first power delivery. That date is not public. We assume it was March 2022. The start is not public, so the bar starts today.",
     "grade": "A",
     "contract": "wulf-lake-mariner-nypa",
     "partial": true,
@@ -345,7 +345,7 @@
     "start": null,
     "end": 2032.25,
     "words": "Ends about Mar 2032, part of site",
-    "text": "Held by the landlord, TeraWulf. 90 MW of a site planned at about 500 MW. It runs ten years from first delivery. We assume that was March 2022, because the date is not public. The start is not public, so the bar begins today.",
+    "text": "90 MW, for a site planned at about 500 MW. The landlord, TeraWulf, holds this contract. It lasts ten years from the first power delivery. That date is not public. We assume it was March 2022. The start is not public, so the bar starts today.",
     "grade": "A",
     "contract": "wulf-lake-mariner-nypa",
     "partial": true,
@@ -359,7 +359,7 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "The site is in Xcel Energy's service area, which is not a supply contract.",
+    "text": "The site is in Xcel Energy's service area, which is not a contract to buy power.",
     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925102858/tm2529509d1_ex99-3.htm",
     "contract": "abernathy-sps"
    }
@@ -370,7 +370,7 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "Entergy Louisiana, 330 MW. A 16-year contract, reported by one trade newsletter only.",
+    "text": "Entergy Louisiana, 330 MW. The contract lasts 16 years. Only one trade newsletter reported this.",
     "url": "https://www.globaldatacenterhub.com/p/hut-8-prices-325b-investment-grade",
     "contract": "hut8-river-bend-entergy"
    }
@@ -392,7 +392,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "Indiana Michigan Power (AEP)'s general rules for large customers require a term of at least 12 years after a build-up period. This campus may have signed different terms.",
+    "text": "Indiana Michigan Power (AEP)'s general rules for large customers require a contract of at least 12 years, after a first period when power use is still growing. This site may have signed a different contract.",
     "url": "https://www.in.gov/iurc/files/ord_46097_021925.pdf",
     "contract": "im-tariff-ip-large-load"
    }
@@ -403,13 +403,13 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "Indiana Michigan Power (AEP)'s general rules for large customers require a term of at least 12 years after a build-up period. A regulator's order says they apply here.",
+    "text": "Indiana Michigan Power (AEP)'s general rules for large customers require a contract of at least 12 years, after a first period when power use is still growing. A state order says they apply here.",
     "url": "https://www.in.gov/iurc/files/ord_46097_021925.pdf",
     "contract": "im-tariff-ip-large-load"
    },
    {
     "scope": "own_contract",
-    "text": "Google has its own agreement with Indiana Michigan Power on clean power and cutting use at peak times. Its length is blacked out.",
+    "text": "Google has its own contract with Indiana Michigan Power. It covers clean power, and using less power at the busiest times. Its length is blacked out.",
     "url": "https://secure.in.gov/iurc/files/ord_46276_042926.pdf",
     "contract": "im-google-fort-wayne-contract"
    }
@@ -420,7 +420,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "AEP Ohio (Ohio Power)'s general rules for large customers set a term of up to 12 years, including a build-up period of up to four. This campus may have signed different terms.",
+    "text": "AEP Ohio (Ohio Power)'s general rules for large customers set a contract of up to 12 years. That includes a first period of up to four years when power use is still growing. This site may have signed a different contract.",
     "url": "https://www.aepohio.com/company/about/rates/data-center-tariff",
     "contract": "aep-ohio-schedule-dct"
    }
@@ -431,7 +431,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "AEP Ohio (Ohio Power)'s general rules for large customers set a term of up to 12 years, including a build-up period of up to four. This campus may have signed different terms.",
+    "text": "AEP Ohio (Ohio Power)'s general rules for large customers set a contract of up to 12 years. That includes a first period of up to four years when power use is still growing. This site may have signed a different contract.",
     "url": "https://www.aepohio.com/company/about/rates/data-center-tariff",
     "contract": "aep-ohio-schedule-dct"
    }
@@ -442,7 +442,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "AEP Ohio (Ohio Power)'s general rules for large customers set a term of up to 12 years, including a build-up period of up to four. This campus may have signed different terms.",
+    "text": "AEP Ohio (Ohio Power)'s general rules for large customers set a contract of up to 12 years. That includes a first period of up to four years when power use is still growing. This site may have signed a different contract.",
     "url": "https://www.aepohio.com/company/about/rates/data-center-tariff",
     "contract": "aep-ohio-schedule-dct"
    }
@@ -453,7 +453,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "AEP Ohio (Ohio Power)'s general rules for large customers set a term of up to 12 years, including a build-up period of up to four. This campus may have signed different terms.",
+    "text": "AEP Ohio (Ohio Power)'s general rules for large customers set a contract of up to 12 years. That includes a first period of up to four years when power use is still growing. This site may have signed a different contract.",
     "url": "https://www.aepohio.com/company/about/rates/data-center-tariff",
     "contract": "aep-ohio-schedule-dct"
    }
@@ -464,13 +464,13 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "We Energies (Wisconsin Electric)'s general rules for large customers set a first term of 15 years. This campus may have signed different terms.",
+    "text": "We Energies (Wisconsin Electric)'s general rules for large customers set a first contract of 15 years. This site may have signed a different contract.",
     "url": "https://www.wpr.org/wp-content/uploads/2026/06/2026CV256.pdf",
     "contract": "we-energies-vlc"
    },
    {
     "scope": "own_contract",
-    "text": "Microsoft has signed on to We Energies' rules for very large customers, which set a first term of 15 years. The start date is not public.",
+    "text": "Microsoft has agreed to We Energies' rules for very large customers. Those rules set a first contract period of 15 years. The start date is not public.",
     "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000107/wec-20260930.htm",
     "contract": "we-energies-microsoft-service"
    }
@@ -481,7 +481,7 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "Entergy Mississippi signed one agreement in 2024 covering both of Amazon's sites here, according to a secondary source. Its length is not public.",
+    "text": "Entergy Mississippi signed one agreement in 2024 covering both of Amazon's sites here, according to a second-hand source. Its length is not public.",
     "url": "https://measuredai.substack.com/p/amazon-mississippi-data-centers",
     "contract": "entergy-ms-aws"
    }
@@ -492,7 +492,7 @@
   "lines": [
    {
     "scope": "own_contract",
-    "text": "Entergy Mississippi signed one agreement in 2024 covering both of Amazon's sites here, according to a secondary source. Its length is not public.",
+    "text": "Entergy Mississippi signed one agreement in 2024 covering both of Amazon's sites here, according to a second-hand source. Its length is not public.",
     "url": "https://measuredai.substack.com/p/amazon-mississippi-data-centers",
     "contract": "entergy-ms-aws"
    }
@@ -503,7 +503,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "Dominion Energy Virginia's general rules for large customers set a term of 14 years. This campus may have signed different terms.",
+    "text": "Dominion Energy Virginia's general rules for large customers set a contract of 14 years. This site may have signed a different contract.",
     "url": "https://npr.brightspotcdn.com/b6/ac/706130b64d2b8eee6a9832b97e48/20251125-virginiascc-dominionenergyruling.pdf",
     "contract": "dominion-gs5"
    }
@@ -514,7 +514,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "Dominion Energy Virginia's general rules for large customers set a term of 14 years. This campus may have signed different terms.",
+    "text": "Dominion Energy Virginia's general rules for large customers set a contract of 14 years. This site may have signed a different contract.",
     "url": "https://npr.brightspotcdn.com/b6/ac/706130b64d2b8eee6a9832b97e48/20251125-virginiascc-dominionenergyruling.pdf",
     "contract": "dominion-gs5"
    }
@@ -525,7 +525,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "Dominion Energy Virginia's general rules for large customers set a term of 14 years. This campus may have signed different terms.",
+    "text": "Dominion Energy Virginia's general rules for large customers set a contract of 14 years. This site may have signed a different contract.",
     "url": "https://npr.brightspotcdn.com/b6/ac/706130b64d2b8eee6a9832b97e48/20251125-virginiascc-dominionenergyruling.pdf",
     "contract": "dominion-gs5"
    }
@@ -536,7 +536,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "Dominion Energy Virginia's general rules for large customers set a term of 14 years. This campus may have signed different terms.",
+    "text": "Dominion Energy Virginia's general rules for large customers set a contract of 14 years. This site may have signed a different contract.",
     "url": "https://npr.brightspotcdn.com/b6/ac/706130b64d2b8eee6a9832b97e48/20251125-virginiascc-dominionenergyruling.pdf",
     "contract": "dominion-gs5"
    }
@@ -547,7 +547,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "Alliant Energy (Interstate Power and Light)'s general rules for large customers may apply here. This campus may have signed different terms.",
+    "text": "Alliant Energy (Interstate Power and Light)'s general rules for large customers may apply here. This site may have signed a different contract.",
     "url": "https://www.cleanenergydistricts.org/news-resource/iowa-electricity-affordability",
     "contract": "alliant-ipl-icr"
    }
@@ -558,7 +558,7 @@
   "lines": [
    {
     "scope": "utility_tariff",
-    "text": "Alliant Energy (Interstate Power and Light)'s general rules for large customers may apply here. This campus may have signed different terms.",
+    "text": "Alliant Energy (Interstate Power and Light)'s general rules for large customers may apply here. This site may have signed a different contract.",
     "url": "https://www.cleanenergydistricts.org/news-resource/iowa-electricity-affordability",
     "contract": "alliant-ipl-icr"
    }

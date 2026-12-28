@@ -2,6 +2,9 @@
 --blue:#257de0;--orange:#f47230;--aqua:#00b894;--blue-soft:#cce3fd;--orange-soft:#fbd3bf;--good:#0aac23;--warn:#fbb315;--crit:#dc3c3d}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--land:#262626;--border:rgba(255,255,255,.12);
 --blue:#338ced;--orange:#e76624;--aqua:#00a888;--blue-soft:#123a66;--orange-soft:#5c2c14}}
+/* One color, one meaning, on every page: dc = AI data centers; lease = what the renter must pay; loan = money owed; risk = loan still owed after the renter may leave, or canceled; supply = power supply; gas = gas plants; none = only announced. */
+:root{--dc:#dc9600;--dc-soft:#f7e3b5;--lease:#dc9600;--lease-soft:#f7e3b5;--loan:#257de0;--loan-mid:#8bbcf5;--loan-soft:#cce3fd;--risk:#dc3c3d;--supply:#00937a;--supply-dark:#0b5a4c;--supply-mid:#5cc4b0;--supply-soft:#bfe6de;--gas:#f47230;--none:#b9bcc2;--spend:#c9458a}
+@media(prefers-color-scheme:dark){:root{--dc:#ffc266;--dc-soft:#5a4520;--lease:#ffc266;--lease-soft:#5a4520;--loan:#4f9ff5;--loan-mid:#2f6cb0;--loan-soft:#1c3f66;--risk:#ff5a4d;--supply:#19c9a3;--supply-dark:#a5f0de;--supply-mid:#11846c;--supply-soft:#0f4a3f;--gas:#ff7a33;--none:#6b7079;--spend:#ff8cc6}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 main,header.top,footer{max-width:1240px;margin:0 auto;padding:0 20px}
@@ -45,7 +48,7 @@ footer{padding-block:40px 60px;margin-top:70px;border-top:1px solid var(--grid)}
 .ways a{display:block;padding:12px 14px;border:1px solid var(--axis);border-radius:10px;background:var(--surface);text-decoration:none;font-size:14px;color:var(--ink2)}.ways a:hover{border-color:var(--blue)}.ways b{display:block;color:var(--ink);font-size:16px}
 .first h2{margin-top:40px}.glance .card>b{font-size:30px;line-height:1.15;font-weight:600}.glance p{margin:6px 0 8px}.glance a{font-size:14px}
 .findings{align-items:start}.findings summary h3{display:inline}.findings summary{padding:0}
-@media(max-width:1100px){.scroll>svg.wide,#holders,#delays{min-width:1080px!important}#payers,#wall,#leases{min-width:900px!important}#gw,#cash{min-width:1000px!important}.scroll:has(>svg)::before{content:"Swipe sideways to see the whole chart";position:sticky;left:0;display:block;font-size:13px;color:var(--ink2);padding-bottom:6px;width:max-content}}
+@media(max-width:1100px){.scroll>svg.wide,#holders,#delays{min-width:1080px!important}#leases{min-width:900px!important}#gw,#cash{min-width:1000px!important}.scroll:has(>svg)::before{content:"Swipe sideways to see the whole chart";position:sticky;left:0;display:block;font-size:13px;color:var(--ink2);padding-bottom:6px;width:max-content}}
 h2.tight{margin-top:36px}.stack{overflow-x:auto}.stack td{min-width:120px}.stack td.who{font-weight:600}.stack details summary{padding:0;white-space:nowrap}.stack ul{padding-left:16px;margin:6px 0;min-width:190px}ol li{margin:.3em 0;max-width:68ch}
 @media(max-width:800px){.stack thead{display:none}.stack table,.stack tbody,.stack tr,.stack td{display:block;width:100%}.stack tr{border:1px solid var(--border);border-radius:10px;background:var(--surface);padding:10px 12px;margin-bottom:12px}.stack td{border:0;padding:5px 0;min-width:0}.stack td:not(.who)::before{content:attr(data-h);display:block;font-size:13px;color:var(--ink2)}.stack td.who{font-size:17px}}
 .watch{list-style:none;padding:0;margin:14px 0}.watch li{display:grid;grid-template-columns:130px 1fr;gap:4px 18px;padding:12px 0;border-top:1px solid var(--grid);max-width:none}.watch time{color:var(--ink2)}.watch p{margin:4px 0 0}.tag{font-size:13px;color:var(--ink2);border:1px solid var(--axis);border-radius:5px;padding:1px 6px;margin-right:4px}

@@ -12,3 +12,8 @@
 @media(max-width:999px){.sitebar{flex-wrap:wrap}.sitenav{flex-direction:column;width:100%;gap:0;padding-bottom:8px}.sitenav.js{position:absolute;top:100%;left:0;right:0;padding:4px 20px 12px;background:var(--surface,var(--page));border-bottom:1px solid var(--axis,currentColor);box-shadow:0 14px 30px rgba(0,0,0,.35)}.sitenav.js:not(.open){display:none}.sitenav a{padding:11px 0;min-height:44px;border-bottom:1px solid var(--grid,transparent)}.sitenav a:last-child{border-bottom:0}.sitenav a[aria-current]{border-color:#f0a63c}}
 @media print{.sitebar{display:none}}
 .skip{position:absolute;left:-999px;top:4px;z-index:60;padding:10px 16px;background:#fff;color:#111;border-radius:7px;font:15px system-ui,sans-serif}.skip:focus{left:12px}
+th .sortb{all:unset;cursor:pointer;display:inline;color:inherit}th .sortb:hover{color:var(--ink)}th .sortb:focus-visible{outline:2px solid currentColor;outline-offset:3px}th .sortb::after{content:" \2195";opacity:.55;font-size:.9em}th[aria-sort=ascending] .sortb::after{content:" \2191";opacity:1}th[aria-sort=descending] .sortb::after{content:" \2193";opacity:1}
+.sitebar.stick{position:sticky;top:0;background:var(--page)}.sitebar.stick::before{content:"";position:absolute;inset:0 calc(50% - 50vw + 10px);background:var(--page);border-bottom:1px solid var(--grid,transparent);z-index:-1}html:has(.sitebar.stick){scroll-padding-top:72px}
+@media(min-width:1000px) and (max-width:1240px){.sitenav a[href$="index.html"]:first-child{display:none}}
+.howto{border-left:3px solid #f0a63c;padding:8px 0 8px 14px;max-width:68ch}
+@media(max-width:999px){th .sortb{display:inline-block;min-height:44px;line-height:1.25;padding:6px 0;box-sizing:border-box}}

@@ -1,50 +1,50 @@
 [
  {
   "file": "leases_and_debt.csv",
-  "title": "Leases against debt",
-  "what": "When each tenant can first leave and when the debt is due.",
+  "title": "Leases and loans",
+  "what": "Each row is one lease: when the customer can first leave, and when the loan must be paid back.",
   "rows": 25
  },
  {
   "file": "loans_by_due_date.csv",
   "title": "Loans by due date",
-  "what": "Campus loans and bonds at full size.",
+  "what": "Each row is one loan or bond for a data center site, at its full amount.",
   "rows": 19
  },
  {
   "file": "bond_owners.csv",
-  "title": "Largest named bond owners",
-  "what": "Dates differ by holder.",
+  "title": "Largest bond owners named in public reports",
+  "what": "Each row is one owner and the bonds it holds. The dates differ by owner.",
   "rows": 15
  },
  {
   "file": "openings.csv",
   "title": "Promised and actual openings",
-  "what": "First dated promise against the first capacity to open.",
+  "what": "Each row is one site: the first opening date promised, and the date the first part opened or is now expected to open.",
   "rows": 33
  },
  {
   "file": "tax_deals.csv",
   "title": "Tax deals",
-  "what": "Our plain-language summary, with sources.",
+  "what": "Each row is one deal: the tax cut, the jobs promised and what happens if the company leaves.",
   "rows": 9
  },
  {
   "file": "power_terms.csv",
   "title": "Power contract terms",
-  "what": "Contract length, minimum bill and exit fee, in our plain words.",
+  "what": "Each row is one contract: how long it lasts, the least the customer must pay and the cost of leaving early.",
   "rows": 7
  },
  {
   "file": "dates_to_watch.csv",
   "title": "Dates to watch",
-  "what": "Upcoming dates that will test the buildout.",
+  "what": "Each row is one coming vote, ruling or deadline.",
   "rows": 12
  },
  {
   "file": "all_claims.csv",
   "title": "Every claim we checked",
-  "what": "Includes the ones that failed, marked as such.",
+  "what": "Each row is one claim. Claims that failed our check are included and marked.",
   "rows": 1975
  }
 ]

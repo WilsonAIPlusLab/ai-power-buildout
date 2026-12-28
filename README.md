@@ -1,15 +1,17 @@
 # Lights on: US AI Data Center and Power Tracker
 
-Which US AI data centers are real, what powers them, who can walk away, and who is still owed money?
+Which planned US AI data centers are real, where they get power, when customers can leave, and when the loans must be paid back.
 
 **[Open the site](https://ai-power-buildout.netlify.app/)**
 
-- 340 GW of US data centers announced and not yet open; evidence found behind 58 GW
-- [101 large AI campuses, one page each](https://ai-power-buildout.netlify.app/campus/index.html)
-- [What powers each US AI campus](https://ai-power-buildout.netlify.app/power.html)
-- [When tenants can leave, and when the debt is due](https://ai-power-buildout.netlify.app/leases.html)
-- [Tax breaks and power contracts compared](https://ai-power-buildout.netlify.app/public.html)
-- [Coming votes and rulings](https://ai-power-buildout.netlify.app/dates.html)
+- 340 GW of power needed by US data centers that are planned or being built; proof found for 58 GW
+- [101 large AI data center sites, one page each](https://ai-power-buildout.netlify.app/campus/index.html)
+- [Where each US AI data center gets its power](https://ai-power-buildout.netlify.app/power.html)
+- [Rent and loans: who rents each site, when the renter can leave, and when the loans are due](https://ai-power-buildout.netlify.app/leases.html)
+- [Who lent the money, promised rent, late openings, and how facts are checked](https://ai-power-buildout.netlify.app/lease-details.html)
+- [Map of sites opening month by month](https://ai-power-buildout.netlify.app/sites-map.html)
+- [What each tax deal and power contract says](https://ai-power-buildout.netlify.app/public.html)
+- [Coming votes and decisions](https://ai-power-buildout.netlify.app/dates.html)
 - [Data downloads, sources and checks](https://ai-power-buildout.netlify.app/about.html)
 
 Data updated December 26, 2026. This repository holds the published site only.

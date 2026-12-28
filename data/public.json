@@ -3,9 +3,9 @@
   {
    "campus": "Meta El Paso, Texas",
    "epoch": null,
-   "break": "80% off city property tax, in stages, for up to 35 years. City and county estimate: up to $550M.",
+   "break": "80% off city property tax, in stages, for up to 35 years. The city and county estimate this at up to $550M.",
    "jobs": "50 full-time (contract minimum)",
-   "leave": "Meta may end the deal at any time. Missing the job target shrinks later tax breaks. Past savings are not repaid.",
+   "leave": "Meta can end the deal at any time. If it has too few jobs, its later tax cuts get smaller. It does not pay back tax it already saved.",
    "first": "4 years (Meta's lease)",
    "status": "",
    "sources": [
@@ -70,9 +70,9 @@
    "epoch": "Meta Hyperion",
    "break": "Reduced property payments for 30 years, and no sales tax for 20 years.",
    "jobs": "500 (target)",
-   "leave": "If jobs fall more than half short for two years running, payments rise to the full amount.",
+   "leave": "If it has less than half the promised jobs two years in a row, it must pay the full amount.",
    "first": "4 years (Meta's lease)",
-   "status": "Term sheet, not a signed lease.",
+   "status": "From an outline of the deal, not a signed lease.",
    "sources": [
     {
      "field": "pilot_term",
@@ -124,9 +124,9 @@
   {
    "campus": "Stargate New Mexico",
    "epoch": "OpenAI Stargate New Mexico",
-   "break": "County bonds that lower property tax for up to 30 years. The project pays $360M over that time instead.",
+   "break": "Lower property tax for up to 30 years. The project pays the county $360M over that time instead.",
    "jobs": "775 long-term (required)",
-   "leave": "Repays 100% of the tax saved if it closes in years 0 to 3, 70% in year 4, 40% in year 5 and nothing from year 6.",
+   "leave": "If it closes in years 0 to 3, it pays back 100% of the tax it saved. In year 4 it pays back 70%, in year 5 40%, and from year 6 nothing.",
    "first": "18 years (Oracle's lease, news report)",
    "status": "",
    "sources": [
@@ -173,7 +173,7 @@
    "epoch": "OpenAI Stargate Michigan",
    "break": "Half off property tax on $43.1B of property for up to 12 years.",
    "jobs": "450 (promised)",
-   "leave": "State law can require repaying all the sales tax saved if the exemption is revoked within 10 years. Repayment of local tax is known only from news.",
+   "leave": "State law can make it pay back all the sales tax it saved, if the state takes the tax cut away within 10 years. We know about paying back local tax only from news.",
    "first": "19 years (Oracle's power contract)",
    "status": "",
    "sources": [
@@ -238,7 +238,7 @@
    "epoch": "Anthropic-Amazon New Carlisle",
    "break": "No sales tax until the end of 2073. $611.5M saved so far.",
    "jobs": "1,079, counting contractors (target)",
-   "leave": "Repayment for closing is capped at $10.5M, and applies only if less than $2B was invested. The state records $8.7B, so that clause appears to have lapsed.",
+   "leave": "If it closes, it pays back at most $10.5M, and only if it invested less than $2B. The state records $8.7B, so this rule seems to no longer apply.",
    "first": "–",
    "status": "",
    "sources": [
@@ -301,9 +301,9 @@
   {
    "campus": "Stargate Milam, Texas",
    "epoch": "OpenAI Stargate Milam",
-   "break": "Full county property tax break. The project pays about $135M over 10 years instead.",
+   "break": "No county property tax. The project pays about $135M over 10 years instead.",
    "jobs": "400 full-time (contract minimum)",
-   "leave": "Can leave free until the end of 2029, apart from repaying tax already saved.",
+   "leave": "Until the end of 2029, it can leave and pay back only the tax it already saved.",
    "first": "15 years (OpenAI affiliate's lease)",
    "status": "Draft agreement.",
    "sources": [
@@ -357,9 +357,9 @@
   {
    "campus": "Stargate Abilene, Texas",
    "epoch": "OpenAI Stargate Abilene",
-   "break": "City and county property tax breaks to the end of 2036. A later record runs longer.",
+   "break": "Lower city and county property tax until the end of 2036. A later record gives a longer time.",
    "jobs": "–",
-   "leave": "Not known. The state form's answer on repayment is \"No Response\".",
+   "leave": "The state form asks about paying back. The answer given is \"No Response\".",
    "first": "15 years (Oracle's lease, news report)",
    "status": "",
    "sources": [
@@ -395,7 +395,7 @@
   {
    "campus": "River Bend, Louisiana",
    "epoch": "Anthropic River Bend",
-   "break": "Agreed payments of about $90M a year for 15 years.",
+   "break": "It pays about $90M a year for 15 years, as agreed.",
    "jobs": "75 direct (promised)",
    "leave": "–",
    "first": "15 years (Fluidstack's lease)",
@@ -433,9 +433,9 @@
   {
    "campus": "Microsoft Mount Pleasant, Wisconsin",
    "epoch": "Microsoft Fairwater Wisconsin",
-   "break": "The village pays for works through a special tax district.",
-   "jobs": "Not used as the test",
-   "leave": "Microsoft guarantees $1.4B of extra property value by 2028. Foxconn made a similar promise on this land, fell short, and has paid nearly $30M since 2024.",
+   "break": "The village pays for roads, pipes and similar work through a special tax district (an area where new property tax pays for that work).",
+   "jobs": "The deal does not depend on jobs",
+   "leave": "Microsoft promises that the property will be worth $1.4B more by 2028. Foxconn made a similar promise on this land and did not meet it. It has paid nearly $30M since 2024.",
    "first": "–",
    "status": "",
    "sources": [
@@ -462,13 +462,13 @@
  ],
  "power": [
   {
-   "campus": "Hyperion, first campus",
+   "campus": "Hyperion, first part of the site",
    "epoch": "Meta Hyperion",
    "who": "Entergy Louisiana",
    "term": "15 years",
    "minimum": "Yes, even with no use. Amount blacked out.",
-   "exit": "A fee for leaving early, backed by a Meta guarantee. Amounts blacked out.",
-   "after": "About half of the plant cost is still unpaid. Other customers may carry it.",
+   "exit": "A fee. Meta promises it will be paid. Amounts are blacked out.",
+   "after": "About half of the cost of the power plants is still unpaid. Other customers may have to pay it.",
    "sources": [
     {
      "field": "esa_initial_term_years",
@@ -514,8 +514,8 @@
    "who": "Entergy Louisiana",
    "term": "20 years",
    "minimum": "Yes, even with no use. Amount blacked out.",
-   "exit": "Unpaid plant cost, less any sale value.",
-   "after": "Not decided. Three plants are paid off over 32 years, 12 longer than the contract.",
+   "exit": "The part of the power plants' cost that is still unpaid, minus what the plants can be sold for.",
+   "after": "Not decided. Three power plants take 32 years to pay off. That is 12 years longer than the contract.",
    "sources": [
     {
      "field": "esa_initial_term_years",
@@ -569,8 +569,8 @@
    "epoch": "OpenAI Stargate Michigan",
    "who": "DTE Electric",
    "term": "19 years",
-   "minimum": "80% of contracted demand",
-   "exit": "Up to 10 years of minimum charges, never less than 24 months.",
+   "minimum": "Must pay for 80% of the power it signed up for",
+   "exit": "Up to 10 years of the least it must pay, and never less than 24 months.",
    "after": "–",
    "sources": [
     {
@@ -607,8 +607,8 @@
    "epoch": "CoreWeave Dalton 1 & 2",
    "who": "Dalton Utilities",
    "term": "–",
-   "minimum": "Must keep demand at 135 MW or lose its rate",
-   "exit": "None beyond power already used.",
+   "minimum": "Must keep using 135 MW or lose its price",
+   "exit": "Nothing, except for power already used.",
    "after": "–",
    "sources": [
     {
@@ -635,10 +635,10 @@
    "campus": "Any large customer, Indiana",
    "epoch": null,
    "who": "Indiana Michigan Power",
-   "term": "12 years or more, after a build-up period",
-   "minimum": "80% of contracted demand",
-   "exit": "1 to 5 years of minimum charges, and only after year 5.",
-   "after": "General rule, not one campus",
+   "term": "12 years or more, after a first period in which it starts up",
+   "minimum": "Must pay for 80% of the power it signed up for",
+   "exit": "1 to 5 years of the least it must pay. It can leave only after year 5.",
+   "after": "This is a rule for all such customers, not one site",
    "sources": [
     {
      "field": "esa_initial_term_years",
@@ -673,10 +673,10 @@
    "campus": "Data centers above 25 MW, Ohio",
    "epoch": null,
    "who": "AEP Ohio",
-   "term": "Up to 12 years, including build-up",
-   "minimum": "Up to 85% of contracted demand",
-   "exit": "36 months of minimum charges, and only after 5 years past build-up.",
-   "after": "General rule, not one campus",
+   "term": "Up to 12 years, including the first years in which it starts up",
+   "minimum": "Must pay for 85% of the power it signed up for. Smaller sites pay for a smaller share",
+   "exit": "36 months of the least it must pay. It can leave only 5 years after the start-up period.",
+   "after": "This is a rule for all such customers, not one site",
    "sources": [
     {
      "field": "esa_initial_term_years",
@@ -711,10 +711,10 @@
    "campus": "Large customers, Virginia",
    "epoch": null,
    "who": "Dominion Energy",
-   "term": "14 years, including build-up",
-   "minimum": "85% for wires, 60% for generation",
-   "exit": "All minimum charges left in the contract.",
-   "after": "General rule, not one campus",
+   "term": "14 years, including the first years in which it starts up",
+   "minimum": "Must pay for 85% of the power lines and 60% of the power plants it reserved",
+   "exit": "The least it must pay for all the years left in the contract.",
+   "after": "This is a rule for all such customers, not one site",
    "sources": [
     {
      "field": "esa_initial_term_years",
@@ -758,7 +758,7 @@
  "ask": [
   {
    "q": "Will this raise my electricity bill?",
-   "a": "We cannot tell you by how much, and be careful with anyone who can. A Columbia University review found that prices rose faster than inflation in 2025 for a range of regional reasons, not demand growth alone. It also says demand growth is becoming an important driver. What we can show is who pays for new plants if the customer leaves.",
+   "a": "It may. A Columbia University review found that in 2025 electricity prices rose faster than other prices. The reasons differed by region, and more demand for power was only one of them. It says demand is becoming an important reason. This page shows who pays for new power plants if the data center leaves.",
    "ask": "How long is the power contract, and who pays for the plant after it ends?",
    "link": [
     "#power",
@@ -787,7 +787,7 @@
   },
   {
    "q": "How many jobs will it bring?",
-   "a": "Check whether a number is a contract minimum, a target or a hope. In El Paso, the contract minimum is 50 full-time jobs. Washington State's reviewers called the tax savings there \"out of proportion\" to the jobs created.",
+   "a": "Ask what the contract requires. A company may announce many jobs, but it must create only the number in the contract. In El Paso, the contract requires 50 full-time jobs. In Washington State, state reviewers called the tax savings \"out of proportion\" to the jobs created.",
    "ask": "How many permanent jobs does the contract require, and what happens if they do not appear?",
    "link": [
     "#tax",
@@ -815,9 +815,9 @@
    ]
   },
   {
-   "q": "Can we get the tax break back if they leave?",
-   "a": "Often not, or only in the first years. At Stargate New Mexico, repayment falls to nothing from year six of a deal lasting up to 30 years. Michigan law is stronger.",
-   "ask": "Does the tax break last longer than the tenant has promised to stay?",
+   "q": "Does the company pay back its tax cut if it leaves?",
+   "a": "Often not, or only in the first years. At Stargate New Mexico, the deal lasts up to 30 years, but from year 6 the company pays back nothing. In Michigan, state law can make a company pay back more.",
+   "ask": "Does the tax cut last longer than the company has promised to stay?",
    "link": [
     "#tax",
     "Compare tax deals"
@@ -845,7 +845,7 @@
   },
   {
    "q": "Is the one near me real?",
-   "a": "Many are only announcements. Our county map shows which large projects have evidence behind them, such as a signed customer, power or construction. A blank county means nothing was found, not that nothing is planned.",
+   "a": "Many are only announced. Our county map shows which large projects have proof, such as a signed customer, a power deal or building work. If a county is blank, there may still be plans there.",
    "ask": "Who is the customer, and have they signed?",
    "link": [
     "nation.html",
@@ -855,7 +855,7 @@
   },
   {
    "q": "How much water and noise?",
-   "a": "We do not have reliable figures for each campus, so we do not give any. Water is one of the top reasons people give for opposing a local data center.",
+   "a": "It depends on the site, so ask for the limits in writing. Water is one of the main reasons people give for being against a data center near them.",
    "ask": "What is the daily water limit in the permit, and what is the noise limit at the property line?",
    "link": null,
    "sources": [
@@ -872,10 +872,10 @@
   },
   {
    "q": "Are my savings in this?",
-   "a": "Possibly, if you own a bond fund. Many ordinary US funds reported holding campus bonds. That does not mean a large share of your fund is in them. The fund's own holdings list will tell you.",
+   "a": "Maybe, if you own a bond fund (a fund that lends out many people's savings). Many ordinary US funds reported that they lent money to data centers this way. It may be only a small part of your fund. The fund's own list of what it holds will tell you.",
    "ask": "Search your fund's holdings list for \"Beignet Investor\", the company that issued the Hyperion bonds.",
    "link": [
-    "index.html#holdhead",
+    "lease-details.html#holdhead",
     "See who owns the bonds"
    ],
    "sources": [
@@ -896,7 +896,7 @@
    "kind": "power",
    "date": "2027-01-29",
    "title": "Texas: last day to withdraw or shrink a project",
-   "why": "The state's grid operator is studying its first batch of very large power users. Big withdrawals would suggest that much of the demand was not firm.",
+   "why": "The organization that runs the Texas power grid (the network of power lines) is studying its first group of very large power users. If many withdraw, that would suggest many of the plans were not certain.",
    "sources": [
     {
      "field": "event_date",
@@ -912,8 +912,8 @@
   {
    "kind": "loan",
    "date": "2027-02-10",
-   "title": "Fermi must show committed money for its Texas campus",
-   "why": "Without it, Fermi defaults on a turbine loan. This tests whether a campus can still raise money before it opens.",
+   "title": "Fermi must show it has the money for its Texas site",
+   "why": "If not, Fermi breaks the terms of a loan for its turbines (machines that make electricity). This will show whether a site can still raise money before it opens.",
    "sources": [
     {
      "field": "event_date",
@@ -929,8 +929,8 @@
   {
    "kind": "power",
    "date": "2027-03-31",
-   "title": "A North Dakota campus could lose its planned power",
-   "why": "The supplier for Applied Digital's Polaris Forge 3 may cancel if its new gas plant is not financed by then.",
+   "title": "A North Dakota site could lose its planned power",
+   "why": "The power supplier for Applied Digital's Polaris Forge 3 can cancel if it does not have the money for its new gas power plant by then.",
    "sources": [
     {
      "field": "event_date",
@@ -946,8 +946,8 @@
   {
    "kind": "exit",
    "date": "2027-05-01",
-   "title": "The first exit date in the Colossus contracts",
-   "why": "From about this date, Anthropic or SpaceX can end the first of two computing contracts. The filing does not say which contract covers which campus.",
+   "title": "The first date a Colossus contract can end",
+   "why": "From about this date, Anthropic or SpaceX can end the first of two contracts to rent computers. The company's report does not say which contract is for which site.",
    "sources": [
     {
      "field": "first_exit",
@@ -963,8 +963,8 @@
   {
    "kind": "opening",
    "date": "2027-06-28",
-   "title": "First computers due at Riot's Corsicana campus, Texas",
-   "why": "The tenant is described only as a leading AI lab. It tests whether a Bitcoin miner turned landlord can deliver on time.",
+   "title": "First computers due at Riot's Corsicana site, Texas",
+   "why": "Riot used to only mine Bitcoin. Now it also rents out data centers. This will show whether it can finish on time. It says only that the customer is a leading AI lab.",
    "sources": [
     {
      "field": "event_date",
@@ -980,8 +980,8 @@
   {
    "kind": "loan",
    "date": "2027-10-18",
-   "title": "SB Energy's company loans fall due",
-   "why": "SB Energy is building the Stargate campus in Milam County, Texas. The loans are to the company, not on the campus.",
+   "title": "SB Energy must pay back its company loans",
+   "why": "SB Energy is building the Stargate site in Milam County, Texas. The loans are to the company, not for the site.",
    "sources": [
     {
      "field": "event_date",
@@ -998,7 +998,7 @@
    "kind": "loan",
    "date": "2027-11-22",
    "title": "Core Scientific must repay or replace $1.125 billion",
-   "why": "This is a 364-day loan and it is fully drawn. How it is replaced will show whether lenders still want this business.",
+   "why": "This is a 364-day loan, and the company has borrowed all of it. How it is replaced will show whether lenders still want to lend to this business.",
    "sources": [
     {
      "field": "event_date",
@@ -1015,7 +1015,7 @@
    "kind": "power",
    "date": "2027-12-07",
    "title": "Texas: projects must commit to their power",
-   "why": "This is the clearest test of how much announced demand in Texas is real. It moves if the October 2027 study is late.",
+   "why": "This will show how many of the announced Texas projects are real. The date moves if the October 2027 study is late.",
    "sources": [
     {
      "field": "event_date",
@@ -1031,8 +1031,8 @@
   {
    "kind": "loan",
    "date": "2028-01-09",
-   "title": "The first loan on Stargate Abilene, Texas, falls due",
-   "why": "Look for whether it is replaced with long-term money or simply extended.",
+   "title": "The first loan for Stargate Abilene, Texas, must be paid back",
+   "why": "The owner may replace it with a longer loan, or ask for more time.",
    "sources": [
     {
      "field": "debt_maturity",
@@ -1048,8 +1048,8 @@
   {
    "kind": "exit",
    "date": "2028-06-07",
-   "title": "Riot's Corsicana tenant may be able to cancel",
-   "why": "This applies only if the first phase is still not delivered. Riot gets 30 days to fix it, and some delays move the date.",
+   "title": "The customer at Riot's Corsicana site may be able to cancel",
+   "why": "This applies only if the first part of the site is still not ready. Riot gets 30 days to fix it, and some delays move the date.",
    "sources": [
     {
      "field": "event_date",
@@ -1065,8 +1065,8 @@
   {
    "kind": "loan",
    "date": "2028-08-15",
-   "title": "The loan on the Helios campus, Texas, falls due",
-   "why": "CoreWeave's lease runs about 12 years longer, so the owner must borrow again against that lease.",
+   "title": "The loan for the Helios site, Texas, must be paid back",
+   "why": "CoreWeave's lease (its contract to rent) lasts about 12 years longer. So the owner must borrow again.",
    "sources": [
     {
      "field": "debt_maturity",
@@ -1082,8 +1082,8 @@
   {
    "kind": "loan",
    "date": "2029-11-09",
-   "title": "The $18 billion loan on Stargate New Mexico falls due",
-   "why": "Oracle has sent a notice that could delay its rent, so this is one to follow early.",
+   "title": "The $18 billion loan for Stargate New Mexico must be paid back",
+   "why": "Oracle has sent a notice that could delay its rent. The rent helps pay back the loan.",
    "sources": [
     {
      "field": "debt_maturity",

@@ -7,7 +7,7 @@
     "start": "2026-10",
     "end": "2041-10",
     "approx": false,
-    "text": "End of the first term."
+    "text": "This is when the customer can first leave."
    },
    {
     "label": "Power contract",
@@ -15,17 +15,17 @@
     "text": "No end date found in public documents."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2030-12",
     "approx": false,
-    "text": "$1.3 billion: Flash Compute 7.250% Senior Secured Notes due 2030."
+    "text": "$1.3 billion. Name of the loan: Flash Compute 7.250% Senior Secured Notes due 2030."
    }
   ],
-  "headline": "The debt ends first, in 2030. The lease runs longest, to 2041.",
+  "headline": "The loan must be paid back first, in 2030. The lease lasts longest, at least until 2041.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -37,15 +37,15 @@
     "start": "2026-10",
     "end": "2036-10",
     "approx": false,
-    "text": "End of the first term, Barber Lake."
+    "text": "This is when the customer can first leave. This lease covers Barber Lake."
    },
    {
-    "label": "Follow-on lease, not yet signed",
+    "label": "Later lease, not yet signed",
     "kind": "tenant",
     "start": "2036-10",
     "end": "2046-10",
     "approx": false,
-    "text": "End of the first term."
+    "text": "This is when the customer can first leave."
    },
    {
     "label": "Power contract",
@@ -53,17 +53,17 @@
     "text": "No end date found in public documents."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2030-11",
     "approx": false,
-    "text": "$1.73 billion: Cipher Compute 7.125% Notes due 2030, both."
+    "text": "$1.73 billion. Name of the loan: Cipher Compute 7.125% Notes due 2030, both."
    }
   ],
-  "headline": "The debt ends first, in 2030. The lease runs longest, to 2036.",
+  "headline": "The loan must be paid back first, in 2030. The lease lasts longest, at least until 2036.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -75,7 +75,7 @@
     "start": "2026-10",
     "end": "2036-10",
     "approx": false,
-    "text": "End of the first term."
+    "text": "This is when the customer can first leave."
    },
    {
     "label": "Power contract, New York Power Authority",
@@ -84,20 +84,20 @@
     "end": "2032-03",
     "approx": true,
     "partial": true,
-    "text": "Held by the landlord, TeraWulf. 90 MW of a site planned at about 500 MW. It runs ten years from first delivery. We assume that was March 2022, because the date is not public."
+    "text": "90 MW, for a site planned at about 500 MW. The landlord, TeraWulf, holds this contract. It lasts ten years from the first power delivery. That date is not public. We assume it was March 2022."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2030-10",
     "approx": false,
-    "text": "$3.2 billion: WULF Compute 7.750% Senior Secured Notes due 2030. Shared with Core42 Lake Mariner."
+    "text": "$3.2 billion. Name of the loan: WULF Compute 7.750% Senior Secured Notes due 2030. The same loan also covers Core42 Lake Mariner."
    }
   ],
-  "headline": "The debt ends first, in 2030. The lease runs longest, to 2036.",
+  "headline": "The loan must be paid back first, in 2030. The lease lasts longest, at least until 2036.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -109,25 +109,25 @@
     "start": "2027-04",
     "end": "2042-04",
     "approx": false,
-    "text": "End of the first term. Date from a company or academic source."
+    "text": "This is when the customer can first leave. The date comes from a company or an academic source."
    },
    {
     "label": "Power supply",
     "kind": "tenant",
-    "text": "Entergy Louisiana, 330 MW. A 16-year contract, reported by one trade newsletter only."
+    "text": "Entergy Louisiana, 330 MW. The contract lasts 16 years. Only one trade newsletter reported this."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2042-11",
     "approx": false,
-    "text": "$3.25 billion: Hut 8 DC 6.192% Senior Secured Notes due 2042."
+    "text": "$3.25 billion. Name of the loan: Hut 8 DC 6.192% Senior Secured Notes due 2042."
    }
   ],
-  "headline": "Everything with a known date ends around 2042.",
+  "headline": "The loan and the lease both end around 2042.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -139,7 +139,7 @@
     "start": "2026-05",
     "end": "2027-05",
     "approx": false,
-    "text": "Runs to May 2029, but either side can end it from about May 2027."
+    "text": "Runs to May 2029. Either side can end it earlier, from about May 2027."
    },
    {
     "label": "Power supply",
@@ -147,9 +147,9 @@
     "text": "Memphis Light, Gas and Water. The Tennessee Valley Authority approved 150 MW in November 2024 and another 150 MW, with conditions, in February 2026. No contract length or end date is public."
    }
   ],
-  "headline": "Either side can end a cloud contract from about May 2027; otherwise it runs to May 2029.",
+  "headline": "Either side can end a cloud contract from about May 2027. If neither does, it runs to May 2029.",
   "notes": [
-   "The filing describes two contracts and does not say which campus each one covers. The other could be ended from about late June 2027."
+   "The filing describes two contracts. It does not say which site each one covers. Either side could end the other one from about late June 2027."
   ],
   "plants": []
  },
@@ -161,12 +161,12 @@
     "start": "2026-05",
     "end": "2027-05",
     "approx": false,
-    "text": "Runs to May 2029, but either side can end it from about May 2027."
+    "text": "Runs to May 2029. Either side can end it earlier, from about May 2027."
    },
    {
     "label": "Chip lease, xAI subsidiary",
     "kind": "tenant",
-    "text": "5 years. No confirmed start date, so no bar."
+    "text": "5 years. We have no confirmed start date, so there is no bar."
    },
    {
     "label": "Power supply",
@@ -180,29 +180,29 @@
     "end": "2033-10",
     "approx": true,
     "partial": false,
-    "text": "About 900 MW of gas generation, seven years per unit. No unit's rental had started by September 30, 2026, so this is the earliest end. It rents equipment and does not buy electricity."
+    "text": "About 900 MW of gas power equipment, rented for seven years per unit. No rental had started by September 30, 2026, so this is the earliest possible end. The contract rents equipment. It does not buy electricity."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2030-11",
     "approx": false,
-    "text": "Amount not recorded: VCI Asset Holdings 1 term loan."
+    "text": "Amount not recorded. Name of the loan: VCI Asset Holdings 1 term loan."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2031-02",
     "approx": false,
-    "text": "Amount not recorded: VCI Asset Holdings 2 term loan."
+    "text": "Amount not recorded. Name of the loan: VCI Asset Holdings 2 term loan."
    }
   ],
-  "headline": "Either side can end a cloud contract from about May 2027; otherwise it runs to May 2029.",
+  "headline": "Either side can end a cloud contract from about May 2027. If neither does, it runs to May 2029.",
   "notes": [
-   "The filing describes two contracts and does not say which campus each one covers. The other could be ended from about late June 2027.",
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "The filing describes two contracts. It does not say which site each one covers. Either side could end the other one from about late June 2027.",
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -214,7 +214,7 @@
     "start": "2025-07",
     "end": "2035-07",
     "approx": false,
-    "text": "End of the first term."
+    "text": "This is when the customer can first leave."
    },
    {
     "label": "Power contract, New York Power Authority",
@@ -223,20 +223,20 @@
     "end": "2032-03",
     "approx": true,
     "partial": true,
-    "text": "Held by the landlord, TeraWulf. 90 MW of a site planned at about 500 MW. It runs ten years from first delivery. We assume that was March 2022, because the date is not public."
+    "text": "90 MW, for a site planned at about 500 MW. The landlord, TeraWulf, holds this contract. It lasts ten years from the first power delivery. That date is not public. We assume it was March 2022."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2030-10",
     "approx": false,
-    "text": "$3.2 billion: WULF Compute 7.750% Senior Secured Notes due 2030. Shared with Anthropic Lake Mariner."
+    "text": "$3.2 billion. Name of the loan: WULF Compute 7.750% Senior Secured Notes due 2030. The same loan also covers Anthropic Lake Mariner."
    }
   ],
-  "headline": "The debt ends first, in 2030. The lease runs longest, to 2035.",
+  "headline": "The loan must be paid back first, in 2030. The lease lasts longest, at least until 2035.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -248,25 +248,25 @@
     "start": "2026-07",
     "end": "2038-07",
     "approx": true,
-    "text": "End of the first term, Dalton 1, GA."
+    "text": "This is when the customer can first leave. This lease covers Dalton 1, GA."
    },
    {
     "label": "Power supply",
     "kind": "tenant",
-    "text": "Dalton Utilities, 270 MW, with no end date, held by the landlord, Core Scientific. Under the 2018 contract the customer can leave on 60 days' notice; later changes may differ."
+    "text": "Dalton Utilities, 270 MW, with no end date. The landlord, Core Scientific, holds this contract. Under the 2018 contract, the customer can end it by giving 60 days' notice. Later changes to the contract may differ."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2031-05",
     "approx": false,
-    "text": "$3.3 billion: 7.750% notes 2031. Shared with Austin, TX, CoreWeave Denton TX, CoreWeave Marble NC, CoreWeave Muskogee OK."
+    "text": "$3.3 billion. Name of the loan: 7.750% notes 2031. The same loan also covers Austin, TX, CoreWeave Denton TX, CoreWeave Marble NC, CoreWeave Muskogee OK."
    }
   ],
-  "headline": "The debt ends first, in 2031. The lease runs longest, to about 2038.",
+  "headline": "The loan must be paid back first, in 2031. The lease lasts longest, at least until about 2038.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -278,7 +278,7 @@
     "start": "2025-07",
     "end": "2037-07",
     "approx": true,
-    "text": "End of the first term."
+    "text": "This is when the customer can first leave."
    },
    {
     "label": "Power contract, Denton Municipal Electric",
@@ -287,20 +287,20 @@
     "end": "2035-12",
     "approx": true,
     "partial": false,
-    "text": "Held by the landlord, Core Scientific. 394 MW. The filing gives 14 years but no end date. We take it from the land lease, which ends with the power contract."
+    "text": "394 MW. The landlord, Core Scientific, holds this contract. The filing says it lasts 14 years but gives no end date. We use the end date of the land lease, which ends when the power contract ends."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2031-05",
     "approx": false,
-    "text": "$3.3 billion: 7.750% notes 2031. Shared with Austin, TX, CoreWeave Dalton 1 & 2, CoreWeave Marble NC, CoreWeave Muskogee OK."
+    "text": "$3.3 billion. Name of the loan: 7.750% notes 2031. The same loan also covers Austin, TX, CoreWeave Dalton 1 & 2, CoreWeave Marble NC, CoreWeave Muskogee OK."
    }
   ],
-  "headline": "The debt ends first, in 2031. The lease runs longest, to about 2037.",
+  "headline": "The loan must be paid back first, in 2031. The lease lasts longest, at least until about 2037.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -312,7 +312,7 @@
     "start": "2025-10",
     "end": "2040-10",
     "approx": false,
-    "text": "End of the first term, Polaris Forge 1, building ELN-02 (Ellendale, ND)."
+    "text": "This is when the customer can first leave. This lease covers Polaris Forge 1, building ELN-02 (Ellendale, ND)."
    },
    {
     "label": "Lease, CoreWeave",
@@ -320,7 +320,7 @@
     "start": "2026-07",
     "end": "2041-07",
     "approx": false,
-    "text": "End of the first term, Polaris Forge 1, building ELN-03 (Ellendale, ND). Date from a company or academic source."
+    "text": "This is when the customer can first leave. This lease covers Polaris Forge 1, building ELN-03 (Ellendale, ND). The date comes from a company or an academic source."
    },
    {
     "label": "Lease, CoreWeave",
@@ -328,7 +328,7 @@
     "start": "2027-07",
     "end": "2042-07",
     "approx": true,
-    "text": "End of the first term, Polaris Forge 1, building ELN-04 (Ellendale, ND)."
+    "text": "This is when the customer can first leave. This lease covers Polaris Forge 1, building ELN-04 (Ellendale, ND)."
    },
    {
     "label": "Power contract, Montana-Dakota Utilities",
@@ -337,28 +337,28 @@
     "end": "2029-05",
     "approx": true,
     "partial": false,
-    "text": "Held by the landlord, Applied Digital. 350 MW for five years. The state's approval points to May 2029; the contract's own wording allows up to September 2029. Extending it needs both sides and the state to agree."
+    "text": "350 MW for five years. The landlord, Applied Digital, holds this contract. The state's approval points to an end in May 2029. The contract itself allows up to September 2029. To make it longer, both sides and the state must agree."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2030-12",
     "approx": false,
-    "text": "$2.35 billion: 9.250% notes 2030."
+    "text": "$2.35 billion. Name of the loan: 9.250% notes 2030."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2031-06",
     "approx": false,
-    "text": "$1.59 billion: 7.000% notes 2031."
+    "text": "$1.59 billion. Name of the loan: 7.000% notes 2031."
    }
   ],
-  "headline": "The power contract ends first, in about 2029. The lease runs longest, to about 2042.",
+  "headline": "The power contract ends first, in about 2029. The lease lasts longest, at least until about 2042.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -370,12 +370,12 @@
     "start": "2025-07",
     "end": "2037-07",
     "approx": true,
-    "text": "End of the first term."
+    "text": "This is when the customer can first leave."
    },
    {
     "label": "Power supply",
     "kind": "tenant",
-    "text": "Duke Energy, 82 MW, the larger share of this site, held by the landlord, Core Scientific. The contract we could read has passed its first term and now runs year to year."
+    "text": "Duke Energy, 82 MW, the larger share of this site. The landlord, Core Scientific, holds this contract. In the contract we could read, the first period is over. It now continues one year at a time."
    },
    {
     "label": "Power contract, Murphy Electric Power Board",
@@ -384,20 +384,20 @@
     "end": "2029-08",
     "approx": false,
     "partial": true,
-    "text": "Held by the landlord, Core Scientific. 35 MW, the smaller share of this site. It renews unless either side gives three years' notice."
+    "text": "35 MW, the smaller share of this site. The landlord, Core Scientific, holds this contract. It continues after the end date unless one side says no three years ahead."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2031-05",
     "approx": false,
-    "text": "$3.3 billion: 7.750% notes 2031. Shared with Austin, TX, CoreWeave Dalton 1 & 2, CoreWeave Denton TX, CoreWeave Muskogee OK."
+    "text": "$3.3 billion. Name of the loan: 7.750% notes 2031. The same loan also covers Austin, TX, CoreWeave Dalton 1 & 2, CoreWeave Denton TX, CoreWeave Muskogee OK."
    }
   ],
-  "headline": "A contract for part of the power ends first, in 2029. The lease runs longest, to about 2037.",
+  "headline": "A contract for part of the power ends first, in 2029. The lease lasts longest, at least until about 2037.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -409,7 +409,7 @@
     "start": "2026-07",
     "end": "2038-07",
     "approx": true,
-    "text": "End of the first term."
+    "text": "This is when the customer can first leave."
    },
    {
     "label": "Power contract, Oklahoma Gas and Electric",
@@ -418,20 +418,20 @@
     "end": "2029-05",
     "approx": false,
     "partial": false,
-    "text": "Held by the landlord, Core Scientific. 100 MW. After the first term, service continues at the utility's standard rates."
+    "text": "100 MW. The landlord, Core Scientific, holds this contract. After the end date, the power company keeps supplying power at its standard prices."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2031-05",
     "approx": false,
-    "text": "$3.3 billion: 7.750% notes 2031. Shared with Austin, TX, CoreWeave Dalton 1 & 2, CoreWeave Denton TX, CoreWeave Marble NC."
+    "text": "$3.3 billion. Name of the loan: 7.750% notes 2031. The same loan also covers Austin, TX, CoreWeave Dalton 1 & 2, CoreWeave Denton TX, CoreWeave Marble NC."
    }
   ],
-  "headline": "The power contract ends first, in 2029. The lease runs longest, to about 2038.",
+  "headline": "The power contract ends first, in 2029. The lease lasts longest, at least until about 2038.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -440,7 +440,7 @@
    {
     "label": "Lease, CoreWeave",
     "kind": "tenant",
-    "text": "15 years. No confirmed start date, so no bar."
+    "text": "15 years. We have no confirmed start date, so there is no bar."
    },
    {
     "label": "Lease, CoreWeave",
@@ -448,7 +448,7 @@
     "start": "2026-04",
     "end": "2041-04",
     "approx": false,
-    "text": "End of the first term, Helios Phase I (Dickens County, TX). Date from a company or academic source."
+    "text": "This is when the customer can first leave. This lease covers Helios Phase I (Dickens County, TX). The date comes from a company or an academic source."
    },
    {
     "label": "Lease, CoreWeave",
@@ -456,33 +456,33 @@
     "start": "2027-04",
     "end": "2042-04",
     "approx": false,
-    "text": "End of the first term, Helios Phase II (Dickens County, TX)."
+    "text": "This is when the customer can first leave. This lease covers Helios Phase II (Dickens County, TX)."
    },
    {
     "label": "Power supply",
     "kind": "tenant",
-    "text": "Supply contract dated August 14, 2025. The supplier's name is blacked out and no end date is given."
+    "text": "A power supply contract dated August 14, 2025. The supplier's name is blacked out and no end date is given."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2028-08",
     "approx": false,
-    "text": "$1.4 billion: Deutsche Bank term loan."
+    "text": "$1.4 billion. Name of the loan: Deutsche Bank term loan."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2031-08",
     "approx": false,
-    "text": "$3.51 billion: 9.875% notes 2031."
+    "text": "$3.51 billion. Name of the loan: 9.875% notes 2031."
    }
   ],
-  "headline": "The debt ends first, in 2028. The lease runs longest, to 2042.",
+  "headline": "A loan must be paid back first, in 2028. The lease lasts longest, at least until 2042.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -494,7 +494,7 @@
     "start": null,
     "end": "2045-10",
     "approx": false,
-    "text": "Lease start is not public, so the bar begins at the chart's edge. Date from news reports."
+    "text": "The lease start date is not public, so the bar starts at the left edge. The date comes from news reports."
    },
    {
     "label": "Power contract",
@@ -502,17 +502,17 @@
     "text": "No end date found in public documents."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2036-04",
     "approx": false,
-    "text": "$4.6 billion: Senior secured notes 2036."
+    "text": "$4.6 billion. Name of the loan: Senior secured notes 2036."
    }
   ],
-  "headline": "The debt ends first, in 2036. The lease runs longest, to 2045.",
+  "headline": "The loan must be paid back first, in 2036. The lease lasts longest, at least until 2045.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -524,7 +524,7 @@
     "start": "2025-11",
     "end": "2030-11",
     "approx": false,
-    "text": "End of the first term."
+    "text": "This is when the customer can first leave."
    },
    {
     "label": "Power contract, Bloom Energy fuel cells",
@@ -533,10 +533,10 @@
     "end": "2036-11",
     "approx": true,
     "partial": true,
-    "text": "Ten years for each of three phases, about 250 MW guaranteed in all. This is our estimate for the first phase; later phases end later."
+    "text": "Ten years for each of three phases. About 250 MW is promised in total. The end date is our estimate for the first phase. Later phases end later."
    }
   ],
-  "headline": "The lease ends first, in 2030. A contract for part of the power runs longest, to about 2036.",
+  "headline": "The lease ends first, in 2030. A contract for part of the power lasts longest, until about 2036.",
   "notes": [],
   "plants": []
  },
@@ -548,7 +548,7 @@
     "start": "2025-03",
     "end": "2040-03",
     "approx": false,
-    "text": "End of the first term."
+    "text": "This is when the customer can first leave."
    },
    {
     "label": "Power supply",
@@ -556,17 +556,17 @@
     "text": "Natural gas from Energy Transfer since January 2026, for power made on site. No contract length is public."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2028-01",
     "approx": false,
-    "text": "$2.29 billion: Phase 1 construction loan."
+    "text": "$2.29 billion. Name of the loan: Phase 1 construction loan."
    }
   ],
-  "headline": "The debt ends first, in 2028. The lease runs longest, to 2040.",
+  "headline": "The loan must be paid back first, in 2028. The lease lasts longest, at least until 2040.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -578,7 +578,7 @@
     "start": "2028-07",
     "end": "2046-07",
     "approx": true,
-    "text": "End of the first term. Date from news reports."
+    "text": "This is when the customer can first leave. The date comes from news reports."
    },
    {
     "label": "Power supply",
@@ -586,17 +586,17 @@
     "text": "Up to 2,450 MW of Bloom Energy fuel cells on site. No contract length is public."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2029-11",
     "approx": false,
-    "text": "$18 billion: Construction loan."
+    "text": "$18 billion. Name of the loan: Construction loan."
    }
   ],
-  "headline": "The debt ends first, in 2029. The lease runs longest, to about 2046.",
+  "headline": "The loan must be paid back first, in 2029. The lease lasts longest, at least until about 2046.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -605,25 +605,25 @@
    {
     "label": "Lease, Oracle",
     "kind": "tenant",
-    "text": "15 years. No confirmed start date, so no bar."
+    "text": "15 years. We have no confirmed start date, so there is no bar."
    },
    {
     "label": "Power supply",
     "kind": "tenant",
-    "text": "VoltaGrid gas engines on site, permitted for 2,582 MW including spare units. No contract length is public."
+    "text": "VoltaGrid gas engines on site. The permit allows 2,582 MW, including spare engines. No contract length is public."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2029-07",
     "approx": true,
-    "text": "$23.25 billion: Construction loan. Date from news reports."
+    "text": "$23.25 billion. Name of the loan: Construction loan. The date comes from news reports."
    }
   ],
-  "headline": "Only the debt has a known end date: about 2029.",
+  "headline": "The loan must be paid back in about 2029.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -636,20 +636,20 @@
     "end": "2033-03",
     "approx": true,
     "partial": true,
-    "text": "125 to 250 MW, reported in the news. The end comes from the plant's existing sale contract. Regulators had not approved the deal in the sources we read."
+    "text": "125 to 250 MW, according to news reports. The end date comes from the contract under which the plant sells its power now. State regulators had not approved the deal in the sources we read."
    },
    {
-    "label": "Debt",
+    "label": "Loan",
     "kind": "owed",
     "start": null,
     "end": "2030-07",
     "approx": false,
-    "text": "$14.75 billion: Construction loan."
+    "text": "$14.75 billion. Name of the loan: Construction loan."
    }
   ],
-  "headline": "Only the debt has a known end date: 2030.",
+  "headline": "The loan must be paid back in 2030.",
   "notes": [
-   "Debt bars begin at the chart's edge because issue dates are not tracked."
+   "Loan bars start at the left edge because we do not track the date each loan was made."
   ],
   "plants": []
  },
@@ -662,58 +662,58 @@
     "end": "2033-06",
     "option_end": "2049-06",
     "approx": true,
-    "text": "Meta can leave from about June 2033, though a guarantee payment can then fall due. We worked this out from a news report of the June 2029 completion and the four-year term. Renewal options run to 2049."
+    "text": "Meta can leave from about June 2033. It may then have to pay part of any loss in the site's value. We worked out this date: news reports say the site will be finished in June 2029, and the first lease lasts four years. Meta can choose to stay until 2049."
    },
    {
-    "label": "Power contract, first campus",
+    "label": "Power contract, first part of the site",
     "kind": "tenant",
     "start": "2026-12",
     "end": "2041-11",
-    "text": "Laidley LLC, 15 years. The December 2026 start was projected; no source confirms it has begun."
+    "text": "15 years, signed by Laidley LLC. It was expected to start in December 2026. No source confirms it has started."
    },
    {
-    "label": "Power contract, expansion",
+    "label": "Power contract, larger site",
     "kind": "tenant",
     "start": "2028-09",
     "end": "2048-09",
     "approx": true,
-    "text": "Evest LLC, 20 years. The contract start is not public, so this counts from the planned ramp."
+    "text": "20 years, signed by Evest LLC. The start date is not public, so we count from the date power use is planned to start growing."
    },
    {
-    "label": "Campus debt",
+    "label": "Loan for the site",
     "kind": "owed",
     "start": "2025-10",
     "end": "2049-05",
-    "text": "$27.3 billion of bonds, repaid gradually, due May 2049.",
+    "text": "$27.3 billion of bonds (loans from many investors). They are paid back bit by bit until May 2049.",
     "approx": false
    },
    {
-    "label": "3 gas units, first campus",
+    "label": "3 gas power units, first part of the site",
     "kind": "owed",
     "start": "2028-12",
     "end": "2059-12",
-    "text": "2,262 MW: Franklin Farms 1 and 2 (Dec 2028) and Waterford 5 (Dec 2029, per Entergy; EIA lists June 2029). Cost spread over 30 years, ending 2058 and 2059."
+    "text": "2,262 MW: Franklin Farms 1 and 2 (Dec 2028) and Waterford 5 (Dec 2029, says Entergy, the power company; the US energy agency, EIA, lists June 2029). Customers pay for them over 30 years, until 2058 and 2059."
    },
    {
-    "label": "4 gas units, Richland Parish",
+    "label": "4 gas power units, Richland Parish",
     "kind": "owed",
     "start": "2030-03",
     "end": "2050-10",
-    "text": "3,016 MW. EIA's plant list has them starting March to October 2030. Cost spread over 20 years, per the September 2026 settlement."
+    "text": "3,016 MW. EIA's plant list has them starting March to October 2030. Their cost is paid over 20 years, under a September 2026 agreement."
    },
    {
-    "label": "3 gas units, Pointe Coupee",
+    "label": "3 gas power units, Pointe Coupee",
     "kind": "owed",
     "start": "2031-10",
     "end": "2063-12",
-    "text": "2,262 MW. EIA's plant list has them starting October to December 2031. Cost spread over 32 years, per the September 2026 settlement."
+    "text": "2,262 MW. EIA's plant list has them starting October to December 2031. Their cost is paid over 32 years, under a September 2026 agreement."
    }
   ],
-  "headline": "By our calculation the lease lets Meta leave in about June 2033, but the power contracts run to 2041 and about 2048.",
+  "headline": "Meta can leave its lease in about June 2033, by our calculation. But the power contracts last until 2041 and about 2048.",
   "notes": [
-   "Entergy told regulators that the first power contract binds the customer for 15 years even if Meta leaves its lease after four, with a Meta guaranty behind it.",
-   "If that contract is not renewed, about 48% of what the first three plants cost over 30 years would fall to Entergy's other customers, according to testimony by opponents quoting Entergy's witness.",
-   "The lease and debt shown belong to the Blue Owl venture for the first campus. No record here shows that they cover the expansion.",
+   "Entergy told state regulators that the first power contract lasts 15 years, even if Meta leaves its lease after four. Meta promises that the contract will be paid.",
+   "If that contract is not renewed, Entergy's other customers would pay about 48% of what the first three plants cost over 30 years. Opponents said this to regulators, quoting Entergy's own witness.",
+   "The lease and loan shown are for the first part of the site, owned by a company that Blue Owl funds and Meta own together. No record here shows that they cover the larger site.",
    "State regulators approved the first three plants in August 2025 and the other seven on 16 December 2026. EIA's plant list, from November, still shows most of them as waiting for approval."
   ],
   "plants": [
@@ -740,21 +740,21 @@
     "kind": "tenant",
     "start": "2027-01",
     "end": "2045-02",
-    "text": "Runs to 28 February 2045. Shown from when power delivery is due to begin."
+    "text": "Runs to 28 February 2045. The bar starts when the power is due to start."
    },
    {
-    "label": "Campus debt",
+    "label": "Loan for the site",
     "kind": "owed",
     "start": "2027-07",
     "end": "2045-03",
-    "text": "$14 billion of notes, repaid gradually, due March 2045. Shown from the lease start.",
+    "text": "$14 billion of notes (loans from many investors). They are paid back bit by bit until March 2045. The bar starts when the lease starts.",
     "approx": false
    }
   ],
-  "headline": "The lease, the power contract and the debt all end around 2045.",
+  "headline": "The lease, the power contract and the loan all end around 2045.",
   "notes": [
-   "This is the matched case: no party here is meant to be left paying long after another can leave.",
-   "The state Attorney General's appeal of the power contract approval was pending in August 2026."
+   "Here all three end at about the same time. So nobody should have to keep paying long after another has left.",
+   "The state's top lawyer, the Attorney General, asked a court to undo the approval of the power contract. The court had not decided in August 2026."
   ],
   "plants": []
  }

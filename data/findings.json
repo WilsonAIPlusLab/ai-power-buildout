@@ -1,7 +1,7 @@
 [
  {
   "q": "Did the biggest buyer of Meta's Hyperion bonds sell half?",
-  "a": "We found no sign of it in its public funds. A news report said filings show PIMCO now holds about 50% less than the roughly $18 billion of Meta-related debt it backed. But its public funds held only $10.1 billion at the end of 2025, and $9.6 billion on the latest dates, a fall of about 4%. Our reading: much of the reported cut may be the gap between what PIMCO ordered and what its public funds ever held.",
+  "a": "We found no sign of it in the funds that publish what they own. A news report said PIMCO, a large bond investor, now holds about 50% less than the roughly $18 billion of Meta-related debt it agreed to buy. But its public funds held only $10.1 billion at the end of 2025, and $9.6 billion on the latest dates, a fall of about 4%. Our reading: much of the reported cut may be the gap between what PIMCO ordered and what its public funds ever held.",
   "limit": "That reading is ours, and the report does not explain its sum. It also cites a person who says PIMCO sold about $3 billion of the bonds, which the public funds' small fall does not account for. The latest total mixes September 2026 for US funds with June 2026 for the Irish ones. The first count is about two months after the bonds were priced, so earlier sales by other PIMCO accounts would not show.",
   "open": "Who holds the other $8 billion: buyers PIMCO sold to early on, or private client accounts that publish nothing?",
   "sources": [
@@ -72,10 +72,10 @@
   ]
  },
  {
-  "q": "Has any tenant walked away yet?",
-  "a": "Not from a finished AI data center that was paying rent, as far as public records show. Private landlords rarely report, so that is weak comfort. The closest case is smaller. A customer left WhiteFiber, a company that rents out chips. New revenue started about two weeks later, but at about half the yearly amount. The exit fee was less than one year of the lost revenue.",
+  "q": "Has any customer left a data center yet?",
+  "a": "Not from a finished AI data center that was paying rent, as far as public records show. But private owners rarely report this, so it may have happened without our knowing. The closest case is smaller. A customer left WhiteFiber, a company that rents out chips. New revenue started about two weeks later, but at about half the yearly amount. The exit fee was less than one year of the lost revenue.",
   "limit": "One company, and chip rental rather than a building. The original contract is not public; the comparison rests on yearly revenue the company reported.",
-  "open": "When a tenant leaves, does the exit fee cover the fall in rent?",
+  "open": "When a customer leaves, does the exit fee cover the fall in rent?",
   "sources": [
    {
     "entity": "WhiteFiber / unnamed Initial Customer",
@@ -112,9 +112,9 @@
   ]
  },
  {
-  "q": "Can a tenant leave because the building is late?",
-  "a": "Sometimes, and the deadlines are short. CoreWeave can end leases with Core Scientific if a site is more than 120 days late. At Lake Mariner the limit is 180 days, and at Corsicana it is 270. Google stands behind the rent at Lake Mariner, but not if the tenant leaves because of late delivery. A Kentucky lease backed by Google has the same gap. So the lender has the least protection while the building is unfinished.",
-  "limit": "Only a few leases make these terms public, and some hide the number of days. We found no tenant that has used one of these exits.",
+  "q": "Can a customer leave because the building is late?",
+  "a": "Sometimes, and the deadlines are short. CoreWeave can end leases with Core Scientific if a site is more than 120 days late. At Lake Mariner the limit is 180 days, and at Corsicana it is 270. Google promised to pay the rent at Lake Mariner if the customer does not. But that promise does not apply if the customer leaves because the building is late. Google's promise for a Kentucky lease has the same limit. So the lender has the least protection while the building is unfinished.",
+  "limit": "Only a few leases make these terms public, and some hide the number of days. In the cases we read, no customer had used this right.",
   "open": "When a lease is amended just before its deadline, as at Barber Lake in September 2026, what does the landlord give up in return?",
   "sources": [
    {
@@ -169,7 +169,7 @@
  },
  {
   "q": "What happened to lenders last time?",
-  "a": "In the older cases we found, lenders were protected by whoever stood behind the tenant, not by the building. Inktomi paid $114 million to end its headquarters lease. The building was then valued at $44.8 million. Williams paid $754 million on a fiber network lease weeks before its tenant went bankrupt. When the backer was itself bankrupt, claims were settled or released. The data centers of Exodus sold for $560 million in cash in 2002. The buyer's US business, which included them, sold two years later for $155 million plus some debts.",
+  "a": "In the older cases we found, lenders were protected by the company that promised to pay for the customer, not by the building. Inktomi paid $114 million to end its headquarters lease. The building was then valued at $44.8 million. Williams paid $754 million on a fiber network lease weeks before its customer went bankrupt. When the company that made the promise was itself bankrupt, claims were settled or released. The data centers of Exodus sold for $560 million in cash in 2002. The buyer's US business, which included them, sold two years later for $155 million plus some debts.",
   "limit": "These cases were picked because records survive, so they are not a fair sample. Most were offices, fiber or power plants. The two Exodus sales did not cover exactly the same sites.",
   "open": "Meta guarantees up to $41.5 billion across two ventures, if certain conditions are met. On each exit date, how far could a building's value fall before that guarantee, and not the building, repays the bonds?",
   "sources": [
@@ -248,10 +248,10 @@
   ]
  },
  {
-  "q": "Whose credit is really behind the rent?",
-  "a": "Sometimes a supplier's, and only for a while. Nvidia has agreed to guarantee up to $105 billion of lease and power payments for OpenAI. The guarantee ends once OpenAI earns a satisfactory credit rating. Google backs some of Anthropic's leases in a similar way. So a chip maker or cloud company can be the one that pays if the tenant cannot.",
-  "limit": "These are two suppliers and maximum amounts. Nvidia's covers one planned campus in Ohio, and each guarantee generally starts only when its lease does. The filings do not say how likely payment is.",
-  "open": "For each campus, who pays if the tenant cannot, and what event lets that guarantor go?",
+  "q": "Who pays the rent if the customer cannot?",
+  "a": "Sometimes a supplier of the customer, and only for a while. Nvidia has agreed to guarantee up to $105 billion of lease and power payments for OpenAI. The guarantee ends once OpenAI earns a satisfactory credit rating. Google makes a similar promise for some of Anthropic's leases. So a chip maker or cloud company can be the one that pays if the customer cannot.",
+  "limit": "These are two suppliers and maximum amounts. Nvidia's covers one planned site in Ohio, and each guarantee generally starts only when its lease does. The filings do not say how likely payment is.",
+  "open": "For each site, who pays if the customer cannot, and what event lets that guarantor go?",
   "sources": [
    {
     "entity": "NVIDIA for OpenAI",
@@ -280,10 +280,10 @@
   ]
  },
  {
-  "q": "Do lenders trust the chip or the customer?",
-  "a": "At IREN, the customer. It spreads the cost of its AI chips over five years whoever rents them. Its loan backed by a Microsoft contract runs to the end of 2031. Its loans backed by customers with weaker credit must be repaid in 30 and 36 months.",
+  "q": "Do lenders look at the chips or at the customer?",
+  "a": "At IREN, a company that rents out AI computers, they look at the customer. It spreads the cost of its AI chips over five years whoever rents them. Its loan backed by a Microsoft contract runs to the end of 2031. Its loans backed by customers with weaker credit must be repaid in 30 and 36 months.",
   "limit": "Three loans from one company. Their interest rates and guarantees differ too.",
-  "open": "How much are the chips still worth on the books on the day each lender is repaid?",
+  "open": "How much are the chips still worth in the company accounts on the day each lender is repaid?",
   "sources": [
    {
     "entity": "IREN",
@@ -329,9 +329,9 @@
  },
  {
   "q": "Who pays for the power plants if Meta leaves Hyperion on schedule?",
-  "a": "Nobody has decided. Entergy is building seven gas plants for the campus expansion, at about $12.9 billion. Meta's contract ends in 2048. Entergy's own witness estimated that $3.85 billion would still be unpaid then, or about $976 million in today's money. The exit payment covers leaving early, not simply letting the contract end. The settlement leaves open whether Entergy may keep collecting the cost from other customers.",
+  "a": "Nobody has decided. Entergy is building seven gas plants for the larger site, at about $12.9 billion. Meta's contract ends in 2048. Entergy's own witness estimated that $3.85 billion would still be unpaid then, or about $976 million in today's money. The exit payment covers leaving early, not simply letting the contract end. The settlement leaves open whether Entergy may keep collecting the cost from other customers.",
   "limit": "State regulatory staff also modeled a $479.9 million net benefit to customers in a case where Meta leaves. That case already assumes customers take on the unpaid cost.",
-  "open": "At each campus, how much dedicated power plant is unpaid when the contract can end on schedule?",
+  "open": "At each site, how much dedicated power plant is unpaid when the contract can end on schedule?",
   "sources": [
    {
     "entity": "Hyperion expansion (Evest LLC) / Entergy Louisiana",
@@ -385,9 +385,9 @@
  },
  {
   "q": "What can the public get back?",
-  "a": "Often little. In El Paso, Meta's tax deal lasts 35 years, but Meta may end it at any time for any reason, and its first lease there is four years. Missing the job target shrinks later tax breaks and does not require repaying past ones. In New Mexico, the repayment owed if the campus closes falls to zero from year six of a 30-year deal.",
+  "a": "Often little. In El Paso, Meta's tax deal lasts 35 years, but Meta may end it at any time for any reason, and its first lease there is four years. Missing the job target shrinks later tax cuts and does not require repaying past ones. In New Mexico, the repayment owed if the site closes falls to zero from year six of a 30-year deal.",
   "limit": "Several signed agreements, including Hyperion's and Abilene's, have not been found. Michigan law is stronger: it can require repayment of all exempted sales tax for ten years.",
-  "open": "If the tenant left in a given year, how much could each government still recover?",
+  "open": "If the customer left in a given year, how much could each government still recover?",
   "sources": [
    {
     "entity": "Meta El Paso (Wurldwide LLC)",

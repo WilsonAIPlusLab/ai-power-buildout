@@ -22,6 +22,7 @@
      "usd": 27293849000.0,
      "left": null,
      "coupon": 6.581,
+     "margin": false,
      "amort": "Fully amortizing",
      "grade": "A"
     }
@@ -52,6 +53,7 @@
      "usd": 12547000000,
      "left": null,
      "coupon": 7.534,
+     "margin": false,
      "amort": "Amortizing",
      "grade": "A"
     }
@@ -82,6 +84,7 @@
      "usd": 3250000000,
      "left": null,
      "coupon": 6.192,
+     "margin": false,
      "amort": "Fully amortizing, semi-annual from 15 May 2028",
      "grade": "A"
     }
@@ -112,6 +115,7 @@
      "usd": 1545000000.0,
      "left": null,
      "coupon": 2.25,
+     "margin": true,
      "amort": null,
      "grade": "A"
     },
@@ -122,6 +126,7 @@
      "usd": 2100000000.0,
      "left": null,
      "coupon": 5.96,
+     "margin": false,
      "amort": null,
      "grade": "A"
     }
@@ -153,6 +158,7 @@
      "usd": 14000000000.0,
      "left": null,
      "coupon": 7.5,
+     "margin": false,
      "amort": "6 years interest-only, then 13 years of amortization",
      "grade": "A"
     }
@@ -183,6 +189,7 @@
      "usd": 3300000000.0,
      "left": 2665000000.0,
      "coupon": 7.75,
+     "margin": false,
      "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
      "grade": "A"
     }
@@ -213,6 +220,7 @@
      "usd": 3200000000,
      "left": 2375758000,
      "coupon": 7.75,
+     "margin": false,
      "amort": "Partially amortizing: semi-annual principal payments on 15 April and 15 October after initial phase completion, with most principal falling due in 2030.",
      "grade": "A"
     }
@@ -243,6 +251,7 @@
      "usd": 1733000000,
      "left": 1058000000,
      "coupon": 7.125,
+     "margin": false,
      "amort": "Partially amortizing: semi-annual on 15 May and 15 November after completion of the facility",
      "grade": "A"
     }
@@ -274,6 +283,7 @@
      "usd": 3200000000,
      "left": 2375758000,
      "coupon": 7.75,
+     "margin": false,
      "amort": "Partially amortizing: semi-annual principal payments on 15 April and 15 October after initial phase completion, with most principal falling due in 2030.",
      "grade": "A"
     }
@@ -305,6 +315,7 @@
      "usd": 3300000000.0,
      "left": 2665000000.0,
      "coupon": 7.75,
+     "margin": false,
      "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
      "grade": "A"
     }
@@ -335,6 +346,7 @@
      "usd": 3300000000.0,
      "left": 2665000000.0,
      "coupon": 7.75,
+     "margin": false,
      "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
      "grade": "A"
     }
@@ -365,6 +377,7 @@
      "usd": 3300000000.0,
      "left": 2665000000.0,
      "coupon": 7.75,
+     "margin": false,
      "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
      "grade": "A"
     }
@@ -396,6 +409,7 @@
      "usd": 3300000000.0,
      "left": 2665000000.0,
      "coupon": 7.75,
+     "margin": false,
      "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
      "grade": "A"
     }
@@ -427,6 +441,7 @@
      "usd": 3300000000.0,
      "left": 2665000000.0,
      "coupon": 7.75,
+     "margin": false,
      "amort": "11.5% of original principal a year, but only after rent starts at every site and CoreWeave credits burn off",
      "grade": "A"
     }
@@ -457,6 +472,7 @@
      "usd": 4600000000.0,
      "left": null,
      "coupon": 5.7,
+     "margin": false,
      "amort": "Bullet",
      "grade": "A"
     }
@@ -487,6 +503,7 @@
      "usd": 2350000000.0,
      "left": 1803625000.0,
      "coupon": 9.25,
+     "margin": false,
      "amort": "7.75% of original principal a year, from the fourth payment date (15 December 2027)",
      "grade": "A"
     }
@@ -517,6 +534,7 @@
      "usd": 2000000000,
      "left": 1463000000,
      "coupon": 6.125,
+     "margin": false,
      "amort": "Partially amortizing: initially 7.00% a year of issue-date principal, semi-annual, after all phases complete",
      "grade": "A"
     }
@@ -548,6 +566,7 @@
      "usd": 2350000000.0,
      "left": 1803625000.0,
      "coupon": 9.25,
+     "margin": false,
      "amort": "7.75% of original principal a year, from the fourth payment date (15 December 2027)",
      "grade": "A"
     }
@@ -578,6 +597,7 @@
      "usd": 2150000000.0,
      "left": null,
      "coupon": 6.75,
+     "margin": false,
      "amort": "4.25% of original principal a year, stepping up 0.375 points annually, only after the last hall commences",
      "grade": "A"
     }
@@ -608,6 +628,7 @@
      "usd": 3507000000.0,
      "left": 3145000000.0,
      "coupon": 9.875,
+     "margin": false,
      "amort": "4% of original principal a year, first due on the first payment date over ten months after rent starts",
      "grade": "A"
     }
@@ -639,6 +660,7 @@
      "usd": 1300000000,
      "left": 1014000000,
      "coupon": 7.25,
+     "margin": false,
      "amort": "Partially amortizing: semi-annual on 30 June and 31 December, starting after campus completion",
      "grade": "A"
     }
@@ -670,6 +692,7 @@
      "usd": 1590000000.0,
      "left": null,
      "coupon": 7.0,
+     "margin": false,
      "amort": "2.70% of original principal a year, stepping up 0.50 points annually, only after the last hall commences",
      "grade": "A"
     }
@@ -701,6 +724,7 @@
      "usd": 2288000000.0,
      "left": 2288000000.0,
      "coupon": "SOFR + 2.5",
+     "margin": false,
      "amort": "Interest only",
      "grade": "A"
     }
@@ -731,6 +755,7 @@
      "usd": 1400000000.0,
      "left": null,
      "coupon": 4.75,
+     "margin": true,
      "amort": "Prepayments on each interest date once stabilized; the amount is redacted",
      "grade": "A"
     }
@@ -761,12 +786,13 @@
      "usd": 18000000000.0,
      "left": null,
      "coupon": "SOFR + 2.5",
+     "margin": false,
      "amort": null,
      "grade": "A"
     }
    ],
    "mw": 1000,
-   "note": "Oracle has sent a notice that could delay rent by up to three years. The full term would still be owed.",
+   "note": "Oracle has sent a notice that could delay its rent by up to three years. It would still owe rent for the full lease.",
    "gap": -16.6,
    "grade": "C",
    "kind": "refinance"

@@ -1,14 +1,14 @@
 Free to use, not to sell
 
-Use this site for research, teaching, news, personal projects and your work, including at a company. Give credit. Do not make money from the material itself.
+You can use this site for free for research, teaching, news, personal projects and your work, including at a company. Give credit. Do not make money from the material itself.
 
 What you may do for free
 
-Read, copy, share, print and adapt our text, tables, charts and data files.
+Read, copy, share, print and change our text, tables, charts and data files.
 
 Use them in research, classes, government work and community meetings.
 
-Use them inside a business: planning, analysis, internal reports and presentations to clients.
+Use them inside a business, for planning, analysis, internal reports and presentations to clients.
 
 Quote them or show a chart in a news story, even if the publication charges readers or runs ads.
 
@@ -18,17 +18,19 @@ What needs our permission first
 
 Selling our data, text or charts, or charging for access to them.
 
-Putting them in a paid product, data feed or report that gets most of its value from our material.
+Putting them in a paid product, data feed (data sent out regularly) or report that gets most of its value from our material.
 
 Running ads on a copy of the site or of its data.
 
-To ask, contact the AI+ Research Lab. Its page lists the co-directors and how to reach them.
+To ask for permission, contact the AI+ Research Lab. Its page lists the co-directors and how to reach them.
 
 How to give credit
 
 Write: "Lights on, AI+ Research Lab, University of Northern Iowa", with a link to the page you used and the date you used it. Say so if you changed anything. Do not suggest that we endorse you.
 
-The formal terms
+The legal terms
+
+A license says what other people may do with someone's work. Ours is a standard public license called CC BY-NC 4.0, plus one extra permission.
 
 Our own text, tables, charts, data selection and page code are faculty scholarship, © 2026 the authors, AI+ Research Lab, University of Northern Iowa. The authors license them under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
 
@@ -38,11 +40,11 @@ What this license does not cover
 
 Facts. Nobody owns a fact, such as the date a lease ends.
 
-Material from others, which keeps its own license. Data from Epoch AI, Compute Atlas, PUDL, Lawrence Berkeley National Laboratory and Moratorium Nation is under CC BY 4.0, which allows commercial use. See every source.
+Material from others, which keeps its own license. Data from Epoch AI, Compute Atlas, PUDL, Lawrence Berkeley National Laboratory and Moratorium Nation is under CC BY 4.0, a license that allows commercial use. See every source.
 
-Data center locations from OpenStreetMap. That data stays under the Open Database License, © OpenStreetMap contributors, and may be reused under it.
+Data center locations from OpenStreetMap, a public map made by volunteers. A data center is a building, or a group of buildings, full of computers that store data and run online services, including AI. That data stays under the Open Database License, © OpenStreetMap contributors, and may be reused under it.
 
-Satellite pictures, which follow the Copernicus terms.
+Satellite pictures, which follow the terms of Copernicus, the European satellite program.
 
 Quotes from filings, companies and news reports, which belong to their owners.
 
@@ -52,6 +54,6 @@ The names and logos of the University of Northern Iowa.
 
 No warranty
 
-We check claims with care, but the site may contain mistakes. It comes as it is, without a warranty. Nothing here is legal, tax or investment advice.
+We check claims with care, but the site may contain mistakes. It comes as it is, without a warranty (a promise that everything is correct). Nothing here is legal, tax or investment advice.
 
 Full text of CC BY-NC 4.0: https://creativecommons.org/licenses/by-nc/4.0/legalcode
